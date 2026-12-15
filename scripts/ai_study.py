@@ -2,9 +2,9 @@
 from html import escape
 
 if __package__:
-    from .ai_course import lesson_path
+    from .ai_course import lesson_path, load_lessons
 else:
-    from ai_course import lesson_path
+    from ai_course import lesson_path, load_lessons
 
 # Each week states what to learn, what to build, and how to tell it works.
 WEEKS = (
@@ -50,6 +50,7 @@ RESOURCES = (
 
 
 def render():
+    lessons = load_lessons()
     cards = []
     for i, (title, learn, project, check) in enumerate(WEEKS, 1):
         opened = " open" if i == 1 else ""
@@ -58,29 +59,37 @@ def render():
 <dl><dt>学什么</dt><dd>{escape(learn)}</dd>
 <dt>动手做</dt><dd>{escape(project)}</dd>
 <dt>如何验收</dt><dd>{escape(check)}</dd></dl>
-<p class="ai-enter-row"><a href="{lesson_path(i)}">进入第 {i} 课 ↗</a><span class="muted" data-course-status="{i:02}"></span></p></details>''')
+<p class="ai-enter-row"><a href="{lesson_path(i)}">进入第 {i} 课 ↗</a><span class="muted"> · 约 {lessons[i-1]["depth"]["time"]} 分钟</span><span class="muted" data-course-status="{i:02}"></span></p></details>''')
     links = "".join(f'<li><a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">'
                     f'{escape(label)} ↗</a></li>' for label, url in RESOURCES)
     return f'''<main id="main" class="study ai-plan">
 <header class="study-heading">
-<p class="kicker">从零开始 · 8 周路线</p>
+<p class="kicker">AI 应用工程师入门 · 8 周路线</p>
 <h1>AI 学习计划</h1>
-<p class="study-subtitle">8 节站内课程，从会提问、会查证，到做出能给出处的 AI 新闻助手原型。无需先学编程，也不用注册或购买 API。</p>
+<p class="study-subtitle">8 节站内实作，从提出可验证的问题、处理 Python 数据，到检索、评测和新闻助手原型。零 AI 基础可学；站内实验不用注册或购买 API。</p>
 <p><a class="cta" href="ai-lesson-01.html" data-course-resume>开始第 1 课</a></p>
 <p class="muted" aria-live="polite" data-course-progress></p>
-<p><strong>怎么学：</strong>每课 10–20 分钟，按「读讲解 → 看示例 → 写答案 → 做小测」完成。每周先在站内学一课，再用下面的每周任务做加练。</p>
+<p><strong>怎么学：</strong>每课约 45–65 分钟，可以分两次学。先跟读例子，再修改实验输入、完成独立练习和三道小测。每周最后按验收清单复盘，不只看是否读完。</p>
 </header>
 <section class="study-card ai-start" aria-labelledby="ai-start-title">
-<h2 id="ai-start-title">今天就能开始：做一次可核查的摘要</h2>
+<h2 id="ai-start-title">第一周怎么开始</h2>
+<ol class="ai-first-week">
+<li><strong>第 1 天 · 25 分钟：</strong>读<a href="ai-lesson-01.html#read">第 1 课讲解</a>；用公告写出「事实、出处、未知」各一项。</li>
+<li><strong>第 2 天 · 25 分钟：</strong>预习<a href="ai-lesson-02.html#example">Python 列表、字典与去重</a>。先手算输出，再在实验里验证。</li>
+<li><strong>第 3 天 · 25 分钟：</strong>学<a href="ai-lesson-02.html#python-star">Python 的 *、** 和关键字专用参数</a>，推演两个调用结果。已有经验可用这天加做边界样例。</li>
+<li><strong>第 4 天 · 30 分钟：</strong>做<a href="ai-lesson-01.html#lab">引用查证实验</a>；依次对比真引文、结论超出原文和错误出处。</li>
+<li><strong>第 5 天 · 20 分钟：</strong>交一份三行摘要：两条有据事实、一条未知。完成<a href="ai-lesson-01.html#quiz">第 1 课小测</a>，用一句话总结最容易误判的地方。</li>
+</ol>
+<details class="study-answer"><summary>加练：对比两种提示词</summary>
 <ol><li>选一段 100–200 字的公开新闻，先问模型「请总结这段新闻」，保留答案。</li>
 <li>用同一段文字重试：「只根据这段原文，列出最多三条事实。每条附对应原文短句。没有写的日期、数字和原因，标注『原文未说明』。」</li>
 <li>逐条对照原文，圈出没有证据的说法。两次各错了几条？把差异写成一句笔记。</li></ol>
-<p class="muted">用你已有的聊天工具即可。练习只用公开资料或自编样例，不需要上传工作资料。</p>
+<p class="muted">这项是选做，可用已有聊天工具。站内正课不需要跳转。练习只用公开或自编资料。</p></details>
 </section>
 <section aria-labelledby="ai-weeks-title"><h2 id="ai-weeks-title">课程目录与每周加练</h2>
 <div class="ai-weeks">{"".join(cards)}</div></section>
 <section class="ai-resources" aria-labelledby="ai-resources-title">
-<h2 id="ai-resources-title">官方参考资料（选读）</h2><ul>{links}</ul>
+<h2 id="ai-resources-title">通用参考资料（选读）</h2><ul>{links}</ul>
 <p class="muted">站内练习包含全部材料，用公开或自编样例，不调用模型 API。实作任务若自行接入付费 API，先核对计费。</p></section>
 <script defer src="assets/ai-course.js"></script>
 </main>'''

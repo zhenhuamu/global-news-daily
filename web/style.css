@@ -100,3 +100,16 @@ nav{display:flex;justify-content:center;gap:12px;border-bottom:2px solid var(--i
 .ai-feedback:not(:empty){background:#e8f0eb;border-left:3px solid #85ada6;padding:.55rem .75rem}
 .ai-feedback[data-result="retry"]{background:#fff1e4;border-color:#bd6b40}
 .ai-enter-row{margin:0 2px 12px;font-weight:700}
+
+/* Detailed AI lessons; scoped so news and primary-school practice keep their layout. */
+.ai-first-week li,.ai-session li,.ai-source-notes li{margin:.4rem 0}
+.ai-session{border-left:4px solid #85ada6;background:#e8f0eb;padding:.55rem 1rem .55rem 2rem;margin:14px 0}
+.ai-side-note{padding:.1rem .8rem .75rem;border:1px solid #b4c7c1;margin-top:12px;background:#f8fbf9;scroll-margin-top:145px}
+.ai-quiz-item+.ai-quiz-item{border-top:1px solid #b4c7c1;margin-top:16px;padding-top:16px}
+.ai-lab-controls{min-width:0}
+.ai-lab-controls label{display:block;font-weight:700;margin:.55rem 0 .3rem}
+.ai-lab-controls select{max-width:100%;font:inherit;color:var(--ink);background:#fff;min-height:44px;padding:.3rem;border:1px solid #79918c;border-radius:4px}
+.ai-lab-controls textarea,.ai-lab-controls pre{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9rem;line-height:1.5}
+.ai-lab-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:.65rem 0}
+.ai-lab-buttons .ai-secondary{color:var(--teal);background:#e8f0eb}
+.ai-source-notes p{margin:.15rem 0 .8rem}

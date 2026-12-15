@@ -38,8 +38,7 @@
     }
   });
 
-  const quiz = document.querySelector("[data-course-quiz]");
-  if (quiz) {
+  document.querySelectorAll("[data-course-quiz]").forEach(quiz => {
     const feedback = quiz.querySelector(".ai-feedback");
     quiz.hidden = false;
     quiz.addEventListener("change", () => {
@@ -52,13 +51,13 @@
         feedback.textContent = "先选一个答案。";
       } else if (selection.value !== quiz.dataset.answer) {
         feedback.dataset.result = "retry";
-        feedback.textContent = "还不对。回看本课示例，再试一次。";
+        feedback.textContent = "还不对。解析：" + quiz.dataset.explanation + " 可以再选一次。";
       } else {
         feedback.dataset.result = "correct";
         feedback.textContent = "答对了！" + quiz.dataset.explanation;
       }
     });
-  }
+  });
 
   const lesson = document.querySelector("[data-lesson]");
   if (!lesson) return;
