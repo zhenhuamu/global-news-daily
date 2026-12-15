@@ -94,8 +94,8 @@ def render(day=None):
     display = f"{day.month}月{day.day}日 · 星期{WEEKDAYS[day.weekday()]}"
     return f'''<main id="main" class="study">
 <div class="study-heading">
-<p class="kicker">每日三题</p>
-<h1>上海小学二年级 · 学习计划</h1>
+<p class="kicker">上海小学二年级 · 每日三题</p>
+<h1>宝贝学习计划</h1>
 <p class="study-subtitle">上学期 · 基础题加一点思考 · 语文、数学、英语各一道</p>
 <p class="study-date"><time id="study-date" datetime="{day}">{display}</time> <span>北京时间</span></p>
 <p>先做题，再看答案。建议用 10–15 分钟；遇到开放题，可以用自己的话回答。</p>

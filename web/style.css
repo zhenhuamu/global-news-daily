@@ -55,3 +55,24 @@ nav{display:flex;justify-content:center;gap:12px;border-bottom:2px solid var(--i
 .study-note{max-width:none;margin:19px 0 0}
 @media(max-width:940px){.study-grid{grid-template-columns:1fr}}
 @media(max-width:540px){.edition-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;text-align:center}.edition-nav a{padding:6px 3px}}
+
+/* A separate learning route; keep the existing daily exercise layout. */
+.ai-plan{max-width:940px;margin:auto}
+.ai-plan h2{font-size:clamp(21px,3vw,29px);margin:16px 0 12px}
+.ai-start{margin-bottom:24px}
+.ai-start h2{margin-top:0}
+.ai-start ol{padding-left:1.35rem;margin-bottom:.8rem}
+.ai-start li+li{margin-top:5px}
+.ai-start .muted{margin-bottom:0}
+.ai-weeks{display:grid;gap:10px}
+.ai-week{padding:0 14px}
+.ai-week summary{cursor:pointer;padding:10px 2px;min-height:44px}
+.ai-week summary:focus-visible{outline:3px solid #087c82;outline-offset:2px}
+.ai-week summary span{font-size:.8rem;color:var(--teal);font-weight:700;margin:0 .65em}
+.ai-week dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:9px 15px;border-top:1px solid #c3cfca;margin:0;padding:12px 2px 15px}
+.ai-week dt{font-weight:700;color:var(--teal)}
+.ai-week dd{margin:0}
+.ai-resources ul{padding-left:1.3em}
+@media(max-width:540px){
+  .ai-week dl{display:block}.ai-week dd{margin:0 0 9px}.ai-week dd:last-child{margin-bottom:0}
+}
