@@ -1,8 +1,24 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T17:12:53+08:00",
+  "updated_at": "2026-12-15T17:28:53+08:00",
   "window_hours": 72,
   "items": [
+    {
+      "title": "在岸人民币低收104点子 创逾2个月新低",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881624-20261215.htm",
+      "published_at": "2026-12-15T17:17:53+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "北都凹头公私营房屋比例三比七 发展局称上调公营房屋空间应不大",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881626-20261215.htm",
+      "published_at": "2026-12-15T17:10:40+08:00",
+      "category": "全球经济"
+    },
     {
       "title": "英中关系：从北京到苏格兰王室行宫，英国是否正开启对华关系新篇章？",
       "summary": "",
@@ -148,14 +164,6 @@
       "category": "全球经济"
     },
     {
-      "title": "日股收市跌近1%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881603-20261215.htm",
-      "published_at": "2026-12-15T14:36:02+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "东京多摩动物园早上有狼逃出饲养区",
       "summary": "",
       "source": "香港电台",
@@ -170,14 +178,6 @@
       "url": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad",
       "published_at": "2026-12-15T14:17:36+08:00",
       "category": "国际动态"
-    },
-    {
-      "title": "台股跌逾900点收市",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881595-20261215.htm",
-      "published_at": "2026-12-15T14:02:14+08:00",
-      "category": "全球经济"
     },
     {
       "title": "G20峰会：普京称乌克兰战争「并非入侵」 贝安德敦促他「立即停止杀戮」",
