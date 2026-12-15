@@ -1,15 +1,111 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T15:48:09+08:00",
+  "updated_at": "2026-12-15T17:12:53+08:00",
   "window_hours": 72,
   "items": [
     {
-      "title": "AI 太烧钱，台 IC 设计业开始正视 Token 成本",
+      "title": "英中关系：从北京到苏格兰王室行宫，英国是否正开启对华关系新篇章？",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad",
+      "published_at": "2026-12-15T17:02:03+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "研调：AI 驱动全球半导体连六季创高，2026 年总营收冲 1.9 兆美元",
       "summary": "",
       "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/15/token-costs/",
-      "published_at": "2026-12-15T15:42:48+08:00",
+      "url": "https://finance.technews.tw/2026/12/15/global-semiconductor-market-1-9-trillion-2026/",
+      "published_at": "2026-12-15T17:00:52+08:00",
       "category": "AI 与科技"
+    },
+    {
+      "title": "亚马逊拿到「一年免付」特权！辉达放宽付款条件，助云端巨头分摊 AI 晶片成本",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/15/nvidia-tells-amazon-it-can-delay-chip-payments-for-up-to-a-year/",
+      "published_at": "2026-12-15T16:50:07+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "恒指收市跌幅收窄至206点",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881622-20261215.htm",
+      "published_at": "2026-12-15T16:49:30+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "政府建议延续引进办三个有时限非公务员职位五年 第四年再检视",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881619-20261215.htm",
+      "published_at": "2026-12-15T16:31:41+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "传辉达对中销售策略急转弯，多款合规 AI 晶片出货喊卡",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/15/nvidia-china-sales-strategy-shift-halts-ai-chip-shipments/",
+      "published_at": "2026-12-15T16:30:47+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "纽约市立法禁止 AI 个人化定价 新法明年底生效",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/15/new-york-city-bans-ai-personalized-pricing/",
+      "published_at": "2026-12-15T16:10:06+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "港金所期望将来能配合香港黄金中央清算及结算系统发展",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881613-20261215.htm",
+      "published_at": "2026-12-15T16:05:46+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "金管局与国际商会签署协议 深化贸易融资合作",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881612-20261215.htm",
+      "published_at": "2026-12-15T16:02:26+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "环科抢攻 AI 与太空电源商机，800V HVDC 辅助电源拚明年量产",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/15/sinotech-ai-space-power-800v-hvdc-mass-production-next-year/",
+      "published_at": "2026-12-15T15:51:25+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "亿万富翁巴菲特遗产：长期服务员工获10万至逾百万元",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cmze745xj098o/trad",
+      "published_at": "2026-12-15T15:49:24+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "特朗普为G20峰会领袖举行欢迎晚宴 黄仁勋获邀但未有出席",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881610-20261215.htm",
+      "published_at": "2026-12-15T15:45:49+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "港金所拟荃湾设立500吨黄金仓库 建议在北都发展黄金产业园",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881608-20261215.htm",
+      "published_at": "2026-12-15T15:44:06+08:00",
+      "category": "全球经济"
     },
     {
       "title": "OpenAI 携手中国广告代理商，复制 Meta 与 Google 获利模式冲刺 IPO 前营收",
@@ -44,28 +140,12 @@
       "category": "AI 与科技"
     },
     {
-      "title": "黄仁勋丑闻与调查双重夹击，辉达恐分心防守、对手趁势抢攻 AI 晶片市场",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/15/nvidia-executives-scandals-competitors-ai-chip-market/",
-      "published_at": "2026-12-15T15:10:15+08:00",
-      "category": "AI 与科技"
-    },
-    {
       "title": "韩股跌逾2%收市",
       "summary": "",
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881604-20261215.htm",
       "published_at": "2026-12-15T14:43:53+08:00",
       "category": "全球经济"
-    },
-    {
-      "title": "Cloudflare 执行长预言 AI 资安动荡将持续两年，同步签下 86 亿美元算力大单",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://infosecu.technews.tw/2026/12/15/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first/",
-      "published_at": "2026-12-15T14:40:35+08:00",
-      "category": "AI 与科技"
     },
     {
       "title": "日股收市跌近1%",
@@ -84,14 +164,6 @@
       "category": "国际动态"
     },
     {
-      "title": "Sakana AI 推出程式开发代理「Sakana Code」，整合核心模型 Fugu 扩大代理型 AI 布局",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/15/sakana-ai-launches-coding-agent-fugu/",
-      "published_at": "2026-12-15T14:30:05+08:00",
-      "category": "AI 与科技"
-    },
-    {
       "title": "梁杰财纽约遇袭致死：涉案青少年不认罪",
       "summary": "",
       "source": "BBC 中文",
@@ -108,38 +180,6 @@
       "category": "全球经济"
     },
     {
-      "title": "AI 工具 ARTEX 流窜逾千变体，骇客靠「自然语言」低门槛发动规模化网攻",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://infosecu.technews.tw/2026/12/15/ai-penetration-tool-artex-variants-exceed-1000/",
-      "published_at": "2026-12-15T13:50:40+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "港股下午初段跌逾1%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881593-20261215.htm",
-      "published_at": "2026-12-15T13:11:35+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "分析料主要央行明年下半年减慢加息步伐 澳洲或率先减息",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881592-20261215.htm",
-      "published_at": "2026-12-15T12:56:27+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "统计局：内地实现全年经济预期目标有较好基础和条件",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881589-20261215.htm",
-      "published_at": "2026-12-15T12:38:23+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "G20峰会：普京称乌克兰战争「并非入侵」 贝安德敦促他「立即停止杀戮」",
       "summary": "",
       "source": "BBC 中文",
@@ -148,51 +188,11 @@
       "category": "国际动态"
     },
     {
-      "title": "恒指下试22000点关口 半日跌275点",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881584-20261215.htm",
-      "published_at": "2026-12-15T12:15:38+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "沪深股市半日跌近0.2%至0.6%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881582-20261215.htm",
-      "published_at": "2026-12-15T11:44:24+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "《环看天下》：中资承建马东铁首期营运 安华赞中方协商解决问题",
       "summary": "",
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881579-20261215.htm",
       "published_at": "2026-12-15T11:22:28+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "特朗普与习近平今年第四度会晤，哪些关键议题攸关双方利益？",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad",
-      "published_at": "2026-12-15T11:15:06+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "习近平出席G20峰会欢迎晚宴",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881565-20261215.htm",
-      "published_at": "2026-12-15T10:00:32+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "习近平：愿同法方秉持独立自由、互利共赢「中法精神」",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881560-20261215.htm",
-      "published_at": "2026-12-15T09:35:21+08:00",
       "category": "国际动态"
     },
     {
