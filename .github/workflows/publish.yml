@@ -75,6 +75,10 @@ jobs:
         continue-on-error: true
         timeout-minutes: 2
         run: python -m scripts.social
+      - name: Verify X posts discovered in publisher coverage
+        timeout-minutes: 2
+        continue-on-error: true
+        run: python -m scripts.x_editorial
       - name: Translate English text into Chinese
         continue-on-error: true
         timeout-minutes: 4

@@ -104,13 +104,18 @@ def articles(items, slug):
 
 
 def social_focus(data_dir, edition):
-    item_file = data_dir/"social"/f"{edition['date']}.json" if edition else None
-    try:
-        digest = json.loads(item_file.read_text(encoding="utf-8")) if item_file else {}
-    except (OSError, ValueError):
-        digest = {}
+    def snapshot(folder):
+        path = data_dir/folder/f"{edition['date']}.json" if edition else None
+        try:
+            return json.loads(path.read_text(encoding="utf-8")) if path else {}
+        except (OSError, ValueError):
+            return {}
+
+    digest = snapshot("social")
+    xdata = snapshot("x-editorial")
+    xposts = [post for post in xdata.get("posts", []) if post.get("excerpt_zh")][:2]
     posts = []
-    for post in digest.get("posts", []):
+    for post in xposts + digest.get("posts", [])[:10-len(xposts)]:
         url = safe_url(post.get("url", ""))
         if not url:
             continue
@@ -124,15 +129,21 @@ def social_focus(data_dir, edition):
         language = post.get("language")
         lang = ' lang="en"' if language == "en" else ""
         translated = post.get("excerpt_zh")
+        is_x = post["platform"] == "X"
+        translation_label = ("中文摘要" if post.get("editorial_summary") else "中文节译") if is_x else "中文翻译"
         translation = (
-            f'<p class="translation" lang="zh-CN"><span>中文翻译</span> {escape(translated)}</p>'
+            f'<p class="translation" lang="zh-CN"><span>{translation_label}</span> {escape(translated)}</p>'
             if translated else
             '<p class="muted">暂未生成中文翻译。</p>' if language == "en" else ""
         )
+        report = safe_url(post.get("report","")) if is_x else ""
+        support = (f' · <a class="origin" href="{escape(report,quote=True)}" target="_blank" rel="noopener noreferrer">'
+                   f'查看{escape(post.get("report_source","来源"))}报道 ↗</a>') if report else ""
+        snippet = f'<p class="social-excerpt"><span>原帖节选</span> <bdi{lang}>{excerpt}</bdi></p>'
         posts.append(f'<article><h3>{author}</h3><p class="meta">{attribution}{platform} · @{handle} · {published}（北京时间）</p>'
-                     f'<p class="social-excerpt"><span>原帖节选</span> <bdi{lang}>{excerpt}</bdi></p>{translation}'
+                     f'{snippet}{translation}'
                      f'<a class="origin" href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer" '
-                     f'aria-label="查看 {author} 的原帖（新标签页）">查看原帖 ↗</a></article>')
+                     f'aria-label="查看 {author} 的原帖（新标签页）">查看原帖 ↗</a>{support}</article>')
     hours = edition_hours(digest or edition)
     notices = {
         None: "这一期尚无社交平台记录。",
@@ -145,8 +156,8 @@ def social_focus(data_dir, edition):
     cards = f'<div class="social-grid">{"".join(posts)}</div>' if posts else ""
     html = ('<section class="edition-panel social" id="social-focus" aria-labelledby="social-title">'
             '<h2 id="social-title">社交平台焦点</h2>'
-            '<p class="muted">从 Bluesky 和 Mastodon 的关注名单筛选公开发言。优先关注科技高管与 AI 研究者，也覆盖国际政策、财经、科研和公共卫生。'
-            '提供中文机器翻译；发言内容以原帖为准，不代表本站已核实。</p>'
+            '<p class="muted">从 Bluesky 和 Mastodon 的关注名单筛选公开发言。X 精选通过媒体报道发现线索，核对原帖后收录，不是账号时间线。优先关注科技高管与 AI 研究者，也覆盖国际政策、财经、科研和公共卫生。'
+            '提供中文摘要或机器节译；核对的是发言出处，不代表本站已证实其内容。</p>'
             f'{note}{cards}</section>')
     return html, hours
 

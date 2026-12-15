@@ -147,7 +147,8 @@ if __name__ == "__main__":
     selected = datetime.strptime(args.date, "%Y-%m-%d").date().isoformat()
     daily=args.data_dir/f"{selected}.json"
     social=args.data_dir/"social"/f"{selected}.json"
-    edition, digest=read_json(daily), read_json(social)
+    xfile=args.data_dir/"x-editorial"/f"{selected}.json"
+    edition, digest, xdata=read_json(daily), read_json(social), read_json(xfile)
     if args.verify_model:
         translate = engine(args.model_dir)
         sample = translate(["The central bank kept interest rates unchanged."])[0]
@@ -157,10 +158,12 @@ if __name__ == "__main__":
     else:
         # On scheduled runs the model loads only when there is missing English text.
         translate = lambda batch: engine(args.model_dir)(batch)
-    count = apply_translations(digest.get("posts", []), edition.get("items", []), translate)
+    count = apply_translations(digest.get("posts", []) + xdata.get("posts", []), edition.get("items", []), translate)
     if count:
         if edition:
             write_json(daily, edition)
         if digest:
             write_json(social, digest)
+        if xdata:
+            write_json(xfile, xdata)
     print(f"Chinese translations for {selected}: {count} fields")
