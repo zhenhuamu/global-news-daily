@@ -74,7 +74,7 @@ def shell(title, body, prefix="", hours=WINDOW_HOURS):
 <link rel="stylesheet" href="{prefix}assets/style.css">
 <script defer src="{prefix}assets/legacy-links.js"></script></head>
 <body><a class="skip" href="#main">跳到正文</a><div class="wrap">{body}
-<footer><strong>全球新闻日报</strong><span>新闻更新计划：每日 07:30 北京时间 · 原文以来源页面为准</span></footer>
+<footer><strong>全球新闻日报</strong><span>新闻更新计划：北京时间每日 07:30、19:00 · 原文以来源页面为准</span></footer>
 </div></body></html>"""
 
 

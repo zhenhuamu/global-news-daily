@@ -6,7 +6,7 @@
 
 1. 在自己的账号下创建一个新的公开仓库，例如 `global-news-daily`。用本目录作为仓库根目录，确保隐藏的 `.github/workflows/publish.yml` 也被提交；不要提交本地密钥。
 2. 仓库 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**。
-3. 打开 **Actions → Update and publish the daily brief → Run workflow**，选默认分支。首次工作流成功后，在 **Settings → Pages** 查看网址。仓库自带的工作流计划在北京时间每天 07:30 启动；GitHub 排队可能延迟。
+3. 打开 **Actions → Update and publish the daily brief → Run workflow**，选默认分支。首次工作流成功后，在 **Settings → Pages** 查看网址。仓库自带的工作流计划在北京时间每天 07:30 和 19:00 启动；GitHub 排队可能延迟。
 4. 如果仓库规则不允许 GitHub Actions 向默认分支写入，归档提交会失败。建议使用专门的新仓库，而非更改已有项目的保护规则。
 
 不创建占位新闻。至少有两个新闻源提供可用的近期条目，且采集、构建成功后，才保存新期次并部署。失败时保留上一版；同日在同一日期文件中更新。旧期次保存在 `data/`，不是存在浏览器缓存里。公开仓库长期（60 天）无活动可能使 GitHub 暂停定时工作流，可在 Actions 手动启用。
