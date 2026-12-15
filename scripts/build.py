@@ -11,9 +11,9 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 CHINA = ZoneInfo("Asia/Shanghai")
 if __package__:
-    from .topics import TOPICS, category_for_display
+    from .topics import CATEGORIES, TOPICS, category_for_display
 else:
-    from topics import TOPICS, category_for_display
+    from topics import CATEGORIES, TOPICS, category_for_display
 WEEKDAYS = "一二三四五六日"
 
 
@@ -111,7 +111,11 @@ def build(data_dir, out_dir):
         u="发布时间 "+stamp(issue["updated_at"], "%H:%M")+" 北京时间"
         body=head("../",day_label(d),u,True)+f'<main id="main" class="archive"><div class="kicker">PAST EDITIONS</div><h1>{d} 简报</h1><p><a href="index.html">← 返回历史归档</a></p>{articles(issue["items"])}</main>'
         write(out_dir/"archive"/f"{d}.html",shell(d+" 简报",body,"../"))
-    listing = "".join(f'<li><a href="{issue["date"]}.html"><time datetime="{issue["date"]}">{issue["date"]}</time><strong>{day_label(issue["date"])}</strong><span>{len(issue["items"])} 条报道 →</span></a></li>' for issue in editions)
+    def visible_count(issue):
+        return sum(category_for_display(item) in CATEGORIES and bool(safe_url(item.get("url", "")))
+                   for item in issue["items"])
+
+    listing = "".join(f'<li><a href="{issue["date"]}.html"><time datetime="{issue["date"]}">{issue["date"]}</time><strong>{day_label(issue["date"])}</strong><span>{visible_count(issue)} 条报道 →</span></a></li>' for issue in editions)
     body=head("../",dated,updated,True)+f'<main id="main" class="archive"><div class="kicker">PAST EDITIONS</div><h1>历史归档</h1><p>按日期查看往期全球新闻简报。</p><ul class="editions">{listing or "<li>尚无往期简报。</li>"}</ul></main>'
     write(out_dir/"archive"/"index.html",shell("历史归档",body,"../"))
     write(out_dir/".nojekyll","")

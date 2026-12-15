@@ -16,6 +16,6 @@ class TopicTests(unittest.TestCase):
         self.assertEqual(category_for_display(item), AI_TECH)
         html=articles([item])
         self.assertIn('id="ai-tech"',html)
-        self.assertIn('id="climate"',html)
+        self.assertNotIn('id="climate"',html)
         self.assertEqual(html.count("新一代 AI 模型亮相"),2)
         self.assertEqual(item["category"],topic)

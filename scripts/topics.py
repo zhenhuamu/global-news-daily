@@ -3,7 +3,7 @@ import re
 
 AI_TECH = "AI 与科技"
 CLIMATE = "气候与环境"
-TOPICS = (("world", "国际动态"), ("economy", "全球经济"), ("ai-tech", AI_TECH), ("climate", CLIMATE))
+TOPICS = (("world", "国际动态"), ("economy", "全球经济"), ("ai-tech", AI_TECH))
 CATEGORIES = tuple(topic for _, topic in TOPICS)
 
 AI = re.compile(r"(?<![A-Za-z0-9])AI(?![A-Za-z0-9])|人工智[能慧]|大模型|生成式|生成型|OpenAI|ChatGPT|Claude|Gemini|DeepSeek|深度伪造|深度偽造|智能体|智慧體", re.I)

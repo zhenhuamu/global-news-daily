@@ -28,6 +28,7 @@ else:
 ROOT = Path(__file__).resolve().parents[1]
 CST = timezone(timedelta(hours=8))
 MAX_BYTES = 3 * 1024 * 1024
+ITEMS_PER_CATEGORY = 10
 
 
 def fetch(url):
@@ -170,7 +171,7 @@ def select(rows):
     for category in CATEGORIES:
         pool = [row for row in unique if row["category"] == category]
         count = Counter()
-        for _ in range(min(4, len(pool))):
+        for _ in range(min(ITEMS_PER_CATEGORY, len(pool))):
             row = min(pool, key=lambda item: (
                 category == AI_TECH and not AI.search(item["title"]),
                 count[item["source"]],
