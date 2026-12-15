@@ -43,6 +43,7 @@ def head(prefix, dated, updated, archive=False):
 <div class="tag">公开来源 · 每日更新</div></header>
 <nav aria-label="主导航"><a href="{prefix}index.html"{home_attr}>今日要闻</a>
 <a href="{prefix}index.html#ai-tech">AI 与科技</a>
+<a href="{prefix}index.html#social-focus">社交平台焦点</a>
 <a href="{prefix}archive/index.html"{archive_attr}>历史归档</a></nav>"""
 
 
@@ -80,6 +81,42 @@ def articles(items):
     return '<div class="desks" id="brief">'+"".join(output)+'</div>'
 
 
+def social_focus(data_dir, edition):
+    item_file = data_dir/"social"/f"{edition['date']}.json" if edition else None
+    try:
+        digest = json.loads(item_file.read_text(encoding="utf-8")) if item_file else {}
+    except (OSError, ValueError):
+        digest = {}
+    posts = []
+    for post in digest.get("posts", []):
+        url = safe_url(post.get("url", ""))
+        if not url:
+            continue
+        author = escape(post["author"])
+        platform = escape(post["platform"])
+        handle = escape(post["handle"])
+        excerpt = escape(post["excerpt"])
+        published = stamp(post["published_at"], "%m-%d %H:%M")
+        posts.append(f'<article><h3>{author}</h3><p class="meta">{platform} · @{handle} · {published}（北京时间）</p>'
+                     f'<p class="social-excerpt"><span>原帖节选</span> {excerpt}</p>'
+                     f'<a class="origin" href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer" '
+                     f'aria-label="查看 {author} 的原帖（新标签页）">查看原帖 ↗</a></article>')
+    notices = {
+        None: "这一期尚无社交平台记录。",
+        "ok": "过去 24 小时暂无符合筛选条件的公开发言。",
+        "partial": "部分来源暂不可用，本期仅展示已获取的原帖。",
+        "unavailable": "本期暂未取得社交平台数据。",
+    }
+    status = digest.get("status")
+    note = f'<p class="muted">{notices.get(status, notices[None])}</p>' if not posts or status == "partial" else ""
+    cards = f'<div class="social-grid">{"".join(posts)}</div>' if posts else ""
+    return ('<section class="social" id="social-focus" aria-labelledby="social-title">'
+            '<div class="kicker">SOCIAL WATCH · 24H</div><h2 id="social-title">社交平台焦点</h2>'
+            '<p class="muted">从 Bluesky 和 Mastodon 的关注名单筛选政策、经济与科技相关公开发言。'
+            '这是作者的公开表述，不代表本站核实了其中的说法。</p>'
+            f'{note}{cards}</section>')
+
+
 def write(path, html):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(html, encoding="utf-8")
@@ -105,11 +142,11 @@ def build(data_dir, out_dir):
 </section>"""
     edition_note = f'<p class="edition">简报期次 · <time datetime="{latest["date"]}">{latest["date"]}</time></p>' if latest else ""
     news = articles(latest["items"]) if latest else '<section class="empty"><h2>尚未发布首期</h2><p>首次采集成功后，这里会自动更新。</p></section>' + articles([]) + ''
-    write(out_dir/"index.html", shell("今日要闻",head("",dated,updated)+intro+edition_note+news+"</main>"))
+    write(out_dir/"index.html", shell("今日要闻",head("",dated,updated)+intro+edition_note+news+social_focus(data_dir,latest)+"</main>"))
     for issue in editions:
         d=issue["date"]
         u="发布时间 "+stamp(issue["updated_at"], "%H:%M")+" 北京时间"
-        body=head("../",day_label(d),u,True)+f'<main id="main" class="archive"><div class="kicker">PAST EDITIONS</div><h1>{d} 简报</h1><p><a href="index.html">← 返回历史归档</a></p>{articles(issue["items"])}</main>'
+        body=head("../",day_label(d),u,True)+f'<main id="main" class="archive"><div class="kicker">PAST EDITIONS</div><h1>{d} 简报</h1><p><a href="index.html">← 返回历史归档</a></p>{articles(issue["items"])}{social_focus(data_dir,issue)}</main>'
         write(out_dir/"archive"/f"{d}.html",shell(d+" 简报",body,"../"))
     def visible_count(issue):
         return sum(category_for_display(item) in CATEGORIES and bool(safe_url(item.get("url", "")))

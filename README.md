@@ -29,3 +29,12 @@ python3 -m http.server 8000 --directory dist
 访问 http://localhost:8000 。脚本使用 Python 3.12 标准库。
 
 官方文档：[GitHub Pages 自定义工作流](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) · [GitHub Actions 定时触发](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)。
+
+### 社交平台焦点
+
+每日简报另外采集 Bluesky 公共 AppView 与 Mastodon 公开账号的原帖。
+`scripts/social_sources.json` 是维护名单，使用平台稳定账号 ID 固定身份。只筛选过去 24 小时的公开原创发言，
+排除回复和转发，按话题与点赞/转发筛选，每名作者最多 2 条，每日最多 10 条，不足不凑数。
+网站展示原语言的短节选、作者、发布时间和原帖链接，不把发言当成已核实的新闻。
+数据存于 `data/social/`，随当日简报归档，不计入原有三栏新闻数量；来源故障不阻断新闻发布。
+目前未启用 X 自动抓取，不需要账号、付费 API 或密钥。

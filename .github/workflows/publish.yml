@@ -69,6 +69,10 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
         run: python -m scripts.summarize --data-dir data --context "$RUNNER_TEMP/news-context.json"
+      - name: Collect public social posts
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python -m scripts.social
       - name: Build the static site
         run: python scripts/build.py
       - name: Keep successfully built editions in Git

@@ -1,0 +1,19 @@
+[
+  {"platform":"Bluesky","name":"Alexandria Ocasio-Cortez","handle":"aoc.bsky.social","id":"did:plc:p7gxyfr5vii5ntpwo7f6dhe2","engagement_min":100},
+  {"platform":"Bluesky","name":"Gavin Newsom（州长办公室）","handle":"governor.ca.gov","id":"did:plc:mojhr33bx3rw4dxxpehd32qz","engagement_min":35},
+  {"platform":"Bluesky","name":"Ursula von der Leyen","handle":"vonderleyen.ec.europa.eu","id":"did:plc:wr6esgkuixhvsge3ueraz6yb","engagement_min":20},
+  {"platform":"Bluesky","name":"António Costa","handle":"eucopresident.consilium.europa.eu","id":"did:plc:fw7xt52fifjxrmre5yfmbdfk","engagement_min":8},
+  {"platform":"Bluesky","name":"欧洲央行","handle":"ecb.europa.eu","id":"did:plc:vi4avkjbr6ja6eyuhhaj5cx5","engagement_min":5},
+  {"platform":"Bluesky","name":"世界卫生组织","handle":"who.int","id":"did:plc:univ47kzorwxjih3lqzrnwmv","engagement_min":15},
+  {"platform":"Bluesky","name":"Gary Marcus","handle":"garymarcus.bsky.social","id":"did:plc:yddiyagux5ossyt5342u52fb","engagement_min":12},
+  {"platform":"Bluesky","name":"Simon Willison","handle":"simonwillison.net","id":"did:plc:kft6lu4trxowqmter2b6vg6z","engagement_min":12},
+  {"platform":"Bluesky","name":"Casey Newton","handle":"caseynewton.bsky.social","id":"did:plc:jg7zvku4khzmvyjwbzv4lnly","engagement_min":20},
+  {"platform":"Bluesky","name":"Kevin Roose","handle":"kevinroose.com","id":"did:plc:743s7ikb5po2orglxfs43ins","engagement_min":12},
+  {"platform":"Bluesky","name":"Kara Swisher","handle":"karaswisher.bsky.social","id":"did:plc:dwaduijo6ngdgzmir5vovzrh","engagement_min":30},
+  {"platform":"Bluesky","name":"Ed Zitron","handle":"edzitron.com","id":"did:plc:qc6xzgctorfsm35w6i3vdebx","engagement_min":20},
+  {"platform":"Bluesky","name":"Steve Vladeck","handle":"stevevladeck.bsky.social","id":"did:plc:nwnlnixtjh3qhkwpz2uy5uwv","engagement_min":30},
+  {"platform":"Bluesky","name":"Bellingcat","handle":"bellingcat.com","id":"did:plc:sb54dpdfefflykmf5bcfvr7t","engagement_min":12},
+  {"platform":"Mastodon","name":"Brian Krebs","handle":"briankrebs@infosec.exchange","host":"infosec.exchange","id":"109292943884713975","engagement_min":8},
+  {"platform":"Mastodon","name":"Dan Gillmor","handle":"dangillmor@mastodon.social","host":"mastodon.social","id":"109208442152198181","engagement_min":8},
+  {"platform":"Mastodon","name":"Eugen Rochko","handle":"gargron@mastodon.social","host":"mastodon.social","id":"1","engagement_min":8}
+]

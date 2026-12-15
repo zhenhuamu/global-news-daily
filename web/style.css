@@ -9,3 +9,12 @@ nav{display:flex;justify-content:center;gap:12px;border-bottom:2px solid var(--i
 @media(min-width:761px) and (max-width:1040px){.desks{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.desk:nth-child(odd){border:0;padding-left:4px}}
 @media(max-width:540px){nav{gap:6px}nav a{padding:7px clamp(6px,3vw,14px);white-space:nowrap}}
 .desk{scroll-margin-top:12px}
+
+#social-focus{scroll-margin-top:12px}
+.social{margin:22px 0 40px;padding:22px 4px 0;border-top:2px solid var(--ink)}
+.social h2{margin:5px 0 8px;font-size:clamp(24px,3.3vw,38px)}
+.social-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.social-grid h3,.social-grid p{overflow-wrap:anywhere}
+.social-excerpt span{color:#4d5d63;font-size:.74rem;font-weight:700;margin-right:.45em}
+@media(max-width:760px){.social-grid{grid-template-columns:1fr}}
+@media(max-width:420px){nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));text-align:center}}
