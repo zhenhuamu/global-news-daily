@@ -73,6 +73,12 @@ jobs:
         continue-on-error: true
         timeout-minutes: 2
         run: python -m scripts.social
+      - name: Translate English text into Chinese
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          python -m pip install --disable-pip-version-check -r scripts/requirements-translation.txt
+          python -m scripts.translate_editions --model-dir "$RUNNER_TEMP/news-translation"
       - name: Build the static site
         run: python scripts/build.py
       - name: Keep successfully built editions in Git

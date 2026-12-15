@@ -1,4 +1,4 @@
-"""Build static pages from validated daily editions. No front-end API or JavaScript."""
+"""Build static pages from validated daily editions. No front-end API."""
 import argparse
 from datetime import date, datetime
 from html import escape
@@ -34,17 +34,22 @@ def day_label(value):
     return f"{day.month}月{day.day}日 · 星期{WEEKDAYS[day.weekday()]}"
 
 
-def head(prefix, dated, updated, archive=False):
-    active = ' aria-current="page"'
-    home_attr, archive_attr = ("", active) if archive else (active, "")
+def head(prefix, dated, updated, archive=False, local_panels=True):
+    tags = (("ai-tech", "AI 与科技"), ("world", "国际动态"), ("economy", "全球经济"),
+            ("social-focus", "社交平台焦点"))
+    base = "" if local_panels else f"{prefix}index.html"
+    links = []
+    for slug, label in tags:
+        current = ' aria-current="location"' if local_panels and slug == "ai-tech" else ""
+        links.append(f'<a href="{base}#{slug}"{current}>{label}</a>')
+    archive_current = ' aria-current="page"' if archive and not local_panels else ""
+    panel_attr = ' data-panel-nav' if local_panels else ""
     return f"""<header class="masthead">
 <div class="issue"><strong>{dated}</strong><span>{updated}</span></div>
 <a class="brand" href="{prefix}index.html">全球新闻日报 <small>THE GLOBAL BRIEF</small></a>
 <div class="tag">公开来源 · 每日更新</div></header>
-<nav aria-label="主导航"><a href="{prefix}index.html"{home_attr}>今日要闻</a>
-<a href="{prefix}index.html#ai-tech">AI 与科技</a>
-<a href="{prefix}index.html#social-focus">社交平台焦点</a>
-<a href="{prefix}archive/index.html"{archive_attr}>历史归档</a></nav>"""
+<nav class="edition-nav" aria-label="新闻栏目"{panel_attr}>{"".join(links)}
+<a href="{prefix}archive/index.html"{archive_current}>历史归档</a></nav>"""
 
 
 def shell(title, body, prefix=""):
@@ -52,7 +57,8 @@ def shell(title, body, prefix=""):
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}｜全球新闻日报</title>
 <meta name="description" content="每日全球新闻简报，覆盖过去 24 小时，附报道原文。">
-<link rel="stylesheet" href="{prefix}assets/style.css"></head>
+<link rel="stylesheet" href="{prefix}assets/style.css">
+<script defer src="{prefix}assets/panels.js"></script></head>
 <body><a class="skip" href="#main">跳到正文</a><div class="wrap">{body}
 <footer><strong>全球新闻日报</strong><span>新闻更新计划：每日 07:30 北京时间 · 原文以来源页面为准</span></footer>
 </div></body></html>"""
@@ -74,11 +80,16 @@ def articles(items):
             pub = stamp(item["published_at"], "%m-%d %H:%M")
             summary = item.get("summary")
             snippet = f"<p>{escape(summary)}</p>" if summary else ""
+            translated = item.get("title_zh")
+            translation = f'<p class="translation" lang="zh-CN">{escape(translated)}</p>' if translated else ""
+            summary_zh = item.get("summary_zh")
+            summary_translation = f'<p class="translation" lang="zh-CN">{escape(summary_zh)}</p>' if summary_zh else ""
             a = escape(url, quote=True)
-            cards.append(f'<article><h3><a href="{a}" rel="noopener noreferrer">{title}</a></h3>{snippet}<div class="meta">{source} · {pub}</div><a class="origin" href="{a}" target="_blank" rel="noopener noreferrer" aria-label="阅读原文：{title_attr}">阅读原文 ↗</a></article>')
-        content = "".join(cards) or '<p class="muted">本期暂无该主题条目。</p>'
-        output.append(f'<section class="desk" id="{slug}" aria-labelledby="{slug}-title"><h2 id="{slug}-title">{cat}</h2>{content}</section>')
-    return '<div class="desks" id="brief">'+"".join(output)+'</div>'
+            cards.append(f'<article><h3><a href="{a}" rel="noopener noreferrer">{title}</a></h3>{translation}{snippet}{summary_translation}<div class="meta">{source} · {pub}</div><a class="origin" href="{a}" target="_blank" rel="noopener noreferrer" aria-label="阅读原文：{title_attr}">阅读原文 ↗</a></article>')
+        content = ('<div class="story-grid">'+"".join(cards)+'</div>') if cards else '<p class="muted">本期暂无该主题条目。</p>'
+        default = ' data-default-section' if slug == 'ai-tech' else ''
+        output.append(f'<section class="edition-panel desk" id="{slug}"{default} aria-labelledby="{slug}-title"><h2 id="{slug}-title">{cat}</h2>{content}</section>')
+    return "".join(output)
 
 
 def social_focus(data_dir, edition):
@@ -97,8 +108,18 @@ def social_focus(data_dir, edition):
         handle = escape(post["handle"])
         excerpt = escape(post["excerpt"])
         published = stamp(post["published_at"], "%m-%d %H:%M")
-        posts.append(f'<article><h3>{author}</h3><p class="meta">{platform} · @{handle} · {published}（北京时间）</p>'
-                     f'<p class="social-excerpt"><span>原帖节选</span> {excerpt}</p>'
+        role = post.get("role")
+        attribution = f"{escape(role)} · " if role else ""
+        language = post.get("language")
+        lang = ' lang="en"' if language == "en" else ""
+        translated = post.get("excerpt_zh")
+        translation = (
+            f'<p class="translation" lang="zh-CN"><span>中文翻译</span> {escape(translated)}</p>'
+            if translated else
+            '<p class="muted">暂未生成中文翻译。</p>' if language == "en" else ""
+        )
+        posts.append(f'<article><h3>{author}</h3><p class="meta">{attribution}{platform} · @{handle} · {published}（北京时间）</p>'
+                     f'<p class="social-excerpt"><span>原帖节选</span> <bdi{lang}>{excerpt}</bdi></p>{translation}'
                      f'<a class="origin" href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer" '
                      f'aria-label="查看 {author} 的原帖（新标签页）">查看原帖 ↗</a></article>')
     notices = {
@@ -110,11 +131,17 @@ def social_focus(data_dir, edition):
     status = digest.get("status")
     note = f'<p class="muted">{notices.get(status, notices[None])}</p>' if not posts or status == "partial" else ""
     cards = f'<div class="social-grid">{"".join(posts)}</div>' if posts else ""
-    return ('<section class="social" id="social-focus" aria-labelledby="social-title">'
+    return ('<section class="edition-panel social" id="social-focus" aria-labelledby="social-title">'
             '<div class="kicker">SOCIAL WATCH · 24H</div><h2 id="social-title">社交平台焦点</h2>'
-            '<p class="muted">从 Bluesky 和 Mastodon 的关注名单筛选政策、经济与科技相关公开发言。'
-            '这是作者的公开表述，不代表本站核实了其中的说法。</p>'
+            '<p class="muted">从 Bluesky 和 Mastodon 的关注名单筛选公开发言。优先关注科技高管与 AI 研究者，也覆盖国际政策、财经、科研和公共卫生。'
+            '提供中文机器翻译；发言内容以原帖为准，不代表本站已核实。</p>'
             f'{note}{cards}</section>')
+
+
+def edition_panels(data_dir, edition):
+    items = edition["items"] if edition else []
+    return ('<div class="edition-panels" id="brief" data-default-panel="ai-tech">'
+            + articles(items) + social_focus(data_dir, edition) + '</div>')
 
 
 def write(path, html):
@@ -135,25 +162,21 @@ def build(data_dir, out_dir):
     latest = editions[0] if editions else None
     dated = day_label(latest["date"]) if latest else "每日全球新闻"
     updated = "最后更新 "+stamp(latest["updated_at"], "%H:%M")+" 北京时间" if latest else "尚未发布首期"
-    intro = """<main id="main"><section class="hero">
-<div class="lead"><div class="kicker">GLOBAL NEWS · 24H</div><h1>今天的<br>全球要闻</h1>
-<p>过去 24 小时，读懂值得关注的变化。</p><a class="cta" href="#brief">查看今日简报 →</a></div>
-<div class="map"><img src="assets/world.jpg" alt="" width="840" height="425"></div>
-</section>"""
-    edition_note = f'<p class="edition">简报期次 · <time datetime="{latest["date"]}">{latest["date"]}</time></p>' if latest else ""
-    news = articles(latest["items"]) if latest else '<section class="empty"><h2>尚未发布首期</h2><p>首次采集成功后，这里会自动更新。</p></section>' + articles([]) + ''
-    write(out_dir/"index.html", shell("今日要闻",head("",dated,updated)+intro+edition_note+news+social_focus(data_dir,latest)+"</main>"))
+    intro = '<main id="main"><div class="edition-intro"><h1>今日简报</h1>'
+    edition_note = f'<p class="edition">简报期次 · <time datetime="{latest["date"]}">{latest["date"]}</time></p>' if latest else '<p>尚未发布首期</p>'
+    write(out_dir/"index.html", shell("今日要闻", head("", dated, updated)+intro+edition_note+"</div>"+edition_panels(data_dir, latest)+"</main>"))
     for issue in editions:
         d=issue["date"]
         u="发布时间 "+stamp(issue["updated_at"], "%H:%M")+" 北京时间"
-        body=head("../",day_label(d),u,True)+f'<main id="main" class="archive"><div class="kicker">PAST EDITIONS</div><h1>{d} 简报</h1><p><a href="index.html">← 返回历史归档</a></p>{articles(issue["items"])}{social_focus(data_dir,issue)}</main>'
+        body=(head("../",day_label(d),u,True)+f'<main id="main" class="archive"><div class="edition-intro"><h1>{d} 简报</h1>'
+              f'<p><a href="index.html">← 返回历史归档</a></p></div>{edition_panels(data_dir, issue)}</main>')
         write(out_dir/"archive"/f"{d}.html",shell(d+" 简报",body,"../"))
     def visible_count(issue):
         return sum(category_for_display(item) in CATEGORIES and bool(safe_url(item.get("url", "")))
                    for item in issue["items"])
 
     listing = "".join(f'<li><a href="{issue["date"]}.html"><time datetime="{issue["date"]}">{issue["date"]}</time><strong>{day_label(issue["date"])}</strong><span>{visible_count(issue)} 条报道 →</span></a></li>' for issue in editions)
-    body=head("../",dated,updated,True)+f'<main id="main" class="archive"><div class="kicker">PAST EDITIONS</div><h1>历史归档</h1><p>按日期查看往期全球新闻简报。</p><ul class="editions">{listing or "<li>尚无往期简报。</li>"}</ul></main>'
+    body=head("../",dated,updated,True,local_panels=False)+f'<main id="main" class="archive"><div class="kicker">PAST EDITIONS</div><h1>历史归档</h1><p>按日期查看往期全球新闻简报。</p><ul class="editions">{listing or "<li>尚无往期简报。</li>"}</ul></main>'
     write(out_dir/"archive"/"index.html",shell("历史归档",body,"../"))
     write(out_dir/".nojekyll","")
 

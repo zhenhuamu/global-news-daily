@@ -34,6 +34,19 @@ class SocialTests(unittest.TestCase):
         self.assertEqual([p["url"] for p in result["posts"]],
                          [f"https://bsky.app/profile/{DID}/post/key{i}" for i in (1, 2)])
 
+    def test_tech_leaders_get_space_without_dropping_other_sectors(self):
+        people = [("Executive", "tech", True, 50), ("Reporter", "tech", False, 500),
+                  ("Economist", "economy", False, 1000), ("Scientist", "science", False, 800)]
+        ids = {person[0]: f"did:plc:{str(chr(97+i))*24}" for i,person in enumerate(people)}
+        accounts = [dict(platform="Bluesky", id=ids[name], name=name, handle=name,
+                         sector=sector, leadership=leader) for name,sector,leader,_ in people]
+        scores = {ids[name]:score for name,_,_,score in people}
+        with patch.object(social, "request", side_effect=lambda _, params: {"feed":[
+            post(1, actor=params["actor"], likes=scores[params["actor"]])
+        ]}):
+            results = social.collect(accounts, NOW)["posts"]
+        self.assertEqual([p["author"] for p in results], ["Executive", "Reporter", "Economist", "Scientist"])
+
     def test_mastodon_rejects_nonpublic_and_impersonating_statuses(self):
         account = {"platform":"Mastodon", "name":"Expert", "handle":"expert@mastodon.social",
                    "host":"mastodon.social", "id":"123"}
@@ -73,7 +86,8 @@ class SocialTests(unittest.TestCase):
             url = f"https://bsky.app/profile/{DID}/post/key1"
             (data/"social"/f"{day}.json").write_text(json.dumps({"date":day, "status":"ok", "posts":[
                 dict(author="Example Expert", platform="Bluesky", handle="example.com",
-                     published_at=NOW.isoformat(), excerpt="Policy <test>", url=url)
+                     published_at=NOW.isoformat(), excerpt="Policy <test>", excerpt_zh="政策 <译文>",
+                     language="en", role="某公司 CEO", sector="tech", url=url)
             ]}))
             build(data, root/"site")
             for page in (root/"site"/"index.html", root/"site"/"archive"/f"{day}.html"):
@@ -81,5 +95,8 @@ class SocialTests(unittest.TestCase):
                 self.assertIn('id="social-focus"',html)
                 self.assertIn('Example Expert',html)
                 self.assertIn('Policy &lt;test&gt;',html)
+                self.assertIn('政策 &lt;译文&gt;',html)
+                self.assertIn('某公司 CEO',html)
+                self.assertLess(html.index('Policy &lt;test&gt;'),html.index('政策 &lt;译文&gt;'))
                 self.assertIn(f'href="{url}" target="_blank"',html)
             self.assertIn('0 条报道',(root/"site"/"archive"/"index.html").read_text())

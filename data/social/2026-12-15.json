@@ -1,54 +1,136 @@
 {
   "date": "2026-12-15",
-  "status": "ok",
+  "status": "partial",
   "posts": [
+    {
+      "author": "Dan Gillmor",
+      "platform": "Mastodon",
+      "handle": "dangillmor@mastodon.social",
+      "published_at": "2026-12-15T00:25:43.223000+00:00",
+      "excerpt": "…on the history of KDE, one of the major Linux-based computing environments. Note that it's served via a PeerTube instance...",
+      "url": "https://mastodon.social/@dangillmor/117787482077586989",
+      "role": "科技与媒体研究者",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…讲的是 KDE 的发展史。KDE 是主要的基于 Linux 的桌面环境之一。注意，这个视频由一个 PeerTube 实例提供…"
+    },
+    {
+      "author": "Kaja Kallas",
+      "platform": "Bluesky",
+      "handle": "kajakallas.bsky.social",
+      "published_at": "2026-12-14T08:18:47.821000+00:00",
+      "excerpt": "…The package targets crypto, energy and banks, and introduces visa bans for Russian athletes and ex-combatants.",
+      "url": "https://bsky.app/profile/did:plc:5ba3zjugf4kis434frdolgr3/post/3n4misiffqc2u",
+      "role": "欧盟外交与安全政策高级代表",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…这套措施针对加密货币、能源和银行业，并对俄罗斯运动员和前参战人员实施签证禁令。"
+    },
+    {
+      "author": "Eric Topol",
+      "platform": "Bluesky",
+      "handle": "erictopol.bsky.social",
+      "published_at": "2026-12-14T19:32:45.276000+00:00",
+      "excerpt": "Real cures are exceptionally rare in medicine.…",
+      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n4nohmlp222v",
+      "role": "医学研究者",
+      "sector": "health",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "医学上，真正能治愈疾病的情况极为罕见…"
+    },
+    {
+      "author": "Mark Carney",
+      "platform": "Bluesky",
+      "handle": "mark-carney.bsky.social",
+      "published_at": "2026-12-14T16:58:02.566000+00:00",
+      "excerpt": "Building a stronger, more affordable economy.…",
+      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n4nfsxute22s",
+      "role": "加拿大总理",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "打造更强劲、让生活成本更可负担的经济…"
+    },
     {
       "author": "Ursula von der Leyen",
       "platform": "Bluesky",
       "handle": "vonderleyen.ec.europa.eu",
       "published_at": "2026-12-14T21:47:55.924000+00:00",
-      "excerpt": "Great to see you, dear @mark-carney.bsky.social and congratulations again on your…",
-      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n4nvzdhyjk2l"
+      "excerpt": "…Europe and Canada have never been closer.…",
+      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n4nvzdhyjk2l",
+      "role": "欧盟委员会主席",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…欧洲和加拿大的关系从未如此紧密…"
+    },
+    {
+      "author": "Mark Carney",
+      "platform": "Bluesky",
+      "handle": "mark-carney.bsky.social",
+      "published_at": "2026-12-14T14:31:15.522000+00:00",
+      "excerpt": "In Florida for the G20 Summit. We’re here to strengthen our partnerships, to create new opportunities…",
+      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n4n5mit4ik2s",
+      "role": "加拿大总理",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "在佛罗里达州参加二十国集团峰会。我们来这里是为了加强伙伴关系，创造新的机会…"
     },
     {
       "author": "Ursula von der Leyen",
       "platform": "Bluesky",
       "handle": "vonderleyen.ec.europa.eu",
       "published_at": "2026-12-14T21:15:55.107000+00:00",
-      "excerpt": "Dear Prime Minister Sanae Takaichi, in today’s world, trust is a strategic asset. Europe…",
-      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n4nua3n7qk2l"
+      "excerpt": "…Europe and Japan should make the most of it.…",
+      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n4nua3n7qk2l",
+      "role": "欧盟委员会主席",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…欧洲和日本应该充分把握这个机会…"
     },
     {
-      "author": "Steve Vladeck",
+      "author": "Kaja Kallas",
       "platform": "Bluesky",
-      "handle": "stevevladeck.bsky.social",
-      "published_at": "2026-12-14T12:35:50.646000+00:00",
-      "excerpt": "\"A Court whose authority depends on the perception that it decides cases according to…",
-      "url": "https://bsky.app/profile/did:plc:nwnlnixtjh3qhkwpz2uy5uwv/post/3n4mx64qncc2z"
-    },
-    {
-      "author": "Bellingcat",
-      "platform": "Bluesky",
-      "handle": "bellingcat.com",
-      "published_at": "2026-12-14T10:05:11.774000+00:00",
-      "excerpt": "People love seeing how we investigate. What if a newsroom shared every step of its…",
-      "url": "https://bsky.app/profile/did:plc:sb54dpdfefflykmf5bcfvr7t/post/3n4moqqmbrc2s"
+      "handle": "kajakallas.bsky.social",
+      "published_at": "2026-12-14T15:43:36.666000+00:00",
+      "excerpt": "…Tehran also seeks to export chaos to European countries.",
+      "url": "https://bsky.app/profile/did:plc:5ba3zjugf4kis434frdolgr3/post/3n4nbnuubxc2a",
+      "role": "欧盟外交与安全政策高级代表",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…德黑兰也试图把混乱扩散到欧洲国家。"
     },
     {
       "author": "António Costa",
       "platform": "Bluesky",
       "handle": "eucopresident.consilium.europa.eu",
       "published_at": "2026-12-14T23:01:41.318000+00:00",
-      "excerpt": "A great pleasure to meet Prime Minister Carney and congratulate him on being awarded the…",
-      "url": "https://bsky.app/profile/did:plc:fw7xt52fifjxrmre5yfmbdfk/post/3n4o257uafk2u"
+      "excerpt": "…His leadership and personal commitment have been instrumental in bringing Europe and Canada closer together.",
+      "url": "https://bsky.app/profile/did:plc:fw7xt52fifjxrmre5yfmbdfk/post/3n4o257uafk2u",
+      "role": "欧洲理事会主席",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…他的领导和个人投入，在推动欧洲和加拿大走得更近方面发挥了关键作用。"
     },
     {
       "author": "António Costa",
       "platform": "Bluesky",
       "handle": "eucopresident.consilium.europa.eu",
       "published_at": "2026-12-14T23:46:37.788000+00:00",
-      "excerpt": "Always a pleasure to meet my good friend Prime Minister Støre on the margins of the #G20…",
-      "url": "https://bsky.app/profile/did:plc:fw7xt52fifjxrmre5yfmbdfk/post/3n4o4nlfxv22k"
+      "excerpt": "Always a pleasure to meet my good friend Prime Minister Støre on the margins of the #G20 Summit.…",
+      "url": "https://bsky.app/profile/did:plc:fw7xt52fifjxrmre5yfmbdfk/post/3n4o4nlfxv22k",
+      "role": "欧洲理事会主席",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "很高兴在二十国集团峰会期间见到我的老朋友斯托尔首相…"
     }
   ]
 }
