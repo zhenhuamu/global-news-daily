@@ -11,8 +11,10 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 CHINA = ZoneInfo("Asia/Shanghai")
 if __package__:
+    from .study import render as render_study
     from .topics import AI_TECH, CATEGORIES, TOPICS, WINDOW_HOURS, category_for_display
 else:
+    from study import render as render_study
     from topics import AI_TECH, CATEGORIES, TOPICS, WINDOW_HOURS, category_for_display
 WEEKDAYS = "一二三四五六日"
 DEFAULT_DESK = "ai-tech"
@@ -56,6 +58,7 @@ def head(prefix, dated, updated, active, day=None, archive_index=False):
         current = ' aria-current="page"' if active == slug else ""
         href = prefix + page_for(slug) if archive_index else page_for(slug, day)
         links.append(f'<a href="{href}"{current} data-desk="{slug}">{label}</a>')
+    study_current = ' aria-current="page"' if active == "study" else ""
     archive_current = ' aria-current="page"' if archive_index else ""
     archive_href = "index.html" if day or archive_index else "archive/index.html"
     return f"""<header class="masthead">
@@ -63,14 +66,15 @@ def head(prefix, dated, updated, active, day=None, archive_index=False):
 <a class="brand" href="{prefix}index.html">全球新闻日报 <small>THE GLOBAL BRIEF</small></a>
 <div class="tag">公开来源 · 每日更新</div></header>
 <nav class="edition-nav" aria-label="新闻栏目">{"".join(links)}
-<a href="{archive_href}"{archive_current}>历史归档</a></nav>"""
+<a href="{archive_href}"{archive_current}>历史归档</a><a href="{prefix}study.html"{study_current}>学习计划</a></nav>"""
 
 
-def shell(title, body, prefix="", hours=WINDOW_HOURS):
+def shell(title, body, prefix="", hours=WINDOW_HOURS, description=None):
+    description = description or f"每日全球新闻简报，覆盖过去 {hours} 小时，附报道原文。"
     return f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}｜全球新闻日报</title>
-<meta name="description" content="每日全球新闻简报，覆盖过去 {hours} 小时，附报道原文。">
+<meta name="description" content="{escape(description, quote=True)}">
 <link rel="stylesheet" href="{prefix}assets/style.css">
 <script defer src="{prefix}assets/legacy-links.js"></script></head>
 <body><a class="skip" href="#main">跳到正文</a><div class="wrap">{body}
@@ -214,6 +218,8 @@ def build(data_dir, out_dir):
     listing = "".join(f'<li><a href="{issue["date"]}.html"><time datetime="{issue["date"]}">{issue["date"]}</time><strong>{day_label(issue["date"])}</strong><span>{visible_count(issue)} 条报道 →</span></a></li>' for issue in editions)
     body=head("../",dated,updated,None,archive_index=True)+f'<main id="main" class="archive"><div class="kicker">PAST EDITIONS</div><h1>历史归档</h1><p>按日期查看往期全球新闻简报。</p><ul class="editions">{listing or "<li>尚无往期简报。</li>"}</ul></main>'
     write(out_dir/"archive"/"index.html",shell("历史归档",body,"../"))
+    learning = head("", "上海小学二年级", "原创每日练习", "study")+render_study()
+    write(out_dir/"study.html",shell("学习计划",learning,description="上海小学二年级上学期。每天各练一道语文、数学、英语题，附参考答案和思路。"))
     write(out_dir/".nojekyll","")
 
 
