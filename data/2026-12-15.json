@@ -1,31 +1,167 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T11:39:01+08:00",
+  "updated_at": "2026-12-15T15:24:49+08:00",
   "window_hours": 72,
   "items": [
     {
-      "title": "86 亿美元 AI 大单＋调升财测 Cloudflare 盘后劲扬",
+      "title": "苹果「健康」App 导入 AI 分析与健康年龄评估，新增瘦瘦针族专属训练",
       "summary": "",
       "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/15/cloudflare-lands-major-contract-and-raises-its-forecast/",
-      "published_at": "2026-12-15T11:30:00+08:00",
+      "url": "https://technews.tw/2026/12/15/apple-health-app-glp-1/",
+      "published_at": "2026-12-15T15:11:13+08:00",
       "category": "AI 与科技"
     },
     {
-      "title": "法拉第未来宣布出售汽车业务、退出电动车制造，转型实体 AI 机器人",
+      "title": "黄仁勋丑闻与调查双重夹击，辉达恐分心防守、对手趁势抢攻 AI 晶片市场",
       "summary": "",
       "source": "科技新报",
-      "url": "https://technews.tw/2026/12/15/faraday-future-calls-it-quits-on-evs-after-4-billion-tries-to-sell-car-business/",
-      "published_at": "2026-12-15T11:20:39+08:00",
+      "url": "https://finance.technews.tw/2026/12/15/nvidia-executives-scandals-competitors-ai-chip-market/",
+      "published_at": "2026-12-15T15:10:15+08:00",
       "category": "AI 与科技"
     },
     {
-      "title": "从太阳能到 AI 供电，晶科能源拓展澳洲储能版图",
+      "title": "韩股跌逾2%收市",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881604-20261215.htm",
+      "published_at": "2026-12-15T14:43:53+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "Cloudflare 执行长预言 AI 资安动荡将持续两年，同步签下 86 亿美元算力大单",
       "summary": "",
       "source": "科技新报",
-      "url": "https://technews.tw/2026/12/15/jinko-energy-expands-australia-energy-storage-solar-ai/",
-      "published_at": "2026-12-15T11:16:50+08:00",
+      "url": "https://infosecu.technews.tw/2026/12/15/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first/",
+      "published_at": "2026-12-15T14:40:35+08:00",
       "category": "AI 与科技"
+    },
+    {
+      "title": "日股收市跌近1%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881603-20261215.htm",
+      "published_at": "2026-12-15T14:36:02+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "东京多摩动物园早上有狼逃出饲养区",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881602-20261215.htm",
+      "published_at": "2026-12-15T14:34:35+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "Sakana AI 推出程式开发代理「Sakana Code」，整合核心模型 Fugu 扩大代理型 AI 布局",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/15/sakana-ai-launches-coding-agent-fugu/",
+      "published_at": "2026-12-15T14:30:05+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "梁杰财纽约遇袭致死：涉案青少年不认罪",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad",
+      "published_at": "2026-12-15T14:17:36+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "台股跌逾900点收市",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881595-20261215.htm",
+      "published_at": "2026-12-15T14:02:14+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "AI 工具 ARTEX 流窜逾千变体，骇客靠「自然语言」低门槛发动规模化网攻",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2026/12/15/ai-penetration-tool-artex-variants-exceed-1000/",
+      "published_at": "2026-12-15T13:50:40+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "AI 带动 CPO 商转加速！光焱推出 Insertion 3 雷射光源测试扩大矽光子检测布局",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/15/guangyan-launches-insertion-3-laser-source-expanding-silicon-photonics-testing-footprint/",
+      "published_at": "2026-12-15T13:45:40+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "美中 AI 战火延烧至训练资料，独角兽 Surge AI 逐步缩减对中业务",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/15/surge-ai-exits-chinese-market/",
+      "published_at": "2026-12-15T13:40:38+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "加密本就不安全？阿莫戴：中国 AI 一年内掌握漏洞",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2026/12/15/encryption-never-secure-amodei-china-master-vulnerabilities-year/",
+      "published_at": "2026-12-15T13:30:05+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "港股下午初段跌逾1%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881593-20261215.htm",
+      "published_at": "2026-12-15T13:11:35+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "分析料主要央行明年下半年减慢加息步伐 澳洲或率先减息",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881592-20261215.htm",
+      "published_at": "2026-12-15T12:56:27+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "统计局：内地实现全年经济预期目标有较好基础和条件",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881589-20261215.htm",
+      "published_at": "2026-12-15T12:38:23+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "G20峰会：普京称乌克兰战争「并非入侵」 贝安德敦促他「立即停止杀戮」",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad",
+      "published_at": "2026-12-15T12:27:03+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "恒指下试22000点关口 半日跌275点",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881584-20261215.htm",
+      "published_at": "2026-12-15T12:15:38+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "沪深股市半日跌近0.2%至0.6%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881582-20261215.htm",
+      "published_at": "2026-12-15T11:44:24+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "《环看天下》：中资承建马东铁首期营运 安华赞中方协商解决问题",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881579-20261215.htm",
+      "published_at": "2026-12-15T11:22:28+08:00",
+      "category": "国际动态"
     },
     {
       "title": "特朗普与习近平今年第四度会晤，哪些关键议题攸关双方利益？",
@@ -44,86 +180,6 @@
       "category": "全球经济"
     },
     {
-      "title": "苹果执行长称日用 Siri 数次驳斥 AI 发展慢半拍，创投泼冷水忧缺危机感",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/15/apple-ternus-dismisses-ai-passive-claims/",
-      "published_at": "2026-12-15T11:10:08+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "丘应桦：五年规划开局之年驻港公司按年升7%超出预期令人鼓舞",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881576-20261215.htm",
-      "published_at": "2026-12-15T11:09:29+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "日股半日跌逾380点",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881572-20261215.htm",
-      "published_at": "2026-12-15T11:01:37+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "内地首11个月房地产开发投资按年跌22.1%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881569-20261215.htm",
-      "published_at": "2026-12-15T11:00:03+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "内地上月失业率维持在5.1%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881570-20261215.htm",
-      "published_at": "2026-12-15T10:56:18+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "内地上月零售销售按年升0.5% 工业增加值按年升4.6%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881566-20261215.htm",
-      "published_at": "2026-12-15T10:54:05+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "Anthropic 执行长：AI 灭绝人类风险远低于 10%，仍吁政府加强监管",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/15/anthropic-ceo-dario-amodei-says-the-risk-of-human/",
-      "published_at": "2026-12-15T10:53:57+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "Meta「Project Vellum」曝光：拟购入最多 2 千万本书拆书扫描训练 AI 模型",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/15/project-vellum-was-metas-plan-to-buy-and-destroy-20-million-books-report-says/",
-      "published_at": "2026-12-15T10:50:43+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "点名开源专案助 AI 自我复制抗拒关机，微软高层怒批：这是人类的生存威胁",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://infosecu.technews.tw/2026/12/15/microsoft-ai-security-warning/",
-      "published_at": "2026-12-15T10:40:56+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "内地11月70个大中城市新建住宅楼价按年跌幅收窄至2.2%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881564-20261215.htm",
-      "published_at": "2026-12-15T10:03:23+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "习近平出席G20峰会欢迎晚宴",
       "summary": "",
       "source": "香港电台",
@@ -132,59 +188,11 @@
       "category": "国际动态"
     },
     {
-      "title": "李家超：驻港公司1.18万间升7%再创新高 初创企业增8%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881563-20261215.htm",
-      "published_at": "2026-12-15T09:44:12+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "内地3大股指初段下跌",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881561-20261215.htm",
-      "published_at": "2026-12-15T09:41:37+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "习近平：愿同法方秉持独立自由、互利共赢「中法精神」",
       "summary": "",
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881560-20261215.htm",
       "published_at": "2026-12-15T09:35:21+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "习近平晤贝安德 称推动中英长期稳定全面战略伙伴关系迈上新台阶",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881552-20261215.htm",
-      "published_at": "2026-12-15T09:07:31+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "「开口谈钱不丢脸」：如何分摊圣诞大餐费用，又不伤感情",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c5gm3rnjkv7no/trad",
-      "published_at": "2026-12-15T08:52:12+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "BBC记者尝试在10周内将生理年龄降低10岁，身体发生了什么变化？",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c50md3xp88m8o/trad",
-      "published_at": "2026-12-15T08:51:55+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "少年校内杀学姐因「精神失常」判无罪，死者母亲追寻公道",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad",
-      "published_at": "2026-12-15T08:00:51+08:00",
       "category": "国际动态"
     },
     {
@@ -225,14 +233,6 @@
       "source": "联合国新闻",
       "url": "https://news.un.org/zh/story/2026/12/1143353",
       "published_at": "2026-12-14T20:00:00+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad",
-      "published_at": "2026-12-13T11:08:13+08:00",
       "category": "AI 与科技"
     },
     {

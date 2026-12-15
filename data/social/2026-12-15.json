@@ -4,19 +4,6 @@
   "status": "ok",
   "posts": [
     {
-      "author": "Ed Zitron",
-      "platform": "Bluesky",
-      "handle": "edzitron.com",
-      "published_at": "2026-12-12T05:20:01.628000+00:00",
-      "excerpt": "…told business and finance partners Nvidia was considering financial support www.wsj.com/tech/softban...",
-      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n4h5uy6ls22s",
-      "role": "科技行业评论员",
-      "sector": "tech",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "…老商业和金融伙伴Nvidia正在考虑提供财政支助 www.wsj.com/tech/softban..."
-    },
-    {
       "author": "Simon Willison",
       "platform": "Bluesky",
       "handle": "simonwillison.net",
@@ -69,19 +56,6 @@
       "excerpt_zh": "医学上，真正能治愈疾病的情况极为罕见…"
     },
     {
-      "author": "Mark Carney",
-      "platform": "Bluesky",
-      "handle": "mark-carney.bsky.social",
-      "published_at": "2026-12-14T16:58:02.566000+00:00",
-      "excerpt": "Building a stronger, more affordable economy.…",
-      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n4nfsxute22s",
-      "role": "加拿大总理",
-      "sector": "policy",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "打造更强劲、让生活成本更可负担的经济…"
-    },
-    {
       "author": "Ursula von der Leyen",
       "platform": "Bluesky",
       "handle": "vonderleyen.ec.europa.eu",
@@ -93,6 +67,19 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "…欧洲和加拿大的关系从未如此紧密…"
+    },
+    {
+      "author": "Mark Carney",
+      "platform": "Bluesky",
+      "handle": "mark-carney.bsky.social",
+      "published_at": "2026-12-14T16:58:02.566000+00:00",
+      "excerpt": "Building a stronger, more affordable economy.…",
+      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n4nfsxute22s",
+      "role": "加拿大总理",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "打造更强劲、让生活成本更可负担的经济…"
     },
     {
       "author": "Mark Carney",
@@ -121,17 +108,30 @@
       "excerpt_zh": "…欧洲与塞尔维亚人民团结一致…"
     },
     {
-      "author": "Ed Zitron",
+      "author": "Steve Vladeck",
       "platform": "Bluesky",
-      "handle": "edzitron.com",
-      "published_at": "2026-12-12T03:51:07.359000+00:00",
-      "excerpt": "…can’t get an NVIDIA backstop",
-      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n4gyvyzkrc2y",
-      "role": "科技行业评论员",
-      "sector": "tech",
+      "handle": "stevevladeck.bsky.social",
+      "published_at": "2026-12-14T12:35:50.646000+00:00",
+      "excerpt": "\"A Court whose authority depends on the perception that it decides cases according to neutral procedural rules can’t afford (and…",
+      "url": "https://bsky.app/profile/did:plc:nwnlnixtjh3qhkwpz2uy5uwv/post/3n4mx64qncc2z",
+      "role": "美国联邦司法学者",
+      "sector": "policy",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "…无法获得 NVIDIA 支持"
+      "excerpt_zh": "\"法院的权威取决于它根据中立的程序规则裁决案件的看法,法院承担不起(和…"
+    },
+    {
+      "author": "Gavin Newsom（州长办公室）",
+      "platform": "Bluesky",
+      "handle": "governor.ca.gov",
+      "published_at": "2026-12-12T17:18:01.961000+00:00",
+      "excerpt": "…California is creating jobs and transforming abandoned sites into parks, murals, and cleaner public spaces.",
+      "url": "https://bsky.app/profile/did:plc:mojhr33bx3rw4dxxpehd32qz/post/3n4ifyusl2s25",
+      "role": "加州州长办公室",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…加利福尼亚州正在创造就业机会,并将废弃的场地转变为公园、壁画和清洁的公共空间。"
     }
   ]
 }
