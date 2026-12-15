@@ -4,6 +4,12 @@ on:
     - cron: '30 7 * * *'
       timezone: 'Asia/Shanghai'
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/**'
+      - 'web/**'
+      - 'feeds.json'
+      - '.github/workflows/publish.yml'
   pull_request:
 
 permissions:

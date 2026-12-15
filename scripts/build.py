@@ -10,7 +10,10 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 CHINA = ZoneInfo("Asia/Shanghai")
-CATEGORIES = ("国际动态", "全球经济", "气候与科技")
+if __package__:
+    from .topics import TOPICS, category_for_display
+else:
+    from topics import TOPICS, category_for_display
 WEEKDAYS = "一二三四五六日"
 
 
@@ -39,6 +42,7 @@ def head(prefix, dated, updated, archive=False):
 <a class="brand" href="{prefix}index.html">全球新闻日报 <small>THE GLOBAL BRIEF</small></a>
 <div class="tag">公开来源 · 每日更新</div></header>
 <nav aria-label="主导航"><a href="{prefix}index.html"{home_attr}>今日要闻</a>
+<a href="{prefix}index.html#ai-tech">AI 与科技</a>
 <a href="{prefix}archive/index.html"{archive_attr}>历史归档</a></nav>"""
 
 
@@ -55,10 +59,10 @@ def shell(title, body, prefix=""):
 
 def articles(items):
     output = []
-    for cat in CATEGORIES:
+    for slug, cat in TOPICS:
         cards = []
         for item in items:
-            if item.get("category") != cat:
+            if category_for_display(item) != cat:
                 continue
             url = safe_url(item.get("url", ""))
             if not url:
@@ -72,7 +76,7 @@ def articles(items):
             a = escape(url, quote=True)
             cards.append(f'<article><h3><a href="{a}" rel="noopener noreferrer">{title}</a></h3>{snippet}<div class="meta">{source} · {pub}</div><a class="origin" href="{a}" rel="noopener noreferrer" aria-label="阅读原文：{title_attr}">阅读原文 ↗</a></article>')
         content = "".join(cards) or '<p class="muted">本期暂无该主题条目。</p>'
-        output.append(f'<section class="desk"><h2>{cat}</h2>{content}</section>')
+        output.append(f'<section class="desk" id="{slug}" aria-labelledby="{slug}-title"><h2 id="{slug}-title">{cat}</h2>{content}</section>')
     return '<div class="desks" id="brief">'+"".join(output)+'</div>'
 
 
@@ -100,7 +104,7 @@ def build(data_dir, out_dir):
 <div class="map"><img src="assets/world.jpg" alt="" width="840" height="425"></div>
 </section>"""
     edition_note = f'<p class="edition">简报期次 · <time datetime="{latest["date"]}">{latest["date"]}</time></p>' if latest else ""
-    news = articles(latest["items"]) if latest else '<section id="brief" class="empty"><h2>尚未发布首期</h2><p>首次采集成功后，这里会自动更新。</p></section>'
+    news = articles(latest["items"]) if latest else '<section class="empty"><h2>尚未发布首期</h2><p>首次采集成功后，这里会自动更新。</p></section>' + articles([]) + ''
     write(out_dir/"index.html", shell("今日要闻",head("",dated,updated)+intro+edition_note+news+"</main>"))
     for issue in editions:
         d=issue["date"]

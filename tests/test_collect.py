@@ -59,7 +59,7 @@ class CollectTests(unittest.TestCase):
                     return ATOM
                 raise TimeoutError("offline")
 
-            bad = dict(name="丙", url="https://c.example/rss", category="气候与科技")
+            bad = dict(name="丙", url="https://c.example/rss", category="AI 与科技")
             with patch.object(collect, "fetch", side_effect=read):
                 context = root / "private" / "context.json"
                 output = collect.run(FEEDS + [bad], root / "data", NOW, context)

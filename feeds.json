@@ -20,7 +20,8 @@
   {
     "name": "科技新报",
     "url": "https://technews.tw/feed/",
-    "category": "气候与科技"
+    "category": "AI 与科技",
+    "classify": true
   },
   {
     "name": "BBC 中文",

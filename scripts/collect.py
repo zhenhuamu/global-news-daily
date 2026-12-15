@@ -20,12 +20,14 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
+if __package__:
+    from .topics import AI, AI_TECH, CATEGORIES, classify_topic
+else:
+    from topics import AI, AI_TECH, CATEGORIES, classify_topic
+
 ROOT = Path(__file__).resolve().parents[1]
 CST = timezone(timedelta(hours=8))
-CATEGORIES = ("国际动态", "全球经济", "气候与科技")
 MAX_BYTES = 3 * 1024 * 1024
-SCIENCE = re.compile("气候|氣候|气温|氣溫|降雨|暴雨|洪水|干旱|乾旱|台风|颱風|太阳能|污染|海洋|科技|芯片|晶片|深度伪造|人工智能|人工智慧|碳排|太空|卫星|衛星|量子|\\bAI\\b", re.I)
-ECONOMY = re.compile("经济|經濟|关税|關稅|贸易|貿易|出口|进口|進口|油价|油價|通胀|通脹|利率|央行|金融|汇率|匯率|债务|債務|供应链|供應鏈")
 
 
 def fetch(url):
@@ -126,10 +128,7 @@ def parse(raw, feed, now, descriptions=None):
                 continue
             category = feed["category"]
             if feed.get("classify"):
-                if SCIENCE.search(title):
-                    category = CATEGORIES[2]
-                elif ECONOMY.search(title):
-                    category = CATEGORIES[1]
+                category = classify_topic(title, category)
             if descriptions is not None:
                 descriptions[url] = plain(fields.get("description") or fields.get("summary", ""), 280)
             result.append(dict(title=title, summary="", source=feed["name"], url=url,
@@ -172,7 +171,10 @@ def select(rows):
         pool = [row for row in unique if row["category"] == category]
         count = Counter()
         for _ in range(min(4, len(pool))):
-            row = min(pool, key=lambda item: count[item["source"]])
+            row = min(pool, key=lambda item: (
+                category == AI_TECH and not AI.search(item["title"]),
+                count[item["source"]],
+            ))
             count[row["source"]] += 1
             selected.append(row)
             pool.remove(row)
