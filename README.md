@@ -1,1 +1,31 @@
-# global-news-daily
+# 全球新闻日报 · The Global Brief
+
+一个不用服务器和数据库的静态新闻站：今日要闻、按日归档、最后一次成功更新时间、每条报道的来源和原文。只收最近 24 小时的全球新闻，不包含 A 股选股。
+
+## 发布到自己的 GitHub
+
+1. 在自己的账号下创建一个新的公开仓库，例如 `global-news-daily`。用本目录作为仓库根目录，确保隐藏的 `.github/workflows/publish.yml` 也被提交；不要提交本地密钥。
+2. 仓库 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**。
+3. 打开 **Actions → Update and publish the daily brief → Run workflow**，选默认分支。首次工作流成功后，在 **Settings → Pages** 查看网址。仓库自带的工作流计划在北京时间每天 07:30 启动；GitHub 排队可能延迟。
+4. 如果仓库规则不允许 GitHub Actions 向默认分支写入，归档提交会失败。建议使用专门的新仓库，而非更改已有项目的保护规则。
+
+不创建占位新闻。至少有两个新闻源提供可用的近期条目，且采集、构建成功后，才保存新期次并部署。失败时保留上一版；同日在同一日期文件中更新。旧期次保存在 `data/`，不是存在浏览器缓存里。公开仓库长期（60 天）无活动可能使 GitHub 暂停定时工作流，可在 Actions 手动启用。
+
+## 默认免费模式与可选摘要
+
+- 不配置密钥也能自动收集、去重、分类和发布来源标题、时间及原文链接；不复制媒体正文和图片。简繁处理有赖运行环境提供 ICU 的 `uconv`。
+- 如想开启逐条的简体中文短摘要，在 **Settings → Secrets and variables → Actions** 新建 **Secret** `OPENAI_API_KEY`，并在 **Variables** 新建 `OPENAI_MODEL`，填可用且支持 Structured Outputs 的模型 ID。此功能可另行产生 API 费用，和 ChatGPT 套餐分开。密钥请只在 GitHub 设置填写，不发到聊天。未配置或摘要请求失败时，照常显示标题和原文链接。采集到的导语仅在 GitHub runner 临时保存，不进入仓库或站点；AI 摘要应对照原文。
+- `feeds.json` 可独立增删来源。转载条款与来源内容可能变化；站点应优先链接回原文，不转发未经授权的正文。
+
+## 本地运行
+
+```bash
+python3 -m unittest discover -s tests -v
+python3 scripts/collect.py --data-dir data
+python3 scripts/build.py
+python3 -m http.server 8000 --directory dist
+```
+
+访问 http://localhost:8000 。脚本使用 Python 3.12 标准库。
+
+官方文档：[GitHub Pages 自定义工作流](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) · [GitHub Actions 定时触发](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)。

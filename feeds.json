@@ -1,0 +1,32 @@
+[
+  {
+    "name": "联合国新闻",
+    "url": "https://news.un.org/feed/subscribe/zh/news/all/rss.xml",
+    "category": "国际动态",
+    "prefer_guid": true,
+    "classify": true
+  },
+  {
+    "name": "香港电台",
+    "url": "https://rthk.hk/rthk/news/rss/c_expressnews_cinternational.xml",
+    "category": "国际动态",
+    "classify": true
+  },
+  {
+    "name": "香港电台",
+    "url": "https://rthk.hk/rthk/news/rss/c_expressnews_cfinance.xml",
+    "category": "全球经济"
+  },
+  {
+    "name": "科技新报",
+    "url": "https://technews.tw/feed/",
+    "category": "气候与科技"
+  },
+  {
+    "name": "BBC 中文",
+    "url": "https://feeds.bbci.co.uk/zhongwen/trad/rss.xml",
+    "article_hosts": ["www.bbc.com", "www.bbc.co.uk"],
+    "category": "国际动态",
+    "classify": true
+  }
+]

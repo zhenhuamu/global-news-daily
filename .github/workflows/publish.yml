@@ -1,0 +1,94 @@
+name: Update and publish the daily brief
+on:
+  schedule:
+    - cron: '30 7 * * *'
+      timezone: 'Asia/Shanghai'
+  workflow_dispatch:
+  pull_request:
+
+permissions:
+  contents: read
+concurrency:
+  group: daily-brief-${{ github.event_name == 'pull_request' && github.ref || 'publish' }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test with offline fixtures
+        run: python -m unittest discover -s tests -v
+      - name: Verify static build
+        run: python scripts/build.py --out /tmp/news-check
+
+  build:
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/configure-pages@v5
+      - name: Enable simplified Chinese conversion when available
+        run: |
+          if ! command -v uconv >/dev/null; then
+            (sudo apt-get update -qq && sudo apt-get install -y -qq icu-devtools) || echo "::warning::ICU unavailable; retaining original titles."
+          fi
+      - name: Collect and validate the latest 24 hours
+        env:
+          USE_AI_SUMMARIES: ${{ vars.OPENAI_MODEL != '' }}
+        run: |
+          if [[ "$USE_AI_SUMMARIES" == "true" ]]; then
+            python scripts/collect.py --data-dir data --context "$RUNNER_TEMP/news-context.json"
+          else
+            python scripts/collect.py --data-dir data
+          fi
+      - name: Add optional Chinese summaries
+        if: vars.OPENAI_MODEL != ''
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+        run: python -m scripts.summarize --data-dir data --context "$RUNNER_TEMP/news-context.json"
+      - name: Build the static site
+        run: python scripts/build.py
+      - name: Keep successfully built editions in Git
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update daily edition'
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
