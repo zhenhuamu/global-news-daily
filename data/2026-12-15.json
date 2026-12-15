@@ -1,7 +1,63 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T10:42:01+08:00",
+  "updated_at": "2026-12-15T11:12:48+08:00",
   "items": [
+    {
+      "title": "苹果执行长称日用 Siri 数次驳斥 AI 发展慢半拍，创投泼冷水忧缺危机感",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/15/apple-ternus-dismisses-ai-passive-claims/",
+      "published_at": "2026-12-15T11:10:08+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "日股半日跌逾380点",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881572-20261215.htm",
+      "published_at": "2026-12-15T11:01:37+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "内地首11个月房地产开发投资按年跌22.1%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881569-20261215.htm",
+      "published_at": "2026-12-15T11:00:03+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "内地上月失业率维持在5.1%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881570-20261215.htm",
+      "published_at": "2026-12-15T10:56:18+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "内地上月零售销售按年升0.5% 工业增加值按年升4.6%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881566-20261215.htm",
+      "published_at": "2026-12-15T10:54:05+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "Anthropic 执行长：AI 灭绝人类风险远低于 10%，仍吁政府加强监管",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/15/anthropic-ceo-dario-amodei-says-the-risk-of-human/",
+      "published_at": "2026-12-15T10:53:57+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "Meta「Project Vellum」曝光：拟购入最多 2 千万本书拆书扫描训练 AI 模型",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/15/project-vellum-was-metas-plan-to-buy-and-destroy-20-million-books-report-says/",
+      "published_at": "2026-12-15T10:50:43+08:00",
+      "category": "AI 与科技"
+    },
     {
       "title": "点名开源专案助 AI 自我复制抗拒关机，微软高层怒批：这是人类的生存威胁",
       "summary": "",
@@ -67,22 +123,6 @@
       "category": "AI 与科技"
     },
     {
-      "title": "AI 资料中心走出美国，印度成下一个主战场",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/15/ai-data-centre-aws-india/",
-      "published_at": "2026-12-15T10:00:11+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "AI 用电成长考验电网韧性，台电推动供需有效配置",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/15/taipower-power-grid-ai-data-center/",
-      "published_at": "2026-12-15T10:00:01+08:00",
-      "category": "AI 与科技"
-    },
-    {
       "title": "李家超：驻港公司1.18万间升7%再创新高 初创企业增8%",
       "summary": "",
       "source": "香港电台",
@@ -97,14 +137,6 @@
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881561-20261215.htm",
       "published_at": "2026-12-15T09:41:37+08:00",
       "category": "全球经济"
-    },
-    {
-      "title": "AI 窃听疑虑难消 Apple Watch 两大新功能延后上线",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/15/ai-eavesdropping-concerns-apple-watch-delays-new-features/",
-      "published_at": "2026-12-15T09:40:38+08:00",
-      "category": "AI 与科技"
     },
     {
       "title": "习近平：愿同法方秉持独立自由、互利共赢「中法精神」",
@@ -131,36 +163,12 @@
       "category": "全球经济"
     },
     {
-      "title": "人民币中间价微跌",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881554-20261215.htm",
-      "published_at": "2026-12-15T09:25:28+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "港金公开喊价全日休市",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881553-20261215.htm",
-      "published_at": "2026-12-15T09:21:14+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "习近平晤贝安德 称推动中英长期稳定全面战略伙伴关系迈上新台阶",
       "summary": "",
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881552-20261215.htm",
       "published_at": "2026-12-15T09:07:31+08:00",
       "category": "国际动态"
-    },
-    {
-      "title": "台股初段跌近600点",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881550-20261215.htm",
-      "published_at": "2026-12-15T09:06:51+08:00",
-      "category": "全球经济"
     },
     {
       "title": "「开口谈钱不丢脸」：如何分摊圣诞大餐费用，又不伤感情",
@@ -177,14 +185,6 @@
       "url": "https://www.bbc.com/zhongwen/articles/c50md3xp88m8o/trad",
       "published_at": "2026-12-15T08:51:55+08:00",
       "category": "国际动态"
-    },
-    {
-      "title": "甲骨文上季度收入好过预期",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881546-20261215.htm",
-      "published_at": "2026-12-15T08:16:52+08:00",
-      "category": "全球经济"
     },
     {
       "title": "少年校内杀学姐因「精神失常」判无罪，死者母亲追寻公道",
