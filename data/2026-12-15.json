@@ -1,7 +1,31 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T11:12:48+08:00",
+  "updated_at": "2026-12-15T11:20:50+08:00",
   "items": [
+    {
+      "title": "法拉第未来宣布出售汽车业务、退出电动车制造，转型实体 AI 机器人",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/15/faraday-future-calls-it-quits-on-evs-after-4-billion-tries-to-sell-car-business/",
+      "published_at": "2026-12-15T11:20:39+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "从太阳能到 AI 供电，晶科能源拓展澳洲储能版图",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/15/jinko-energy-expands-australia-energy-storage-solar-ai/",
+      "published_at": "2026-12-15T11:16:50+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "特朗普与习近平今年第四度会晤，哪些关键议题攸关双方利益？",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad",
+      "published_at": "2026-12-15T11:15:06+08:00",
+      "category": "国际动态"
+    },
     {
       "title": "苹果执行长称日用 Siri 数次驳斥 AI 发展慢半拍，创投泼冷水忧缺危机感",
       "summary": "",
@@ -9,6 +33,14 @@
       "url": "https://finance.technews.tw/2026/12/15/apple-ternus-dismisses-ai-passive-claims/",
       "published_at": "2026-12-15T11:10:08+08:00",
       "category": "AI 与科技"
+    },
+    {
+      "title": "丘应桦：五年规划开局之年驻港公司按年升7%超出预期令人鼓舞",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881576-20261215.htm",
+      "published_at": "2026-12-15T11:09:29+08:00",
+      "category": "全球经济"
     },
     {
       "title": "日股半日跌逾380点",
@@ -91,14 +123,6 @@
       "category": "AI 与科技"
     },
     {
-      "title": "AI 散热迎新解方，Google、微软与 Vertiv 押注超临界二氧化碳技术",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/15/ai-cooling-google-microsoft-vertiv-supercritical-co2/",
-      "published_at": "2026-12-15T10:05:24+08:00",
-      "category": "AI 与科技"
-    },
-    {
       "title": "内地11月70个大中城市新建住宅楼价按年跌幅收窄至2.2%",
       "summary": "",
       "source": "香港电台",
@@ -113,14 +137,6 @@
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881565-20261215.htm",
       "published_at": "2026-12-15T10:00:32+08:00",
       "category": "国际动态"
-    },
-    {
-      "title": "台积电揭 AI 记忆体频宽蓝图：2029 年 3D 堆叠 SRAM 频宽较 2024 年增 830 倍，CoWoS 可容纳 24 组 HBM5E",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/15/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram/",
-      "published_at": "2026-12-15T10:00:17+08:00",
-      "category": "AI 与科技"
     },
     {
       "title": "李家超：驻港公司1.18万间升7%再创新高 初创企业增8%",
@@ -155,14 +171,6 @@
       "category": "全球经济"
     },
     {
-      "title": "恒指低开逾280点",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881555-20261215.htm",
-      "published_at": "2026-12-15T09:26:20+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "习近平晤贝安德 称推动中英长期稳定全面战略伙伴关系迈上新台阶",
       "summary": "",
       "source": "香港电台",
@@ -192,14 +200,6 @@
       "source": "BBC 中文",
       "url": "https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad",
       "published_at": "2026-12-15T08:00:51+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "习近平出席G20峰会期间 先后会晤英法领袖",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881539-20261215.htm",
-      "published_at": "2026-12-15T06:59:09+08:00",
       "category": "国际动态"
     },
     {
