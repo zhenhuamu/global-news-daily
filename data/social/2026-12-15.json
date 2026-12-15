@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "status": "partial",
+  "status": "ok",
   "posts": [
     {
       "author": "Dan Gillmor",
@@ -94,6 +94,18 @@
       "excerpt_zh": "…欧洲和日本应该充分把握这个机会…"
     },
     {
+      "author": "Steve Vladeck",
+      "platform": "Bluesky",
+      "handle": "stevevladeck.bsky.social",
+      "published_at": "2026-12-14T12:35:50.646000+00:00",
+      "excerpt": "\"A Court whose authority depends on the perception that it decides cases according to neutral procedural rules can’t afford (and…",
+      "url": "https://bsky.app/profile/did:plc:nwnlnixtjh3qhkwpz2uy5uwv/post/3n4mx64qncc2z",
+      "role": "美国联邦司法学者",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false
+    },
+    {
       "author": "Kaja Kallas",
       "platform": "Bluesky",
       "handle": "kajakallas.bsky.social",
@@ -107,30 +119,16 @@
       "excerpt_zh": "…德黑兰也试图把混乱扩散到欧洲国家。"
     },
     {
-      "author": "António Costa",
+      "author": "Bellingcat",
       "platform": "Bluesky",
-      "handle": "eucopresident.consilium.europa.eu",
-      "published_at": "2026-12-14T23:01:41.318000+00:00",
-      "excerpt": "…His leadership and personal commitment have been instrumental in bringing Europe and Canada closer together.",
-      "url": "https://bsky.app/profile/did:plc:fw7xt52fifjxrmre5yfmbdfk/post/3n4o257uafk2u",
-      "role": "欧洲理事会主席",
+      "handle": "bellingcat.com",
+      "published_at": "2026-12-14T10:05:11.774000+00:00",
+      "excerpt": "People love seeing how we investigate.…",
+      "url": "https://bsky.app/profile/did:plc:sb54dpdfefflykmf5bcfvr7t/post/3n4moqqmbrc2s",
+      "role": "开源调查机构",
       "sector": "policy",
       "language": "en",
-      "leadership": false,
-      "excerpt_zh": "…他的领导和个人投入，在推动欧洲和加拿大走得更近方面发挥了关键作用。"
-    },
-    {
-      "author": "António Costa",
-      "platform": "Bluesky",
-      "handle": "eucopresident.consilium.europa.eu",
-      "published_at": "2026-12-14T23:46:37.788000+00:00",
-      "excerpt": "Always a pleasure to meet my good friend Prime Minister Støre on the margins of the #G20 Summit.…",
-      "url": "https://bsky.app/profile/did:plc:fw7xt52fifjxrmre5yfmbdfk/post/3n4o4nlfxv22k",
-      "role": "欧洲理事会主席",
-      "sector": "policy",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "很高兴在二十国集团峰会期间见到我的老朋友斯托尔首相…"
+      "leadership": false
     }
   ]
 }
