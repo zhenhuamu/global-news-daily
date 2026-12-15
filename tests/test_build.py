@@ -17,6 +17,12 @@ class SiteTests(unittest.TestCase):
             self.assertIn('07:42 北京时间',home)
             self.assertIn('2026-12-14.html',(dist/'archive'/'index.html').read_text())
             self.assertIn('../assets/style.css',(dist/'archive'/'2026-12-14.html').read_text())
+            for page in (dist/'index.html', dist/'archive'/'2026-12-14.html'):
+                with self.subTest(page=page.name):
+                    self.assertIn(
+                        '<a class="origin" href="https://news.example/test" target="_blank" rel="noopener noreferrer"',
+                        page.read_text(),
+                    )
     def test_empty_without_sample(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp); build(root/'no-data',root/'site')

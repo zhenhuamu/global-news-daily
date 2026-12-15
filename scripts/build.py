@@ -74,7 +74,7 @@ def articles(items):
             summary = item.get("summary")
             snippet = f"<p>{escape(summary)}</p>" if summary else ""
             a = escape(url, quote=True)
-            cards.append(f'<article><h3><a href="{a}" rel="noopener noreferrer">{title}</a></h3>{snippet}<div class="meta">{source} · {pub}</div><a class="origin" href="{a}" rel="noopener noreferrer" aria-label="阅读原文：{title_attr}">阅读原文 ↗</a></article>')
+            cards.append(f'<article><h3><a href="{a}" rel="noopener noreferrer">{title}</a></h3>{snippet}<div class="meta">{source} · {pub}</div><a class="origin" href="{a}" target="_blank" rel="noopener noreferrer" aria-label="阅读原文：{title_attr}">阅读原文 ↗</a></article>')
         content = "".join(cards) or '<p class="muted">本期暂无该主题条目。</p>'
         output.append(f'<section class="desk" id="{slug}" aria-labelledby="{slug}-title"><h2 id="{slug}-title">{cat}</h2>{content}</section>')
     return '<div class="desks" id="brief">'+"".join(output)+'</div>'
