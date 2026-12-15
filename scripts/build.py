@@ -11,10 +11,12 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 CHINA = ZoneInfo("Asia/Shanghai")
 if __package__:
+    from .ai_course import lesson_path, load_lessons, render_lesson
     from .ai_study import render as render_ai_study
     from .study import render as render_study
     from .topics import AI_TECH, CATEGORIES, TOPICS, WINDOW_HOURS, category_for_display
 else:
+    from ai_course import lesson_path, load_lessons, render_lesson
     from ai_study import render as render_ai_study
     from study import render as render_study
     from topics import AI_TECH, CATEGORIES, TOPICS, WINDOW_HOURS, category_for_display
@@ -227,6 +229,12 @@ def build(data_dir, out_dir):
     ai_learning = head("", "从零开始", "8 周实战路线", "ai-study") + render_ai_study()
     write(out_dir/"ai-study.html", shell("AI 学习计划", ai_learning,
           description="从零开始学 AI 的八周实战路线：从提示词和 Python 到检索、评测与 AI 新闻助手。"))
+    lessons = load_lessons()
+    for index, lesson in enumerate(lessons, 1):
+        course_head = head("", "AI 学习计划", f"第 {index} / {len(lessons)} 课", "ai-study")
+        lesson_body = render_lesson(lesson, index, len(lessons))
+        write(out_dir/lesson_path(index), shell(lesson["title"], course_head + lesson_body,
+              description=lesson["goal"]))
     write(out_dir/".nojekyll","")
 
 

@@ -1,6 +1,11 @@
 """Static, eight-week AI application roadmap. No account or API is used by the page."""
 from html import escape
 
+if __package__:
+    from .ai_course import lesson_path
+else:
+    from ai_course import lesson_path
+
 # Each week states what to learn, what to build, and how to tell it works.
 WEEKS = (
     ("认识 AI，学会验证回答",
@@ -52,15 +57,18 @@ def render():
 <summary><span>第 {i} 周</span><strong>{escape(title)}</strong></summary>
 <dl><dt>学什么</dt><dd>{escape(learn)}</dd>
 <dt>动手做</dt><dd>{escape(project)}</dd>
-<dt>如何验收</dt><dd>{escape(check)}</dd></dl></details>''')
+<dt>如何验收</dt><dd>{escape(check)}</dd></dl>
+<p class="ai-enter-row"><a href="{lesson_path(i)}">进入第 {i} 课 ↗</a><span class="muted" data-course-status="{i:02}"></span></p></details>''')
     links = "".join(f'<li><a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">'
                     f'{escape(label)} ↗</a></li>' for label, url in RESOURCES)
     return f'''<main id="main" class="study ai-plan">
 <header class="study-heading">
 <p class="kicker">从零开始 · 8 周路线</p>
 <h1>AI 学习计划</h1>
-<p class="study-subtitle">从会提问、会查证，到做出一个给出原文出处的 AI 新闻助手。主线是 AI 应用开发，不从训练大模型开始。</p>
-<p><strong>建议节奏：</strong>每周 4 天，每天 30–45 分钟。两天学、一天动手、一天复盘。第 1 周不要求会写代码；已有开发经验，可以直接完成每周实作。</p>
+<p class="study-subtitle">8 节站内课程，从会提问、会查证，到做出能给出处的 AI 新闻助手原型。无需先学编程，也不用注册或购买 API。</p>
+<p><a class="cta" href="ai-lesson-01.html" data-course-resume>开始第 1 课</a></p>
+<p class="muted" aria-live="polite" data-course-progress></p>
+<p><strong>怎么学：</strong>每课 10–20 分钟，按「读讲解 → 看示例 → 写答案 → 做小测」完成。每周先在站内学一课，再用下面的每周任务做加练。</p>
 </header>
 <section class="study-card ai-start" aria-labelledby="ai-start-title">
 <h2 id="ai-start-title">今天就能开始：做一次可核查的摘要</h2>
@@ -69,9 +77,10 @@ def render():
 <li>逐条对照原文，圈出没有证据的说法。两次各错了几条？把差异写成一句笔记。</li></ol>
 <p class="muted">用你已有的聊天工具即可。练习只用公开资料或自编样例，不需要上传工作资料。</p>
 </section>
-<section aria-labelledby="ai-weeks-title"><h2 id="ai-weeks-title">每周怎么学</h2>
+<section aria-labelledby="ai-weeks-title"><h2 id="ai-weeks-title">课程目录与每周加练</h2>
 <div class="ai-weeks">{"".join(cards)}</div></section>
 <section class="ai-resources" aria-labelledby="ai-resources-title">
-<h2 id="ai-resources-title">官方参考资料</h2><ul>{links}</ul>
-<p class="muted">本页不调用 API。后续练习可用本地样例或模拟响应；如果自行接入付费 API，先核对计费。</p></section>
+<h2 id="ai-resources-title">官方参考资料（选读）</h2><ul>{links}</ul>
+<p class="muted">站内练习包含全部材料，用公开或自编样例，不调用模型 API。实作任务若自行接入付费 API，先核对计费。</p></section>
+<script defer src="assets/ai-course.js"></script>
 </main>'''

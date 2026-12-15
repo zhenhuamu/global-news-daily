@@ -76,3 +76,27 @@ nav{display:flex;justify-content:center;gap:12px;border-bottom:2px solid var(--i
 @media(max-width:540px){
   .ai-week dl{display:block}.ai-week dd{margin:0 0 9px}.ai-week dd:last-child{margin-bottom:0}
 }
+
+/* AI lessons: reading, practice and feedback share one column. */
+.ai-lesson{max-width:790px}
+.ai-lesson [hidden]{display:none}
+.ai-steps,.ai-course-nav{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1.1rem}
+.ai-steps a{font-size:.9rem;font-weight:650}
+.ai-course-block{scroll-margin-top:145px;margin:14px 0;padding:clamp(14px,3vw,24px);border:1px solid #b4c7c1;border-radius:8px;background:#fffdfa}
+.ai-course-block h2{margin-top:0}
+.ai-course-block h3{margin:1rem 0 .35rem}
+.ai-course-block p,.ai-course-block legend{max-width:66ch}
+.ai-course-block p{margin:.45rem 0 .95rem}
+.ai-course-block pre{margin:.65rem 0 1rem;padding:12px 14px;border-left:3px solid #85ada6;border-radius:2px;background:#e8f0eb;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.91rem;line-height:1.65}
+.ai-draft-label{display:block;margin:.4rem 0;font-weight:680}
+.ai-course-block textarea{display:block;width:100%;min-height:6rem;resize:vertical;font:inherit;color:var(--ink);padding:.6rem;border:1px solid #79918c;border-radius:4px;background:#fff}
+.ai-course-block fieldset{border:0;margin:0 0 .9rem;padding:0;min-width:0}
+.ai-course-block legend{font-weight:700;margin:0 0 .55rem;padding:0}
+.ai-course-block fieldset label{display:flex;align-items:baseline;gap:.55rem;min-height:44px;padding:.35rem .15rem;cursor:pointer}
+.ai-course-block input{margin:0;accent-color:var(--teal)}
+.ai-course-actions{align-items:flex-start;font-size:inherit}
+.ai-course-actions button,.ai-course-block button{font:inherit;font-weight:700;border:0;cursor:pointer;min-height:44px}
+.ai-course-actions button:focus-visible,.ai-course-block :is(button,textarea,input):focus-visible{outline:3px solid #087c82;outline-offset:3px}
+.ai-feedback:not(:empty){background:#e8f0eb;border-left:3px solid #85ada6;padding:.55rem .75rem}
+.ai-feedback[data-result="retry"]{background:#fff1e4;border-color:#bd6b40}
+.ai-enter-row{margin:0 2px 12px;font-weight:700}

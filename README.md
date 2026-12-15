@@ -64,4 +64,4 @@ GitHub Actions 使用锁定版本和校验值的 Argos 英中模型离线翻译�
 
 ### AI 学习计划
 
-`ai-study.html` 是独立静态页，列出八周 AI 应用开发路线。每周有学习重点、动手项目和验收目标，并附首日练习与参考资料。路线由 `scripts/ai_study.py` 维护，不依赖新闻或任何 API。
+`ai-study.html` 是独立的八周 AI 学习入口；八节课分别生成 `ai-lesson-01.html` 至 `ai-lesson-08.html`，每课提供讲解、例子、练习、参考做法和即时小测。不需要 API、注册或安装；只有完成标记保存在当前浏览器，草稿不会保存或上传。路线和课文分别在 `scripts/ai_study.py` 与 `scripts/ai_lessons.json`，不依赖新闻。
