@@ -1,8 +1,56 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T17:44:06+08:00",
+  "updated_at": "2026-12-15T19:36:39+08:00",
   "window_hours": 72,
   "items": [
+    {
+      "title": "东亚银行料明年楼价或有低单位数升幅",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881640-20261215.htm",
+      "published_at": "2026-12-15T19:29:14+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "习近平称G20集团成员应展现担当 指十五五良好开局提供机遇",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881638-20261215.htm",
+      "published_at": "2026-12-15T18:52:14+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "香港初创企业数目创新高 当局称反映香港作为创科枢纽吸引力续增",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881637-20261215.htm",
+      "published_at": "2026-12-15T18:18:44+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "港交所与金管局推出衍生品收市后交易时段数码支付方案",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881631-20261215.htm",
+      "published_at": "2026-12-15T18:00:28+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "丘应桦：所有香港驻海外经贸办过去一年积极落实绩效指标符合预期",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881633-20261215.htm",
+      "published_at": "2026-12-15T17:58:21+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "密会苹果、OpenAI 执行长后发声，英相柏南：数周内恐见危险 AI 事故",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/15/uk-pm-g20-ai-risk-warning/",
+      "published_at": "2026-12-15T17:50:12+08:00",
+      "category": "AI 与科技"
+    },
     {
       "title": "产品迭代缩短至 9 个月！SEMI 揭 AI 时代半导体材料业「五大转变」",
       "summary": "",
@@ -10,6 +58,14 @@
       "url": "https://technews.tw/2026/12/15/semi-semicon-japan-2026/",
       "published_at": "2026-12-15T17:40:20+08:00",
       "category": "AI 与科技"
+    },
+    {
+      "title": "余伟文：香港兼具贸易与融资两方面优势",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881629-20261215.htm",
+      "published_at": "2026-12-15T17:39:47+08:00",
+      "category": "全球经济"
     },
     {
       "title": "Claude 打造专属小工具，支援 iPhone、iPad 及 Android 手机主画面",
@@ -84,14 +140,6 @@
       "category": "全球经济"
     },
     {
-      "title": "政府建议延续引进办三个有时限非公务员职位五年 第四年再检视",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881619-20261215.htm",
-      "published_at": "2026-12-15T16:31:41+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "传辉达对中销售策略急转弯，多款合规 AI 晶片出货喊卡",
       "summary": "",
       "source": "科技新报",
@@ -106,22 +154,6 @@
       "url": "https://finance.technews.tw/2026/12/15/new-york-city-bans-ai-personalized-pricing/",
       "published_at": "2026-12-15T16:10:06+08:00",
       "category": "AI 与科技"
-    },
-    {
-      "title": "港金所期望将来能配合香港黄金中央清算及结算系统发展",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881613-20261215.htm",
-      "published_at": "2026-12-15T16:05:46+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "金管局与国际商会签署协议 深化贸易融资合作",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881612-20261215.htm",
-      "published_at": "2026-12-15T16:02:26+08:00",
-      "category": "全球经济"
     },
     {
       "title": "环科抢攻 AI 与太空电源商机，800V HVDC 辅助电源拚明年量产",
@@ -140,36 +172,12 @@
       "category": "国际动态"
     },
     {
-      "title": "特朗普为G20峰会领袖举行欢迎晚宴 黄仁勋获邀但未有出席",
+      "title": "特朗普为G20峰会领袖举行欢迎晚宴",
       "summary": "",
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881610-20261215.htm",
       "published_at": "2026-12-15T15:45:49+08:00",
       "category": "国际动态"
-    },
-    {
-      "title": "港金所拟荃湾设立500吨黄金仓库 建议在北都发展黄金产业园",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881608-20261215.htm",
-      "published_at": "2026-12-15T15:44:06+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "OpenAI 携手中国广告代理商，复制 Meta 与 Google 获利模式冲刺 IPO 前营收",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/15/openai-partners-chinese-advertisers/",
-      "published_at": "2026-12-15T15:40:11+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "沪深股市收市个别发展 升跌幅度不大",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881606-20261215.htm",
-      "published_at": "2026-12-15T15:29:19+08:00",
-      "category": "全球经济"
     },
     {
       "title": "东京多摩动物园早上有狼逃出饲养区",
@@ -185,14 +193,6 @@
       "source": "BBC 中文",
       "url": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad",
       "published_at": "2026-12-15T14:17:36+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "《环看天下》：中资承建马东铁首期营运 安华赞中方协商解决问题",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881579-20261215.htm",
-      "published_at": "2026-12-15T11:22:28+08:00",
       "category": "国际动态"
     },
     {
