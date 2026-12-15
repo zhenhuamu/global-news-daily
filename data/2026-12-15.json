@@ -1,8 +1,16 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T19:36:39+08:00",
+  "updated_at": "2026-12-15T19:44:26+08:00",
   "window_hours": 72,
   "items": [
+    {
+      "title": "习近平与英法领袖会面 推动中欧经贸关系做大合作蛋糕",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881644-20261215.htm",
+      "published_at": "2026-12-15T19:39:54+08:00",
+      "category": "国际动态"
+    },
     {
       "title": "东亚银行料明年楼价或有低单位数升幅",
       "summary": "",
@@ -185,14 +193,6 @@
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881602-20261215.htm",
       "published_at": "2026-12-15T14:34:35+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "梁杰财纽约遇袭致死：涉案青少年不认罪",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad",
-      "published_at": "2026-12-15T14:17:36+08:00",
       "category": "国际动态"
     },
     {
