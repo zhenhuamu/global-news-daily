@@ -1,8 +1,40 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T17:28:53+08:00",
+  "updated_at": "2026-12-15T17:44:06+08:00",
   "window_hours": 72,
   "items": [
+    {
+      "title": "产品迭代缩短至 9 个月！SEMI 揭 AI 时代半导体材料业「五大转变」",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/15/semi-semicon-japan-2026/",
+      "published_at": "2026-12-15T17:40:20+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "Claude 打造专属小工具，支援 iPhone、iPad 及 Android 手机主画面",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/15/make-your-own-home-screen-widgets-with-claude/",
+      "published_at": "2026-12-15T17:34:32+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "证监会终身禁止群益证券前负责人员潘高峰重投业界",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881627-20261215.htm",
+      "published_at": "2026-12-15T17:30:13+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "普京在G20发表演说后 特朗普称结束乌克兰战争「一个巴掌拍不响」",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad",
+      "published_at": "2026-12-15T17:25:34+08:00",
+      "category": "国际动态"
+    },
     {
       "title": "在岸人民币低收104点子 创逾2个月新低",
       "summary": "",
@@ -132,35 +164,11 @@
       "category": "AI 与科技"
     },
     {
-      "title": "AI 加速资安攻防，Fortinet 点台制造业三大风险",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://infosecu.technews.tw/2026/12/15/fortinet-ai-security/",
-      "published_at": "2026-12-15T15:34:09+08:00",
-      "category": "AI 与科技"
-    },
-    {
       "title": "沪深股市收市个别发展 升跌幅度不大",
       "summary": "",
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881606-20261215.htm",
       "published_at": "2026-12-15T15:29:19+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "苹果「健康」App 导入 AI 分析与健康年龄评估，新增瘦瘦针族专属训练",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/15/apple-health-app-glp-1/",
-      "published_at": "2026-12-15T15:11:13+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "韩股跌逾2%收市",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881604-20261215.htm",
-      "published_at": "2026-12-15T14:43:53+08:00",
       "category": "全球经济"
     },
     {
@@ -177,14 +185,6 @@
       "source": "BBC 中文",
       "url": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad",
       "published_at": "2026-12-15T14:17:36+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "G20峰会：普京称乌克兰战争「并非入侵」 贝安德敦促他「立即停止杀戮」",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad",
-      "published_at": "2026-12-15T12:27:03+08:00",
       "category": "国际动态"
     },
     {
