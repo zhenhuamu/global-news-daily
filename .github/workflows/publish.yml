@@ -78,7 +78,9 @@ jobs:
         timeout-minutes: 4
         run: |
           python -m pip install --disable-pip-version-check -r scripts/requirements-translation.txt
-          python -m scripts.translate_editions --model-dir "$RUNNER_TEMP/news-translation"
+          flags=()
+          if [[ "$GITHUB_EVENT_NAME" == "push" ]]; then flags+=(--verify-model); fi
+          python -m scripts.translate_editions --model-dir "$RUNNER_TEMP/news-translation" "${flags[@]}"
       - name: Build the static site
         run: python scripts/build.py
       - name: Keep successfully built editions in Git

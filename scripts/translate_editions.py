@@ -11,7 +11,11 @@ from zipfile import ZipFile
 
 from .social import CHINA, ROOT
 
-MODEL_URL = "https://argos-net.com/v1/translate-en_zh-1_9.argosmodel"
+MODEL_URLS = (
+    "https://data.argosopentech.com/argospm/v1/translate-en_zh-1_9.argosmodel",
+    "https://huggingface.co/TiberiuCristianLeon/Argostranslate/resolve/"
+    "52632ee42da594912409d9a2ccc601984385de4d/translate-en_zh-1_9.argosmodel",
+)
 MODEL_SHA = "433e7c4f034d87fbe2353161e05f18646d7999452f801a4e1f0378522b9850ab"
 MODEL_PACK = "translate-en_zh-1_9"
 MODEL_FILES = ("sentencepiece.model", "model/config.json",
@@ -80,14 +84,21 @@ def archive_path(directory):
     model = directory/"en_zh.argosmodel"
     if model.is_file() and sha256(model.read_bytes()).hexdigest() == MODEL_SHA:
         return model
-    with urlopen(MODEL_URL, timeout=30) as response:
-        payload = response.read(90_000_000)
-    if sha256(payload).hexdigest() != MODEL_SHA:
-        raise ValueError("Unexpected Argos translation model checksum")
-    temporary = model.with_suffix(".download")
-    temporary.write_bytes(payload)
-    temporary.replace(model)
-    return model
+    for url in MODEL_URLS:
+        try:
+            with urlopen(url, timeout=22) as response:
+                payload = response.read(90_000_000)
+        except OSError as exc:
+            print(f"Translation download failed on {url.split('/')[2]}: {exc}")
+            continue
+        if sha256(payload).hexdigest() != MODEL_SHA:
+            print(f"Translation model checksum mismatch on {url.split('/')[2]}")
+            continue
+        temporary = model.with_suffix(".download")
+        temporary.write_bytes(payload)
+        temporary.replace(model)
+        return model
+    raise RuntimeError("No validated translation model download was available")
 
 
 def engine(directory):
@@ -130,15 +141,23 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser()
     cli.add_argument("--data-dir", type=Path, default=ROOT/"data")
     cli.add_argument("--model-dir", type=Path, required=True)
+    cli.add_argument("--verify-model", action="store_true", help="Smoke-test uncached model acquisition")
     cli.add_argument("--date", default=datetime.now(CHINA).date().isoformat())
     args = cli.parse_args()
     selected = datetime.strptime(args.date, "%Y-%m-%d").date().isoformat()
     daily=args.data_dir/f"{selected}.json"
     social=args.data_dir/"social"/f"{selected}.json"
     edition, digest=read_json(daily), read_json(social)
-    # The model loads only when there is English to translate.
-    count = apply_translations(digest.get("posts", []), edition.get("items", []),
-                               lambda batch: engine(args.model_dir)(batch))
+    if args.verify_model:
+        translate = engine(args.model_dir)
+        sample = translate(["The central bank kept interest rates unchanged."])[0]
+        if not CJK.search(sample):
+            raise RuntimeError("English→Chinese model smoke test did not return Chinese")
+        print("English→Chinese model download and inference verified")
+    else:
+        # On scheduled runs the model loads only when there is missing English text.
+        translate = lambda batch: engine(args.model_dir)(batch)
+    count = apply_translations(digest.get("posts", []), edition.get("items", []), translate)
     if count:
         if edition:
             write_json(daily, edition)

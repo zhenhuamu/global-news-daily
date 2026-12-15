@@ -1,5 +1,9 @@
+import io
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
-from scripts.translate_editions import apply_translations, english_text
+from unittest.mock import patch
+from scripts.translate_editions import apply_translations, archive_path, english_text
 
 
 class TranslationTests(unittest.TestCase):
@@ -25,3 +29,13 @@ class TranslationTests(unittest.TestCase):
         self.assertEqual(social[2]["excerpt_zh"], "已翻译")
         self.assertEqual(news[0]["title_zh"], "中文译文")
         self.assertEqual(news[0]["summary_zh"], "中文译文")
+
+    def test_model_download_tries_verified_mirror_and_rejects_wrong_hash(self):
+        from hashlib import sha256
+        archive=b"example model"
+        with TemporaryDirectory() as root, \
+             patch("scripts.translate_editions.MODEL_SHA", sha256(archive).hexdigest()), \
+             patch("scripts.translate_editions.urlopen",
+                   side_effect=[io.BytesIO(b"wrong"), io.BytesIO(archive)]) as fetch:
+            self.assertEqual(archive_path(Path(root)).read_bytes(),archive)
+            self.assertEqual(fetch.call_count,2)

@@ -103,7 +103,8 @@
       "role": "美国联邦司法学者",
       "sector": "policy",
       "language": "en",
-      "leadership": false
+      "leadership": false,
+      "excerpt_zh": "「法院的权威有赖于人们相信它是按中立的程序规则裁决案件的。这样的法院不能承受（而且…"
     },
     {
       "author": "Kaja Kallas",
@@ -128,7 +129,8 @@
       "role": "开源调查机构",
       "sector": "policy",
       "language": "en",
-      "leadership": false
+      "leadership": false,
+      "excerpt_zh": "大家喜欢看我们是怎么调查的…"
     }
   ]
 }
