@@ -24,7 +24,7 @@ class SocialTests(unittest.TestCase):
     def test_original_fresh_important_posts_only_and_at_most_two_per_author(self):
         account = {"platform": "Bluesky", "id": DID, "name": "Example Expert", "handle": "example.com"}
         with patch.object(social, "request", return_value={"feed": [
-            post(1, likes=120), post(2, likes=110), post(3), post(4, age=25),
+            post(1, likes=120), post(2, likes=110), post(3), post(4, age=73),
             post(5, reply=True), post(6, actor="did:plc:another"),
             post(7, likes=5000, text="Happy birthday to my cat!"),
             {**post(8), "reason": {"$type": "app.bsky.feed.defs#reasonRepost"}},
@@ -33,6 +33,13 @@ class SocialTests(unittest.TestCase):
         self.assertEqual(result["status"], "ok")
         self.assertEqual([p["url"] for p in result["posts"]],
                          [f"https://bsky.app/profile/{DID}/post/key{i}" for i in (1, 2)])
+
+    def test_rolling_window_keeps_post_from_three_days_ago(self):
+        account = {"platform":"Bluesky", "id":DID, "name":"Expert", "handle":"example.com"}
+        with patch.object(social, "request", return_value={"feed":[post(1, age=72), post(2, age=73)]}):
+            result=social.collect([account], NOW)
+        self.assertEqual(result["window_hours"],72)
+        self.assertEqual([p["url"] for p in result["posts"]],[f"https://bsky.app/profile/{DID}/post/key1"])
 
     def test_tech_leaders_get_space_without_dropping_other_sectors(self):
         people = [("Executive", "tech", True, 50), ("Reporter", "tech", False, 500),
@@ -90,7 +97,7 @@ class SocialTests(unittest.TestCase):
                      language="en", role="某公司 CEO", sector="tech", url=url)
             ]}))
             build(data, root/"site")
-            for page in (root/"site"/"index.html", root/"site"/"archive"/f"{day}.html"):
+            for page in (root/"site"/"social-focus.html", root/"site"/"archive"/f"{day}-social-focus.html"):
                 html=page.read_text()
                 self.assertIn('id="social-focus"',html)
                 self.assertIn('Example Expert',html)

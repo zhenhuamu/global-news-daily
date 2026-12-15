@@ -54,7 +54,7 @@ jobs:
           if ! command -v uconv >/dev/null; then
             (sudo apt-get update -qq && sudo apt-get install -y -qq icu-devtools) || echo "::warning::ICU unavailable; retaining original titles."
           fi
-      - name: Collect and validate the latest 24 hours
+      - name: Collect and validate the latest 72 hours
         env:
           USE_AI_SUMMARIES: ${{ vars.OPENAI_MODEL != '' }}
         run: |

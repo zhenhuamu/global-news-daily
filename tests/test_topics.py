@@ -14,7 +14,7 @@ class TopicTests(unittest.TestCase):
         topic="气候与科技"
         item={"category":topic,"title":"新一代 AI 模型亮相","url":"https://example.com/ai","source":"示例","published_at":"2026-12-15T07:00:00+08:00"}
         self.assertEqual(category_for_display(item), AI_TECH)
-        html=articles([item])
+        html=articles([item], "ai-tech")
         self.assertIn('id="ai-tech"',html)
         self.assertNotIn('id="climate"',html)
         self.assertEqual(html.count("新一代 AI 模型亮相"),2)

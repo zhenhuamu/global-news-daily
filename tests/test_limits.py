@@ -10,4 +10,5 @@ class DeskLimitTests(unittest.TestCase):
         self.assertEqual(CATEGORIES,("国际动态","全球经济","AI 与科技"))
         self.assertEqual(len(selection),30)
         self.assertEqual([sum(x["category"]==c for x in selection) for c in CATEGORIES],[10,10,10])
-        self.assertNotIn(CLIMATE,articles(candidates))
+        for slug in ("world", "economy", "ai-tech"):
+            self.assertNotIn(CLIMATE, articles(candidates, slug))

@@ -13,6 +13,11 @@ from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
+if __package__:
+    from .topics import WINDOW_HOURS
+else:
+    from topics import WINDOW_HOURS
+
 CHINA = ZoneInfo("Asia/Shanghai")
 ROOT = Path(__file__).resolve().parents[1]
 LIMIT = 10
@@ -100,7 +105,7 @@ def from_bluesky(account):
     did = account["id"]
     if not re.fullmatch(r"did:plc:[a-z2-7]{24}", did):
         raise ValueError("Invalid Bluesky account")
-    data = request(BLUESKY, {"actor": did, "limit": 25, "filter": "posts_no_replies"})
+    data = request(BLUESKY, {"actor": did, "limit": 50, "filter": "posts_no_replies"})
     for entry in data["feed"]:
         p = entry["post"]
         record = p["record"]
@@ -126,7 +131,7 @@ def from_mastodon(account):
     if host not in MASTODON_HOSTS or not re.fullmatch(r"[0-9]+", aid):
         raise ValueError("Invalid Mastodon account")
     posts = request(f"https://{host}/api/v1/accounts/{aid}/statuses",
-                    {"limit": 20, "exclude_reblogs": "true", "exclude_replies": "true"})
+                    {"limit": 40, "exclude_reblogs": "true", "exclude_replies": "true"})
     for p in posts:
         if (p.get("visibility") != "public" or p.get("reblog") or p.get("in_reply_to_id")
                 or p.get("sensitive") or p.get("spoiler_text") or p["account"]["id"] != aid):
@@ -150,7 +155,7 @@ def collect(accounts, now):
             result = []
             for when, text, url, score, language in loader(account):
                 text = " ".join(LINKS.sub("", text).split())
-                if not timedelta() <= now - when <= timedelta(hours=24):
+                if not timedelta() <= now - when <= timedelta(hours=WINDOW_HOURS):
                     continue
                 if len(text) < 45 or score < account.get("engagement_min", 12) or not TOPIC.search(text):
                     continue
@@ -195,7 +200,7 @@ def collect(accounts, now):
              1, one_per_author=True)
     pick(candidates, LIMIT)
 
-    return {"date": now.astimezone(CHINA).date().isoformat(), "status":
+    return {"date": now.astimezone(CHINA).date().isoformat(), "window_hours": WINDOW_HOURS, "status":
             ("unavailable" if not good else "ok" if good == len(accounts) else "partial"),
             "posts": selected}
 

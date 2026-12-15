@@ -11,13 +11,13 @@ class SiteTests(unittest.TestCase):
             for day in ['2026-12-14','2026-12-15']:
                 (data/f'{day}.json').write_text(json.dumps(dict(date=day,updated_at=day+'T07:42:00+08:00',items=[dict(title='<画面>',source='示例',url='https://news.example/test',summary='示例摘要',category='国际动态',published_at=day+'T07:00:00+08:00')]),ensure_ascii=False))
             build(data,dist)
-            home=(dist/'index.html').read_text()
+            home=(dist/'world.html').read_text()
             self.assertIn('&lt;画面&gt;',home)
             self.assertNotIn('<画面>',home)
             self.assertIn('07:42 北京时间',home)
             self.assertIn('2026-12-14.html',(dist/'archive'/'index.html').read_text())
             self.assertIn('../assets/style.css',(dist/'archive'/'2026-12-14.html').read_text())
-            for page in (dist/'index.html', dist/'archive'/'2026-12-14.html'):
+            for page in (dist/'world.html', dist/'archive'/'2026-12-14-world.html'):
                 with self.subTest(page=page.name):
                     self.assertIn(
                         '<a class="origin" href="https://news.example/test" target="_blank" rel="noopener noreferrer"',

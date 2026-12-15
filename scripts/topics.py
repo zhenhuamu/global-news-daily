@@ -1,6 +1,7 @@
 """Shared editorial categories for collection, the homepage, and archived editions."""
 import re
 
+WINDOW_HOURS = 72
 AI_TECH = "AI 与科技"
 CLIMATE = "气候与环境"
 TOPICS = (("world", "国际动态"), ("economy", "全球经济"), ("ai-tech", AI_TECH))

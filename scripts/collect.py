@@ -21,9 +21,9 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
 if __package__:
-    from .topics import AI, AI_TECH, CATEGORIES, classify_topic
+    from .topics import AI, AI_TECH, CATEGORIES, WINDOW_HOURS, classify_topic
 else:
-    from topics import AI, AI_TECH, CATEGORIES, classify_topic
+    from topics import AI, AI_TECH, CATEGORIES, WINDOW_HOURS, classify_topic
 
 ROOT = Path(__file__).resolve().parents[1]
 CST = timezone(timedelta(hours=8))
@@ -120,7 +120,7 @@ def parse(raw, feed, now, descriptions=None):
         try:
             published = timestamp(next((fields[k] for k in ("pubDate", "published", "date", "updated")
                                         if fields.get(k)), ""))
-            if not now - timedelta(days=1) < published <= now:
+            if not now - timedelta(hours=WINDOW_HOURS) <= published <= now:
                 continue
             url = article_url(fields.get("guid"), feed) if feed.get("prefer_guid") else ""
             url = url or article_url(fields.get("link"), feed)
@@ -236,7 +236,7 @@ def run(feeds, directory, now, context=None):
     output = directory / f"{day}.json"
     if context is not None:
         save(Path(context), {item["url"]: descriptions[item["url"]] for item in items})
-    save(output, dict(date=day, updated_at=now.isoformat(), items=items))
+    save(output, dict(date=day, updated_at=now.isoformat(), window_hours=WINDOW_HOURS, items=items))
     print(f"{day}: {len(items)} items; {success}/{len(feeds)} feeds with recent news")
     return output
 

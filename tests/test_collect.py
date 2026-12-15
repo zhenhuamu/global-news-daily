@@ -1,6 +1,6 @@
 """Offline contract tests for the collector. All HTTP access is replaced by fixtures."""
 import json
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 import tempfile
 import unittest
@@ -38,8 +38,14 @@ class CollectTests(unittest.TestCase):
         self.assertEqual(second[0]["url"], "https://b.example/2")
         self.assertEqual(second[0]["category"], "全球经济")
 
+    def test_rolling_window_accepts_older_than_a_day_and_stops_after_72_hours(self):
+        for age, expected in [(25, 1), (72, 1), (73, 0)]:
+            with self.subTest(age=age):
+                raw = feed(stamp=(NOW-timedelta(hours=age)).isoformat())
+                self.assertEqual(len(collect.parse(raw, FEEDS[0], NOW)), expected)
+
     def test_bad_or_untrusted_records(self):
-        for stamp in ("2026-12-14T07:29:59+08:00", "2026-12-15T07:30:01+08:00", "not a date", ""):
+        for stamp in ("2026-12-12T07:29:59+08:00", "2026-12-15T07:30:01+08:00", "not a date", ""):
             self.assertEqual(collect.parse(feed(stamp=stamp), FEEDS[0], NOW), [])
         for url in ("javascript:alert(1)", "https://evil.example/1", "https://a.example@evil.example/1"):
             self.assertEqual(collect.parse(feed(url=url), FEEDS[0], NOW), [])
@@ -70,6 +76,7 @@ class CollectTests(unittest.TestCase):
                 current = json.loads(saved)
                 self.assertEqual(len(current["items"]), 2)
                 self.assertEqual(current["updated_at"], NOW.isoformat())
+                self.assertEqual(current["window_hours"], 72)
                 self.assertEqual(current["items"][0]["source"], "乙")
                 with self.assertRaises(RuntimeError):
                     collect.run([FEEDS[0], bad], root / 'data', NOW)
