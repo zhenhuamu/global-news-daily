@@ -1,7 +1,34 @@
 {
   "date": "2026-12-15",
+  "window_hours": 72,
   "status": "ok",
   "posts": [
+    {
+      "author": "Ed Zitron",
+      "platform": "Bluesky",
+      "handle": "edzitron.com",
+      "published_at": "2026-12-12T05:20:01.628000+00:00",
+      "excerpt": "…told business and finance partners Nvidia was considering financial support www.wsj.com/tech/softban...",
+      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n4h5uy6ls22s",
+      "role": "科技行业评论员",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…老商业和金融伙伴Nvidia正在考虑提供财政支助 www.wsj.com/tech/softban..."
+    },
+    {
+      "author": "Simon Willison",
+      "platform": "Bluesky",
+      "handle": "simonwillison.net",
+      "published_at": "2026-12-12T18:25:38.694000+00:00",
+      "excerpt": "I used the prompt \"Make the most AI-slop video you possibly can\" against Astra…",
+      "url": "https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3n4ijrrlntc2q",
+      "role": "开源开发者",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "我用\"拍出你所能拍到的最人工智能的视频\" 来对付Astra…"
+    },
     {
       "author": "Dan Gillmor",
       "platform": "Mastodon",
@@ -71,66 +98,40 @@
       "author": "Mark Carney",
       "platform": "Bluesky",
       "handle": "mark-carney.bsky.social",
-      "published_at": "2026-12-14T14:31:15.522000+00:00",
-      "excerpt": "In Florida for the G20 Summit. We’re here to strengthen our partnerships, to create new opportunities…",
-      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n4n5mit4ik2s",
+      "published_at": "2026-12-12T23:17:21.012000+00:00",
+      "excerpt": "…Creating more exports, more investment and more prosperity for the people of our nations.",
+      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n4j23f3vds2y",
       "role": "加拿大总理",
       "sector": "policy",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "在佛罗里达州参加二十国集团峰会。我们来这里是为了加强伙伴关系，创造新的机会…"
+      "excerpt_zh": "…为我们各国人民创造更多的出口、更多的投资和更多的繁荣。"
     },
     {
       "author": "Ursula von der Leyen",
       "platform": "Bluesky",
       "handle": "vonderleyen.ec.europa.eu",
-      "published_at": "2026-12-14T21:15:55.107000+00:00",
-      "excerpt": "…Europe and Japan should make the most of it.…",
-      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n4nua3n7qk2l",
+      "published_at": "2026-12-12T10:21:16.143000+00:00",
+      "excerpt": "…Europe stands in full solidarity with the people of Serbia.…",
+      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n4hopneuhk27",
       "role": "欧盟委员会主席",
       "sector": "policy",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "…欧洲和日本应该充分把握这个机会…"
+      "excerpt_zh": "…欧洲与塞尔维亚人民团结一致…"
     },
     {
-      "author": "Steve Vladeck",
+      "author": "Ed Zitron",
       "platform": "Bluesky",
-      "handle": "stevevladeck.bsky.social",
-      "published_at": "2026-12-14T12:35:50.646000+00:00",
-      "excerpt": "\"A Court whose authority depends on the perception that it decides cases according to neutral procedural rules can’t afford (and…",
-      "url": "https://bsky.app/profile/did:plc:nwnlnixtjh3qhkwpz2uy5uwv/post/3n4mx64qncc2z",
-      "role": "美国联邦司法学者",
-      "sector": "policy",
+      "handle": "edzitron.com",
+      "published_at": "2026-12-12T03:51:07.359000+00:00",
+      "excerpt": "…can’t get an NVIDIA backstop",
+      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n4gyvyzkrc2y",
+      "role": "科技行业评论员",
+      "sector": "tech",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "「法院的权威有赖于人们相信它是按中立的程序规则裁决案件的。这样的法院不能承受（而且…"
-    },
-    {
-      "author": "Kaja Kallas",
-      "platform": "Bluesky",
-      "handle": "kajakallas.bsky.social",
-      "published_at": "2026-12-14T15:43:36.666000+00:00",
-      "excerpt": "…Tehran also seeks to export chaos to European countries.",
-      "url": "https://bsky.app/profile/did:plc:5ba3zjugf4kis434frdolgr3/post/3n4nbnuubxc2a",
-      "role": "欧盟外交与安全政策高级代表",
-      "sector": "policy",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "…德黑兰也试图把混乱扩散到欧洲国家。"
-    },
-    {
-      "author": "Bellingcat",
-      "platform": "Bluesky",
-      "handle": "bellingcat.com",
-      "published_at": "2026-12-14T10:05:11.774000+00:00",
-      "excerpt": "People love seeing how we investigate.…",
-      "url": "https://bsky.app/profile/did:plc:sb54dpdfefflykmf5bcfvr7t/post/3n4moqqmbrc2s",
-      "role": "开源调查机构",
-      "sector": "policy",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "大家喜欢看我们是怎么调查的…"
+      "excerpt_zh": "…无法获得 NVIDIA 支持"
     }
   ]
 }
