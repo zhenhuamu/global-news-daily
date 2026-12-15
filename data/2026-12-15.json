@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T10:31:20+08:00",
+  "updated_at": "2026-12-15T10:38:12+08:00",
   "items": [
     {
       "title": "防 AI 代理私下交换情报，德国电信推一键停止机制",
@@ -8,7 +8,7 @@
       "source": "科技新报",
       "url": "https://infosecu.technews.tw/2026/12/15/deutsche-telekom-one-click-stop-ai-agents/",
       "published_at": "2026-12-15T10:30:56+08:00",
-      "category": "气候与科技"
+      "category": "AI 与科技"
     },
     {
       "title": "AI 爬虫加重伺服器负担，维基媒体硬体支出一年增三倍逼近 1,300 万美元",
@@ -16,7 +16,7 @@
       "source": "科技新报",
       "url": "https://technews.tw/2026/12/15/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-13-million/",
       "published_at": "2026-12-15T10:20:52+08:00",
-      "category": "气候与科技"
+      "category": "AI 与科技"
     },
     {
       "title": "苹果扩大 iCloud+ 订阅服务，AI 使用额度与储存容量绑定",
@@ -24,7 +24,7 @@
       "source": "科技新报",
       "url": "https://technews.tw/2026/12/15/apple-new-icoud-plus/",
       "published_at": "2026-12-15T10:14:34+08:00",
-      "category": "气候与科技"
+      "category": "AI 与科技"
     },
     {
       "title": "内地11月70个大中城市新建住宅楼价按年跌幅收窄至2.2%",
@@ -67,6 +67,14 @@
       "category": "国际动态"
     },
     {
+      "title": "辉达转型晶片只租不卖，对产业及市场生态有多少影响与冲击？",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/15/nvidia-shifts-strategy-chips-available-only-for-rent-not-for-sale/",
+      "published_at": "2026-12-15T09:00:27+08:00",
+      "category": "气候与环境"
+    },
+    {
       "title": "「开口谈钱不丢脸」：如何分摊圣诞大餐费用，又不伤感情",
       "summary": "",
       "source": "BBC 中文",
@@ -96,7 +104,7 @@
       "source": "联合国新闻",
       "url": "https://news.un.org/zh/story/2026/12/1143353",
       "published_at": "2026-12-14T20:00:00+08:00",
-      "category": "气候与科技"
+      "category": "AI 与科技"
     }
   ]
 }
