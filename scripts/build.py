@@ -227,7 +227,7 @@ def build(data_dir, out_dir):
 <p>按学科选课。英语学习已开放，语文和数学留待后续扩展。</p>
 <section class="study-card" aria-labelledby="english-entry"><h2 id="english-entry">英语学习</h2>
 <p>一至五年级 · 可切换上下学期 · 四幕动画、词句听读和闯关。每次从头开始，本机保留已完成标记。</p>
-<p><a href="study-english.html">打开英语课堂</a></p></section>
+<p><a href="study-english.html">打开英语课堂</a>　<a href="study-english-sync.html">教材逐点学（一至三年级）</a></p></section>
 <section class="study-card" aria-label="后续学科"><h2>语文学习、数学学习</h2><p>尚未开放。</p></section>
 </main>"""
     write(out_dir / "study.html", shell("宝贝学习计划", hub, description="小学分学科的互动学习入口。"))
@@ -239,6 +239,12 @@ def build(data_dir, out_dir):
     lesson_data = lesson_data.replace("<", r"\u003c")
     classroom = classroom.replace("<!-- GLOBAL_NAV -->", classroom_nav, 1)
     write(out_dir / "study-english.html", classroom.replace("<!-- LESSON_DATA -->", lesson_data, 1))
+    sync_units = []
+    for book in sorted((ROOT / "scripts" / "english_sync").glob("*.json")):
+        sync_units.extend(json.loads(book.read_text(encoding="utf-8")))
+    sync_template = (ROOT / "scripts" / "english_sync.html").read_text(encoding="utf-8")
+    sync_data = json.dumps(sync_units, ensure_ascii=False).replace("<", chr(92) + "u003c")
+    write(out_dir / "study-english-sync.html", sync_template.replace("<!-- COURSE_UNITS -->", sync_data, 1))
     ai_learning = head("", "从零开始", "8 周实战路线", "ai-study") + render_ai_study()
     write(out_dir/"ai-study.html", shell("AI 学习计划", ai_learning,
           description="从零开始学 AI 的八周实战路线：从提示词和 Python 到检索、评测与 AI 新闻助手。"))
