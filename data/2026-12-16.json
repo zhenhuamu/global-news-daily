@@ -1,8 +1,24 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T15:49:01+08:00",
+  "updated_at": "2026-12-16T16:00:38+08:00",
   "window_hours": 72,
   "items": [
+    {
+      "title": "印度西孟加拉邦煤矿爆炸增至18死 约40名矿工仍被困",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881760-20261216.htm",
+      "published_at": "2026-12-16T15:48:35+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "泰国为诗丽吉王太后举行葬礼",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881759-20261216.htm",
+      "published_at": "2026-12-16T15:41:49+08:00",
+      "category": "国际动态"
+    },
     {
       "title": "共同社：高市早苗在G20会场与习近平交谈数分钟",
       "summary": "",
@@ -153,22 +169,6 @@
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881721-20261216.htm",
       "published_at": "2026-12-16T09:19:15+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "Nvidia丑闻会否让竞争对手得利？",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad",
-      "published_at": "2026-12-16T08:16:16+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "特朗普设私人晚宴款待中国国家主席习近平",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881709-20261216.htm",
-      "published_at": "2026-12-16T07:27:05+08:00",
       "category": "国际动态"
     },
     {
