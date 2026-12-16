@@ -13,12 +13,10 @@ CHINA = ZoneInfo("Asia/Shanghai")
 if __package__:
     from .ai_course import lesson_path, load_lessons, render_lesson
     from .ai_study import render as render_ai_study
-    from .study import render as render_study
     from .topics import AI_TECH, CATEGORIES, TOPICS, WINDOW_HOURS, category_for_display
 else:
     from ai_course import lesson_path, load_lessons, render_lesson
     from ai_study import render as render_ai_study
-    from study import render as render_study
     from topics import AI_TECH, CATEGORIES, TOPICS, WINDOW_HOURS, category_for_display
 WEEKDAYS = "一二三四五六日"
 DEFAULT_DESK = "ai-tech"
@@ -224,8 +222,10 @@ def build(data_dir, out_dir):
     listing = "".join(f'<li><a href="{issue["date"]}.html"><time datetime="{issue["date"]}">{issue["date"]}</time><strong>{day_label(issue["date"])}</strong><span>{visible_count(issue)} 条报道 →</span></a></li>' for issue in editions)
     body=head("../",dated,updated,None,archive_index=True)+f'<main id="main" class="archive"><div class="kicker">PAST EDITIONS</div><h1>历史归档</h1><p>按日期查看往期全球新闻简报。</p><ul class="editions">{listing or "<li>尚无往期简报。</li>"}</ul></main>'
     write(out_dir/"archive"/"index.html",shell("历史归档",body,"../"))
-    learning = head("", "上海小学二年级", "原创每日练习", "study")+render_study()
-    write(out_dir/"study.html",shell("宝贝学习计划",learning,description="上海小学二年级上学期。每天各练一道语文、数学、英语题，附参考答案和思路。"))
+    # This lesson uses its own layout but keeps the newspaper's shared navigation.
+    classroom = (ROOT / "scripts" / "bunny_classroom.html").read_text(encoding="utf-8")
+    classroom_nav = head("", "上海小学二年级", "互动英语动画", "study")
+    write(out_dir / "study.html", classroom.replace("<!-- GLOBAL_NAV -->", classroom_nav, 1))
     ai_learning = head("", "从零开始", "8 周实战路线", "ai-study") + render_ai_study()
     write(out_dir/"ai-study.html", shell("AI 学习计划", ai_learning,
           description="从零开始学 AI 的八周实战路线：从提示词和 Python 到检索、评测与 AI 新闻助手。"))

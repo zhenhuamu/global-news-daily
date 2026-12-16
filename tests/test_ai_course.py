@@ -23,5 +23,5 @@ class CourseTests(unittest.TestCase):
                     self.assertIn('data-mark-complete', lesson)
                     self.assertIn("assets/ai-course.js", lesson)
                     self.assertIn('href="ai-study.html" aria-current="page"', lesson)
-            self.assertIn('id="study-data"', (out / "study.html").read_text())
+            self.assertNotIn('data-course-quiz', (out / "study.html").read_text())
             self.assertNotIn("data-course-quiz", (out / "index.html").read_text())
