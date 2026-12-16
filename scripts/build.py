@@ -226,8 +226,8 @@ def build(data_dir, out_dir):
 <div class="kicker">小学互动课堂</div><h1>宝贝学习计划</h1>
 <p>按学科选课。英语学习已开放，语文和数学留待后续扩展。</p>
 <section class="study-card" aria-labelledby="english-entry"><h2 id="english-entry">英语学习</h2>
-<p>一至五年级 · 可切换上下学期 · 四幕动画、词句听读和闯关。本机保留续学进度。</p>
-<p><a href="study-english.html">打开英语课堂</a>　<a href="study-english.html?lesson=g2a-room">直接玩《小兔找球》</a></p></section>
+<p>一至五年级 · 可切换上下学期 · 四幕动画、词句听读和闯关。每次从头开始，本机保留已完成标记。</p>
+<p><a href="study-english.html">打开英语课堂</a></p></section>
 <section class="study-card" aria-label="后续学科"><h2>语文学习、数学学习</h2><p>尚未开放。</p></section>
 </main>"""
     write(out_dir / "study.html", shell("宝贝学习计划", hub, description="小学分学科的互动学习入口。"))

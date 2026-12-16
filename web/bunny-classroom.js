@@ -24,28 +24,21 @@ const curriculum = [...authored];
 curriculum.splice(curriculum.findIndex(l => l.id === 'g2a-morning') + 1, 0, bunny);
 const lookup = new Map(curriculum.map(l => [l.id,l]));
 const key = 'global-news-bunny-learning-v1';
-const empty = () => ({active:bunny.id,last:{},resume:{},complete:{}});
+const empty = () => ({complete:{}});
 function loadProgress(){
   try {
-    const saved = JSON.parse(localStorage.getItem(key));
-    if (!saved || typeof saved !== 'object') return empty();
-    const result = empty();
-    if(lookup.has(saved.active)) result.active=saved.active;
+    const saved=JSON.parse(localStorage.getItem(key));
+    const result=empty();
     for(const id of lookup.keys()){
-      if (saved.complete?.[id] === true) result.complete[id]=true;
-      const r=saved.resume?.[id];
-      if(r && typeof r==='object') result.resume[id]=r;
-    }
-    for (const lesson of curriculum) {
-      const book=lesson.grade+lesson.term, candidate=lookup.get(saved.last?.[book]);
-      if(candidate && candidate.grade+candidate.term===book) result.last[book]=candidate.id;
+      if(saved?.complete?.[id]===true)result.complete[id]=true;
     }
     return result;
   }catch{return empty()}
 }
 const state=loadProgress();
-const activeFromLink = new URLSearchParams(location.search).get('lesson');
-let active=lookup.get(activeFromLink) || lookup.get(state.active) || bunny;
+// Always enter through the first lesson of 2A; old shortcut URLs and positions don't override it.
+const firstLesson=curriculum.find(lesson=>lesson.grade===2&&lesson.term==='a')||curriculum[0];
+let active=firstLesson;
 let tab=0,scene=0,q=0,won=false,done=false,wrong=-1;
 const rail=$('#rail'),content=$('#content'),stage=$('#stage'),label=$('#stagelabel'),status=$('#audio-status');
 const grade=$('#grade'),term=$('#term'),lessonSelect=$('#lesson'),courseList=$('#course-list');
@@ -64,18 +57,10 @@ function speak(s){
 }
 function stopAudio(){status.textContent='';if(speechAvailable())window.speechSynthesis.cancel()}
 function save(){
-  state.active=active.id;
-  state.last[active.grade+active.term]=active.id;
-  state.resume[active.id]={tab,scene,q,won,done};
   try{localStorage.setItem(key,JSON.stringify(state))}
-  catch{$('#local-note').textContent='当前浏览器不允许保存进度；本次仍可学习，关闭后不会保留。'}
+  catch{$('#local-note').textContent='当前浏览器不允许保存完成标记；本次仍可学习。'}
 }
-function restore(){
-  const v=state.resume[active.id]||{};
-  const bound=(x,max)=>Number.isInteger(x)&&x>=0&&x<max?x:0;
-  tab=bound(v.tab,3);scene=bound(v.scene,active.scenes.length);q=bound(v.q,3);
-  won=v.won===true;done=v.done===true && state.complete[active.id]===true;wrong=-1;
-}
+function resetLesson(){tab=0;scene=0;q=0;won=false;done=false;wrong=-1}
 function bookLessons(){return curriculum.filter(l=>l.grade===active.grade&&l.term===active.term)}
 function renderCourse(){
   const book=bookLessons(), count=book.filter(l=>state.complete[l.id]).length;
@@ -86,19 +71,16 @@ function renderCourse(){
   $('#progress-bar').max=book.length;$('#progress-bar').value=count;
   lessonSelect.innerHTML=book.map((l,i)=>'<option value="'+l.id+'">'+(i+1)+'. '+escapeMarkup(l.title)+(state.complete[l.id]?'（已完成）':'')+'</option>').join('');
   lessonSelect.value=active.id;
-  courseList.innerHTML=book.map(l=>'<li><button type="button" data-lesson="'+l.id+'"'+(l.id===active.id?' aria-current="true"':'')+'>'+escapeMarkup(l.title)+'</button> <small>'+(state.complete[l.id]?'已完成':state.resume[l.id]?'可继续':'未开始')+'</small></li>').join('');
+  courseList.innerHTML=book.map(l=>'<li><button type="button" data-lesson="'+l.id+'"'+(l.id===active.id?' aria-current="true"':'')+'>'+escapeMarkup(l.title)+'</button> <small>'+(state.complete[l.id]?'已完成':'未完成')+'</small></li>').join('');
   $('#lesson-title').textContent=active.title;$('#topic').textContent=active.topic;$('#goal').textContent=active.goal;
 }
 function select(id,focus=false){
   if(!lookup.has(id))return;
-  stopAudio();active=lookup.get(id);restore();renderCourse();render(focus);
-  const url=new URL(location.href);url.searchParams.delete('lesson');if(url.href!==location.href)history.replaceState(null,'',url);
+  stopAudio();active=lookup.get(id);resetLesson();renderCourse();render(focus);
 }
 function selectBook(){
-  const book=curriculum.filter(l=>l.grade===Number(grade.value)&&l.term===term.value);
-  const previous=state.last[grade.value+term.value];
-  const next=book.find(l=>l.id===previous)||book.find(l=>!state.complete[l.id])||book[0];
-  if(next)select(next.id);
+  const first=curriculum.find(l=>l.grade===Number(grade.value)&&l.term===term.value);
+  if(first)select(first.id);
 }
 function visual({pos='search',label:text='',art=''},play=false){
   const isBunny=active===bunny, svg=stage.querySelector('svg');
@@ -141,7 +123,7 @@ function render(focus=false){
     visual(active===bunny&&won&&q===1?{pos:'in',label:'在箱子里面'}:x);
     content.innerHTML='<p class="eyebrow">第 '+(q+1)+' / 3 关</p><h2 tabindex="-1">'+h(x.prompt)+'</h2>'+(x.quote?'<p class="en" lang="en">'+h(x.quote)+'</p>':'')+(x.listen?'<div class="row"><button class="plain" data-act="listen">🔊 听题</button></div><details><summary>设备没声音？看英文题目</summary><p lang="en">'+h(x.listen)+'</p></details>':'')+'<div class="options">'+x.options.map((v,i)=>'<button class="pick" '+(/^[A-Za-z]/.test(v)?'lang="en" ':'')+'data-opt="'+i+'"'+(won&&i===x.right?' data-choice="right"':wrong===i?' data-choice="wrong"':'')+'>'+h(v)+'</button>').join('')+'</div><p id="feedback" class="feedback" role="status">'+(won?'答对了！'+h(x.why):wrong>=0?'再试试。'+h(x.nudge):'')+'</p><button class="primary" data-act="advance" '+(won?'':'hidden')+'>'+(q===2?'完成课堂':'下一关')+'</button>';
   }
-  save();if(focus)content.querySelector('h2').focus({preventScroll:true});
+  if(focus)content.querySelector('h2').focus({preventScroll:true});
 }
 function change(t){tab=t;stopAudio();render(true)}
 grade.addEventListener('change',selectBook);term.addEventListener('change',selectBook);
@@ -168,7 +150,7 @@ content.addEventListener('click',e=>{
       content.querySelector('[data-act=advance]').hidden=false;
       if(active===bunny && q===1)visual({pos:'in',label:'在箱子里面'},true);
     }
-    save();return;
+    return;
   }
   if(a==='line')speak(active.scenes[scene].en);
   if(a==='listen')speak(lessonQuestions()[q].listen);
@@ -181,8 +163,10 @@ content.addEventListener('click',e=>{
   if(a==='advance'&&won){
     stopAudio();
     if(q<2){q++;won=false;wrong=-1;}
-    else{done=true;state.complete[active.id]=true;}
+    else{done=true;state.complete[active.id]=true;save();}
     render(true);renderCourse();
   }
 });
-restore();renderCourse();render();
+renderCourse();render();
+// A restored back/forward page should start at the same point as a new visit.
+window.addEventListener('pageshow',event=>{if(event.persisted)select(firstLesson.id)});

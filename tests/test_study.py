@@ -17,6 +17,8 @@ class StudyTests(TestCase):
             study = (out / "study-english.html").read_text(encoding="utf-8")
             self.assertIn('href="study-english.html"', hub)
             self.assertIn("语文学习、数学学习", hub)
+            self.assertNotIn("study-english.html?", hub)
+            self.assertNotIn("小兔找球", hub)
             self.assertIn("尚未开放", hub)
             self.assertNotIn('id="course-data"', hub)
             self.assertIn("小兔找球", study)

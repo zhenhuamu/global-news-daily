@@ -34,7 +34,7 @@ class LearningPagesTests(unittest.TestCase):
             self.assertIn(("ai-study.html", None), Document(out / "index.html").nav)
             self.assertIn(("../ai-study.html", None), Document(out / "archive/index.html").nav)
             text = baby.read_text(encoding="utf-8")
-            self.assertIn("小兔找球", text)
+            self.assertNotIn("小兔找球", text)
             self.assertIn('href="study-english.html"', text)
             self.assertIn('aria-label="课堂步骤"', (out / "study-english.html").read_text(encoding="utf-8"))
             self.assertNotIn("小兔找球", ai.read_text(encoding="utf-8"))
