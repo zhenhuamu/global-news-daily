@@ -17,6 +17,19 @@
       "excerpt_zh": "Nvidia正逼迫亚马逊耗资数十亿美元,…"
     },
     {
+      "author": "Brian Krebs",
+      "platform": "Mastodon",
+      "handle": "briankrebs@infosec.exchange",
+      "published_at": "2026-12-16T03:54:03.237000+00:00",
+      "excerpt": "New, from me: AI Attack Tools are Making Margin Calls on Tech Debt The recent proliferation of easy to use AI-based cyberattack…",
+      "url": "https://infosec.exchange/@briankrebs/117793963588509301",
+      "role": "网络安全记者",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "New, from me: AI attack Tools are Making Margin Calls on Tech Doward 最近容易使用AI的网络攻击的激增…"
+    },
+    {
       "author": "Dan Gillmor",
       "platform": "Mastodon",
       "handle": "dangillmor@mastodon.social",
@@ -28,6 +41,19 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "… 关于 KDE 的历史, 以 Linux 为基础的主要计算环境之一。 请注意, 它通过 PeerTube 实例服务..."
+    },
+    {
+      "author": "Simon Willison",
+      "platform": "Bluesky",
+      "handle": "simonwillison.net",
+      "published_at": "2026-12-16T02:28:45.850000+00:00",
+      "excerpt": "I used @fly.io's new Sprites 2.0 sandboxing platform to add sandboxed code…",
+      "url": "https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3n4qw6gbmgk2j",
+      "role": "开源开发者",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "我用@fly.io的新Sprites 2.0沙箱平台添加沙箱代码…"
     },
     {
       "author": "Mark Carney",
@@ -106,32 +132,6 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "建立一个更强大,更负担得起的经济... …"
-    },
-    {
-      "author": "Ursula von der Leyen",
-      "platform": "Bluesky",
-      "handle": "vonderleyen.ec.europa.eu",
-      "published_at": "2026-12-15T08:03:07.706000+00:00",
-      "excerpt": "Growth is back at the top of the G20 - and that's…",
-      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n4oyffc4ok2f",
-      "role": "欧盟委员会主席",
-      "sector": "policy",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "增长又回到了G20的顶端,那就是…"
-    },
-    {
-      "author": "Ed Zitron",
-      "platform": "Bluesky",
-      "handle": "edzitron.com",
-      "published_at": "2026-12-15T16:45:46.475000+00:00",
-      "excerpt": "Free Newsletter: SkyVault AI is trying to censor me with legal threats.…",
-      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n4pvlxqgs22o",
-      "role": "科技行业评论员",
-      "sector": "tech",
-      "language": "",
-      "leadership": false,
-      "excerpt_zh": "自由通讯:SkyVault AI正试图用法律威胁来审查我…"
     }
   ]
 }
