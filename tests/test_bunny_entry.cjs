@@ -51,3 +51,35 @@ test('finishing the bunny lesson saves only completion and re-entry still starts
   assert.match(fresh.selector('#content').innerHTML,/场景 1 \/ 4/);
   assert.match(fresh.selector('#progress-text').textContent,/已完成 1 \/ 5/);
 });
+
+test('five 2A lessons show exact short quotations with their printed page and hide them on other lessons',()=>{
+  const ui=open({});
+  const examples=[
+    ['g2a-morning',8,'Brush your teeth.'],['g2a-room',14,'Where’s my ball?'],
+    ['g2a-way',19,'I go to school by bus.'],['g2a-sport',27,'Let’s play football.'],
+    ['g2a-sky',32,'The sun comes up.']
+  ];
+  for(const [id,page,en] of examples){
+    ui.choose(id);
+    const body=ui.selector('#textbook').innerHTML;
+    assert.ok(body.includes('课本原文节选')&&body.includes('第 '+page+' 页'));
+    assert.ok(body.includes(en));
+    assert.ok(ui.selector('#content').innerHTML.includes('场景 1 / 4'));
+  }
+  ui.choose('g1a-bag');
+  assert.match(ui.selector('#textbook').innerHTML,/暂未加入可核对的课本原句/);
+  assert.doesNotMatch(ui.selector('#textbook').innerHTML,/blockquote/);
+});
+test('phonics practises all five vowels without completing a school lesson',()=>{
+  const ui=open({});
+  for (const vowel of 'aeiou'){
+    ui.selector('#sound-buttons').handlers.click({target:{closest:()=>({dataset:{sound:vowel}})}});
+    assert.ok(ui.selector('#sound-content').innerHTML.includes('短音 '+vowel));
+    const guess=(g)=>ui.selector('#sound-content').handlers.click({target:{closest:()=>({dataset:{guess:g},hasAttribute:()=>false})}});
+    guess('x');
+    assert.match(ui.selector('#phonicsFeedback').textContent,/再听一遍/);
+    guess(vowel);
+    assert.match(ui.selector('#phonicsFeedback').textContent,/答对了/);
+  }
+  assert.deepEqual(ui.stored(),{});
+});

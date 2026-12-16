@@ -13,6 +13,15 @@ const bunnyQuestions=[
 // Curriculum data contains only authored text; UI values are still escaped before markup.
 const $ = (selector) => document.querySelector(selector);
 const escapeMarkup = (value) => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
+// Brief quotations checked against the Shanghai Education Publishing House Grade 2A sample;
+// page numbers below are printed page numbers, not the PDF viewer's page indices.
+const textbook = {
+  'g2a-morning':{unit:1,page:8,part:'Talking time',en:'Brush your teeth.',zh:'刷牙。',task:'听完做出动作，再用自己的话说下一件早晨要做的事。',note:'可以用 I 开头说自己的动作，比如说自己要洗脸。',extra:'Oxford Owl 分级阅读',href:'https://home.oxfordowl.co.uk/reading/free-ebooks/',family:'找一本讲日常生活的入门小书，看图说一个早晨的动作。'},
+  'g2a-room':{unit:2,page:14,part:'Talking time',en:'Where’s my ball?',zh:'我的球在哪里？',task:'拿一个球藏起来。孩子先用原句找球，再用 in、on 或 under 回答。',note:'回答要和球的真实位置一致。看到球在盒子里，可以说 It’s in the box.',extra:'Cambridge Starters 图画词汇册',href:'https://www.cambridgeenglish.org/images/351849-pre-a1-starters-wordlist-picture-book.pdf',family:'挑一张有家具的图，请孩子指物回答位置。'},
+  'g2a-way':{unit:3,page:19,part:'Rhyme time',en:'I go to school by bus.',zh:'我坐公交车去上学。',task:'如果今天是走路上学，你该换掉哪一部分？',note:'保留 I go to school，把交通方式换成 on foot。',extra:'British Council 故事听力',href:'https://learnenglishkids.britishcouncil.org/listen-watch/short-stories/great-race',family:'借用故事里的先后顺序练法：排三张自己的上学路线图，再说出接下来的交通方式。'},
+  'g2a-sport':{unit:4,page:27,part:'Talking time',en:'Let’s play football.',zh:'我们一起踢足球吧。',task:'把 football 换成你和家人今天想玩的球类。',note:'这里 Let’s 用来邀请别人一起做，可以换成 play basketball。',extra:'Cambridge Starters 看图口语',href:'https://www.cambridgeenglish.org/exams-and-tests/qualifications/young-learners/paper/starters/preparation/',family:'用看图问答的方式指认运动，但不用背考纲。'},
+  'g2a-sky':{unit:5,page:32,part:'Story time',en:'The sun comes up.',zh:'太阳升起来了。',task:'画一张早晨的天空，再画一张夜晚的天空，用英语说出不同的事物。',note:'早晨可以指着太阳说 sun，夜里可以指着月亮说 moon。',extra:'British Council 看图听故事',href:'https://learnenglishkids.britishcouncil.org/listen-watch/short-stories',family:'找一篇喜欢的短故事，先看图预测，再用一句自己的英语说画面。'}
+};
 const authored = JSON.parse($('#course-data').textContent);
 const bunny = {
   id:'g2a-room', grade:2, term:'a', title:'小兔找球', topic:'My room · 房间里的方位',
@@ -72,8 +81,20 @@ function renderCourse(){
   lessonSelect.innerHTML=book.map((l,i)=>'<option value="'+l.id+'">'+(i+1)+'. '+escapeMarkup(l.title)+(state.complete[l.id]?'（已完成）':'')+'</option>').join('');
   lessonSelect.value=active.id;
   courseList.innerHTML=book.map(l=>'<li><button type="button" data-lesson="'+l.id+'"'+(l.id===active.id?' aria-current="true"':'')+'>'+escapeMarkup(l.title)+'</button> <small>'+(state.complete[l.id]?'已完成':'未完成')+'</small></li>').join('');
+  renderTextbook();
   $('#lesson-title').textContent=active.title;$('#topic').textContent=active.topic;$('#goal').textContent=active.goal;
 }
+function renderTextbook(){
+  const card=$('#textbook'), x=textbook[active.id], h=escapeMarkup;
+  if(!x){
+    card.innerHTML='<h3>本课为原创拓展</h3><p>暂未加入可核对的课本原句，不当作教材同步内容。</p>';
+    return;
+  }
+  card.innerHTML='<p class="eyebrow">先读课本</p><h3>课本原文节选</h3><p>上海教育出版社《英语（二年级上册）》· Unit '+x.unit+' · 第 '+x.page+' 页 · '+h(x.part)+'</p><blockquote lang="en">'+h(x.en)+'</blockquote><button type="button" class="plain" data-textbook-audio>🔊 听课本这句</button><details><summary>查看中文意思</summary><p>'+h(x.zh)+'</p></details><div class="practice"><p><strong>跟读后试一试：</strong>'+h(x.task)+'</p><details><summary>看看提示</summary><p>'+h(x.note)+'</p></details></div><details><summary>同主题的课外延伸</summary><p><a href="'+h(x.href)+'">'+h(x.extra)+'</a>：'+h(x.family)+'</p></details>';
+}
+$('#textbook').addEventListener('click',event=>{
+  if(event.target.closest('[data-textbook-audio]')&&textbook[active.id])speak(textbook[active.id].en);
+});
 function select(id,focus=false){
   if(!lookup.has(id))return;
   stopAudio();active=lookup.get(id);resetLesson();renderCourse();render(focus);
@@ -170,3 +191,31 @@ content.addEventListener('click',e=>{
 renderCourse();render();
 // A restored back/forward page should start at the same point as a new visit.
 window.addEventListener('pageshow',event=>{if(event.persisted)select(firstLesson.id)});
+
+// Short-vowel practice is optional and does not affect the school lesson or completion marks.
+const shortVowels={
+  a:{ipa:'/æ/',examples:['jam','wax'],test:'rag'},
+  e:{ipa:'/ɛ/',examples:['web','jet'],test:'peg'},
+  i:{ipa:'/ɪ/',examples:['fin','mix'],test:'lid'},
+  o:{ipa:'/ɑ/ 或 /ɒ/',examples:['fox','dot'],test:'mop'},
+  u:{ipa:'/ʌ/',examples:['mud','cup'],test:'tub'}
+};
+const soundButtons=$('#sound-buttons'), soundContent=$('#sound-content');
+let vowel='a';
+function renderSound(){
+  const item=shortVowels[vowel];
+  soundButtons.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.sound===vowel)));
+  const examples=item.examples.map((word,i)=>'<button type="button" class="plain" data-example="'+i+'" lang="en" aria-label="Listen to '+word+'">'+word[0]+'<span class="letter">'+word[1]+'</span>'+word.slice(2)+'</button>').join(' ');
+  soundContent.innerHTML='<p><strong>短音 '+vowel+' '+item.ipa+'</strong>。点例词听整词，不读字母名称当作发音。</p><p>'+examples+'</p><div class="practice"><button type="button" class="plain" data-sound-test>🔊 听新词</button><p>中间的元音字母是哪一个？</p><div class="attempt" role="group" aria-label="选择听到的元音字母">'+Object.keys(shortVowels).map(x=>'<button type="button" class="plain" data-guess="'+x+'">'+x+'</button>').join('')+'</div><p id="phonicsFeedback" role="status"></p><details><summary>设备没声音？看新词</summary><p lang="en">'+item.test+'</p></details></div>';
+}
+soundButtons.addEventListener('click',e=>{
+  const b=e.target.closest('[data-sound]');if(b&&Object.hasOwn(shortVowels,b.dataset.sound)){stopAudio();vowel=b.dataset.sound;renderSound()}
+});
+soundContent.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const item=shortVowels[vowel];
+  if(b.dataset.example!==undefined)speak(item.examples[Number(b.dataset.example)]);
+  if(b.hasAttribute('data-sound-test'))speak(item.test);
+  if(b.dataset.guess!==undefined)$('#phonicsFeedback').textContent=b.dataset.guess===vowel?'答对了！'+item.test+' 中间是 '+vowel+'。':'再听一遍，对比刚才两个例词的中间音。';
+});
+renderSound();
