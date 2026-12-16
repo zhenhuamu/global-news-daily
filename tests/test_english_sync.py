@@ -46,3 +46,29 @@ class EnglishSyncTests(unittest.TestCase):
             }
             self.assertEqual(ids, {(g, t, n) for (g, t), numbers in expected_units.items() for n in numbers})
             self.assertEqual(sum(counts.values()), 275)
+
+    def test_single_entry_and_original_mission_for_each_unit(self):
+        with TemporaryDirectory() as tmp:
+            out = Path(tmp) / "site"
+            build(Path(tmp) / "no-data", out)
+            hub = (out / "study.html").read_text(encoding="utf-8")
+            page = (out / "study-english-sync.html").read_text(encoding="utf-8")
+            self.assertEqual(hub.count('href="study-english-sync.html"'), 1)
+            self.assertNotIn('href="study-english.html', hub)
+            self.assertNotIn('href="study-english.html', page)
+            units = json.loads(re.search(r'id="units" type="application/json">(.*?)</script>', page, re.S)[1])
+            self.assertEqual(len(units), 66)
+            seen = set()
+            for u in units:
+                mission = u["mission"]
+                self.assertEqual(len(mission), 9)
+                palette, first, second = mission[8]
+                self.assertIn(palette, {"room", "park", "road", "rain", "water", "night"})
+                self.assertTrue(first and second and first != second)
+                self.assertTrue(all(isinstance(x, str) and x.strip() for x in mission[:8]))
+                self.assertEqual(len(set(x.casefold() for x in mission[4:7])), 3)
+                self.assertGreaterEqual(len(mission[4].split()), 4)
+                self.assertNotIn(mission[0], seen)
+                seen.add(mission[0])
+            self.assertIn('src="assets/english-adventure.js"', page)
+            self.assertTrue((out / "assets/english-adventure.css").is_file())

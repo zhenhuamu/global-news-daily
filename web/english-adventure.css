@@ -1,0 +1,36 @@
+.adventure{--adv:#285347;--adv-bg:#edf6d8;min-width:0}
+.adventure h2{font-size:clamp(1.42rem,4vw,2rem);line-height:1.2}
+.adventure .scene{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(100px,.72fr) minmax(0,1.28fr);align-items:center;min-height:170px;padding:16px;gap:15px;border-radius:17px;background:linear-gradient(163deg,#eaf1ff 52%,#d5eab9 53%);margin:12px 0}
+.adventure .scene:after{content:"";position:absolute;z-index:-1;width:250px;height:120px;bottom:-54px;left:5%;border-radius:55%;background:#bedaa2}
+.adventure .scene[data-beat="1"]{background:linear-gradient(164deg,#ffefc4 52%,#d5eab9 53%)}
+.adventure .scene-art{position:relative;display:flex;align-items:center;justify-content:center;min-height:120px;gap:5px}
+.adventure .scarf-rabbit{font-size:clamp(3.3rem,10vw,5.3rem);filter:drop-shadow(0 9px 4px #36523536);animation:adv-hop .68s ease-out both}
+.adventure .scene-prop{font-size:clamp(2rem,6vw,3.5rem);animation:adv-prop .58s .1s ease-out both}
+.adventure .bubble{border:1px solid #bfd1be;border-radius:14px;background:#fff;padding:10px 13px;box-shadow:0 4px 10px #1d382d16}
+.adventure .line{font-size:1.16rem;font-weight:750;line-height:1.4}
+.adventure .mission-steps{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:7px 0;list-style:none}
+.adventure .mission-steps li{font-size:.9rem;padding:4px 8px;border-radius:8px;background:#e7f0e7;color:#29463c}
+.adventure .mission-steps [aria-current=step]{background:#245847;color:#fff}
+.adventure .adv-actions,.adventure .word-bank{display:flex;gap:7px;flex-wrap:wrap;margin:9px 0}
+.adventure .word-answer{min-height:49px;border:1px dashed #658575;background:#f2f7e8;border-radius:9px;padding:8px 10px;overflow-wrap:anywhere}
+.adventure .feedback{min-height:1.6em;color:#245041;font-weight:700}
+.adventure .badge-win{background:#e3f1bc;border-radius:14px;margin:10px 0;padding:12px}
+.adventure button:disabled{cursor:default;opacity:.55}
+.point-practice{border-top:1px solid #ccdbcd;padding-top:12px;margin-top:18px}.point-practice .unit-panel{margin-top:12px}
+@keyframes adv-hop{0%{transform:translate(-20px,7px) rotate(-9deg)}55%{transform:translate(0,-17px) rotate(5deg)}100%{transform:translate(0)}}
+@keyframes adv-prop{0%{opacity:0;transform:translate(10px,10px) scale(.72)}80%{opacity:1;transform:translateY(-3px) scale(1.1)}100%{transform:none}}
+@media(max-width:540px){.adventure .scene{grid-template-columns:1fr;gap:4px;min-height:0;padding:10px}.adventure .scene-art{min-height:66px}}
+@media(prefers-reduced-motion:reduce){.adventure .scarf-rabbit,.adventure .scene-prop{animation:none}}
+.adventure .scene[data-palette=room]{background:linear-gradient(180deg,#faebd1 65%,#d6b892 66%)}
+.adventure .scene[data-palette=room]:after{background:#c69e7b}
+.adventure .scene[data-palette=road]{background:linear-gradient(180deg,#e0edfa 57%,#aab7bd 58% 88%,#e2d3b0 89%)}
+.adventure .scene[data-palette=road]:after{background:#869da9}
+.adventure .scene[data-palette=water]{background:linear-gradient(168deg,#b4e6e9 37%,#7dc2cd 38% 65%,#5aafb9 66%)}
+.adventure .scene[data-palette=water]:after{background:#4c9da8}
+.adventure .scene[data-palette=rain]{background:linear-gradient(159deg,#d1dfef 55%,#a6bbbe 56%)}
+.adventure .scene[data-palette=rain]:after{background:#91a5a9}
+.adventure .scene[data-palette=night]{background:linear-gradient(170deg,#67739f 57%,#404e78 58%)}
+.adventure .scene[data-palette=night]:after{background:#586387}
+.adventure .scene[data-beat="1"] .scarf-rabbit{animation-name:adv-turn}
+.adventure .scene-prop{max-width:70%;text-align:center;overflow-wrap:anywhere}
+@keyframes adv-turn{0%{transform:translateY(3px) rotate(8deg)}55%{transform:translateY(-12px) rotate(-8deg)}100%{transform:none}}

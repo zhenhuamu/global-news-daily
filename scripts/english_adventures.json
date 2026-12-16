@@ -1,0 +1,992 @@
+{
+  "1a:0": [
+    "认领小画册",
+    "I am Mia. Grandpa has my book.",
+    "米娅的小画册不在她手上。",
+    "如果你是米娅，要向谁开口拿画册？",
+    "Grandpa, may I have my book?",
+    "Mum, may I have my book?",
+    "Grandpa, may I have my bag?",
+    "找对人还要拿对东西：画册在爷爷那里，米娅要的是书，不是包。",
+    [
+      "room",
+      "👧",
+      "👴📕"
+    ]
+  ],
+  "1a:1": [
+    "校门口换班",
+    "It is morning. Miss Li is at the gate.",
+    "校门口打开了，老师就站在那里。",
+    "挥手时，既要用对时间，也要叫对人。第一句话怎么说？",
+    "Good morning, Miss Li!",
+    "Good evening, Miss Li!",
+    "Good morning, Ben!",
+    "现在是 morning，门口是 Miss Li；另外两句分别弄错了时间和对象。",
+    [
+      "park",
+      "🌅",
+      "🏫👋"
+    ]
+  ],
+  "1a:2": [
+    "把新朋友介绍给队友",
+    "I am Mia. This is my new friend, Leo.",
+    "你扮演米娅，带着小伙伴去见队友。",
+    "队友已经认识你，请只介绍今天的新朋友。",
+    "This is Leo, my new friend.",
+    "I am Leo, your new friend.",
+    "This is Mia, my new friend.",
+    "米娅是介绍人，利奥才是新朋友。用 This is 介绍别人，不用 I am。",
+    [
+      "room",
+      "👋",
+      "👧🧒"
+    ]
+  ],
+  "1a:3": [
+    "出门前补齐书包",
+    "My book is in my bag. My ruler is on the desk.",
+    "要带的书和尺子，一样已收好，一样还在外面。",
+    "只做还没有完成的那一步。你会说什么？",
+    "I will pack my ruler now.",
+    "I will pack my book now.",
+    "I will take my ruler out.",
+    "书已经在包里；尺还在桌上。应该把尺装进去，而不是拿出来。",
+    [
+      "room",
+      "🎒📘",
+      "📏✏️"
+    ]
+  ],
+  "1a:4": [
+    "两个人不做重样活",
+    "Ben is cleaning the floor. The desks are still dirty.",
+    "两个人一起值日，本已经在忙。",
+    "想快一点把教室打扫完，你该接哪个任务？",
+    "I can clean the desks.",
+    "I can clean the floor.",
+    "I can open the door.",
+    "本负责地板，还有没擦的桌子。两人分开做，比两个人都扫地省时间。",
+    [
+      "room",
+      "🧹",
+      "✏️🪑"
+    ]
+  ],
+  "1a:5": [
+    "给机器人补五官",
+    "My robot has two eyes. It cannot hear yet.",
+    "机器人已经能看见东西，但还有一项功能没装好。",
+    "你要给它画上哪个部位，才能补足缺的功能？",
+    "I can draw two ears.",
+    "I can draw two more eyes.",
+    "I can draw one big mouth.",
+    "hear 和听声音有关；机器人已经有眼睛，应该添耳朵。",
+    [
+      "room",
+      "🤖👀",
+      "🤖👂"
+    ]
+  ],
+  "1a:6": [
+    "全家福背面贴标签",
+    "This is my mum. The girl next to her is my big sister.",
+    "一张照片里，女孩正站在妈妈旁边。",
+    "队友指着妈妈身旁的女孩。你怎么介绍她？",
+    "She is my big sister.",
+    "She is my little sister.",
+    "She is my mum.",
+    "女孩是介绍人的姐姐；big sister 指年长的姐妹，不是妹妹。",
+    [
+      "room",
+      "👩",
+      "🖼️👧"
+    ]
+  ],
+  "1a:7": [
+    "给农场帮手填任务卡",
+    "The bees make honey. The hens give us eggs.",
+    "农场里有两种小帮手，它们做的事情不一样。",
+    "小伙伴只想找午饭用的鸡蛋，你推荐他去看谁？",
+    "Let us visit the hens.",
+    "Let us visit the bees.",
+    "Let us get some honey.",
+    "母鸡和鸡蛋配对；蜜蜂酿蜜。提议去看看母鸡才符合任务（有大人照看）。",
+    [
+      "park",
+      "🐝🍯",
+      "🐔🥚"
+    ]
+  ],
+  "1a:8": [
+    "第一次没飞起来",
+    "I can flap my wings. I cannot fly yet.",
+    "小鸟在练飞，它已经会做准备动作。",
+    "小鸟有点泄气。哪句话既鼓励它，又不假装它已经会飞？",
+    "You can try one more time!",
+    "You can fly very well now!",
+    "You must stop trying now.",
+    "小鸟还没学会飞，但可以再尝试一次；这不是说它已经飞得很好。",
+    [
+      "park",
+      "🐥",
+      "🪶🐥"
+    ]
+  ],
+  "1a:9": [
+    "本领小采访",
+    "I can tie my shoes. I need help with this photo.",
+    "小伙伴说了一件会做的事，又开口求助。",
+    "你正好会他缺的那项本领，该主动帮什么？",
+    "I can take the photo.",
+    "I can tie your shoes.",
+    "I can wash your shoes.",
+    "他自己会系鞋带；需要别人帮的是拍照，不是鞋子。",
+    [
+      "room",
+      "👟",
+      "📷"
+    ]
+  ],
+  "1a:10": [
+    "给四只玩具熊分球",
+    "There are four bears. We have three balls.",
+    "每只熊都要分到一个球；篮子里不是刚刚好。",
+    "怎样补上，不让哪只熊空手，也不多拿？",
+    "We need one more ball.",
+    "We need two more balls.",
+    "We have one ball too many.",
+    "四只熊需要四个球，已有三个，四减三只差一个。",
+    [
+      "room",
+      "🧸🧸🧸🧸",
+      "🔴🔵🟢"
+    ]
+  ],
+  "1b:1": [
+    "老朋友今天怎么了",
+    "Hi, Ben. I am tired today.",
+    "开学后你遇到老朋友；打过招呼后，他说了今天的状态。",
+    "你想体贴地邀请他做适合现在的事。怎么回应？",
+    "Let us sit down here.",
+    "Let us run to the gate.",
+    "Let us do ten big jumps.",
+    "tired 表示累了；坐下休息比跑步和跳跃更适合。",
+    [
+      "room",
+      "🏫👋",
+      "😴"
+    ]
+  ],
+  "1b:2": [
+    "午餐盒只装两样",
+    "I have some rice. I want soup, not meatballs.",
+    "朋友已有一种食物，他还说了想要和不想要的东西。",
+    "午餐盒留两样，哪一份符合他的要求？",
+    "I packed rice and soup.",
+    "I packed rice and meatballs.",
+    "I packed soup and meatballs.",
+    "保留已有的米饭，加上想要的汤，不放他说不要的肉丸。",
+    [
+      "room",
+      "🍚",
+      "🍲"
+    ]
+  ],
+  "1b:3": [
+    "听指挥给公园上色",
+    "The sky is blue. Make the little flower yellow.",
+    "正在画公园，天空已经涂好，接下来要完成另一处。",
+    "选一条你会边涂边说的话；不要把天重涂，也别弄反颜色。",
+    "My little flower is yellow.",
+    "My little flower is blue.",
+    "My blue sky is yellow now.",
+    "第二句特别指定了小花和黄色；蓝色是天空的颜色，不能用到这朵花上。",
+    [
+      "park",
+      "🟦☁️",
+      "🌼🖌️"
+    ]
+  ],
+  "1b:4": [
+    "先排队还是先爬",
+    "Two children are on the slide. It is not our turn.",
+    "滑梯上还有人，你和朋友排在后面。",
+    "你会对急着上滑梯的朋友说哪一句？",
+    "Let us wait right here.",
+    "Let us go up the slide.",
+    "Let us jump from the slide.",
+    "not our turn 表示还没轮到；等前面的孩子离开才安全。",
+    [
+      "park",
+      "🛝🧒🧒",
+      "⏳"
+    ]
+  ],
+  "1b:5": [
+    "看天气选出门办法",
+    "It is rainy now. My umbrella is at home.",
+    "要走一小段户外路，手边没有自己的伞。",
+    "你有一把伞。哪句话能帮伙伴现在不淋雨？",
+    "Let us share my umbrella.",
+    "Let us leave my umbrella here.",
+    "Let us hide your umbrella.",
+    "现在在下雨，伙伴的伞不在手边。share my umbrella 是共用手边这把伞。",
+    [
+      "rain",
+      "🌧️",
+      "🏠☂️"
+    ]
+  ],
+  "1b:6": [
+    "帮奶奶挑帽子",
+    "Grandma is going outside. She wants a hat, not a scarf.",
+    "奶奶准备出门，桌上有帽子和围巾。",
+    "把她想要的那一件递给她，同时说一句英文。",
+    "Grandma, here is your hat.",
+    "Grandma, here is your scarf.",
+    "Grandma, here are your shoes.",
+    "奶奶点名要 hat，不要 scarf；鞋不是她这次要找的东西。",
+    [
+      "park",
+      "👵🚪",
+      "🧢🧣"
+    ]
+  ],
+  "1b:7": [
+    "放学游戏先等信号",
+    "I have the skipping rope. I am not ready yet.",
+    "伙伴已经拿到跳绳，但还没有开始。",
+    "你正在等他一起玩。怎么回应才不会催他马上开始？",
+    "I can wait for you.",
+    "We can start right now.",
+    "I will put the rope away.",
+    "not ready yet 表示还没准备好。等一下才是配合，不是立刻开始，也不用收起绳子。",
+    [
+      "park",
+      "🪢",
+      "✋⏳"
+    ]
+  ],
+  "1b:8": [
+    "绿灯还没亮",
+    "The crossing is right here. The light is still red.",
+    "你和大人已经走到斑马线旁。",
+    "这时该怎么提醒玩偶下一步做什么？",
+    "Let us wait with Mum.",
+    "Let us run across now.",
+    "Let us play on the road.",
+    "找到斑马线不等于现在能过。红灯时和大人留在路边等待。",
+    [
+      "road",
+      "🚸",
+      "🚦🛑"
+    ]
+  ],
+  "1b:9": [
+    "在动物园找会爬树的朋友",
+    "The elephant is in the water. The monkey is in the tree.",
+    "两种动物分别在不同位置，望远镜只能对准一处。",
+    "伙伴要看树上那只，你会请他看谁？",
+    "Look up at the monkey.",
+    "Look at the elephant swimming.",
+    "Look down at the monkey.",
+    "树上那只是猴子，要向上看；大象在水里。",
+    [
+      "water",
+      "🐘💦",
+      "🌳🐒"
+    ]
+  ],
+  "1b:10": [
+    "给喜欢天空的朋友挑礼物",
+    "Mia likes toys that fly. She has a toy plane.",
+    "米娅喜欢在空中的玩具，但你想送她没拥有的款式。",
+    "三件礼物里，哪个既合她的兴趣，又不会跟现有玩具重复？",
+    "This kite is for Mia.",
+    "This toy plane is for Mia.",
+    "This toy boat is for Mia.",
+    "风筝也能飞，不是她已经有的玩具飞机；玩具船不符合喜欢飞行玩具的线索。",
+    [
+      "park",
+      "🪁",
+      "✈️"
+    ]
+  ],
+  "2a:0": [
+    "给新同学发纸",
+    "We have one red card and two blue cards. Two new pupils want the same colour.",
+    "有一张红卡和两张蓝卡。两位新同学想要同一种颜色。",
+    "怎样让两人都拿到同色卡片？",
+    "Give them the two blue cards.",
+    "Give them the one red card.",
+    "Give them one card of each colour.",
+    "只有蓝色卡有两张，能让两个人各拿一张。",
+    [
+      "room",
+      "🟥🟦🟦",
+      "🧒👧"
+    ]
+  ],
+  "2a:1": [
+    "早餐前的小提醒",
+    "My schoolbag is ready. My hands are sticky, and breakfast is on the table.",
+    "书包已经理好，早餐也上桌了，可我的手黏黏的。",
+    "吃早餐前，接下来做什么？",
+    "Wash your hands before breakfast.",
+    "Pack your schoolbag before breakfast.",
+    "Eat first and wash your hands later.",
+    "书包已经理好，手还黏着；先洗手再吃。",
+    [
+      "room",
+      "🎒",
+      "✅🍳"
+    ]
+  ],
+  "2a:2": [
+    "把球交给小兔",
+    "One ball is under the bed. The other ball is red and in the box.",
+    "一颗球在床下，另一颗红球在盒子里。",
+    "小兔想要红球，你怎么告诉它？",
+    "The red ball is in the box.",
+    "The red ball is under the bed.",
+    "The red ball is on the desk.",
+    "第二句同时说明颜色和位置。",
+    [
+      "room",
+      "🛏️⚪",
+      "📦🔴"
+    ]
+  ],
+  "2a:3": [
+    "改走上学路线",
+    "The school bus has left. Dad has a bike and can take me to school.",
+    "校车已经开走，爸爸有自行车，可以送我。",
+    "今天怎么去学校？",
+    "I can go to school by bike.",
+    "I can go to school by bus.",
+    "I can go to school by train.",
+    "校车开走了；能用的是爸爸的自行车。",
+    [
+      "road",
+      "🚌💨",
+      "🚲"
+    ]
+  ],
+  "2a:4": [
+    "给朋友选运动",
+    "Rui can jump very high. He cannot kick a ball today.",
+    "小瑞能跳得很高，但今天不能踢球。",
+    "想请他一起运动，怎么邀请？",
+    "Can you jump with me?",
+    "Can you play football with me?",
+    "Can you kick this ball with me?",
+    "跳跃是他会做的，也不用踢球。",
+    [
+      "park",
+      "⬆️",
+      "⚽"
+    ]
+  ],
+  "2a:5": [
+    "给天空照片贴标签",
+    "The sky is dark. I can see a bright moon but no stars.",
+    "天黑了。能看到一轮明月，但没看到星星。",
+    "哪个英文标签最适合这张照片？",
+    "I see the moon at night.",
+    "I see the sun in the morning.",
+    "I see lots of stars at night.",
+    "黑夜和月亮都符合，星星却没出现。",
+    [
+      "night",
+      "🌌",
+      "🌙"
+    ]
+  ],
+  "2a:6": [
+    "海底观察员",
+    "One animal has eight arms. The other one has a long tail and looks like a horse.",
+    "一只动物有八条腕，另一只尾巴长、长得像马。",
+    "请把八条腕的动物介绍给同伴。",
+    "This animal is an octopus.",
+    "This animal is a seahorse.",
+    "This animal is a dolphin.",
+    "八条腕指向章鱼，马一样的轮廓是海马的线索。",
+    [
+      "water",
+      "🐙",
+      "🌊🐠"
+    ]
+  ],
+  "2a:7": [
+    "给树下的照片排序",
+    "Here the tree has pink flowers. In the other picture, its apples are ready to pick.",
+    "这张照片里的树开着粉色花，另一张里苹果熟了。",
+    "给开花的照片选一张季节卡。",
+    "The tree flowers in spring.",
+    "We pick these apples in autumn.",
+    "Snow is falling in winter.",
+    "先开花再结果；粉花照片表达的是春天。",
+    [
+      "park",
+      "🌸🌳",
+      "🍎🌳"
+    ]
+  ],
+  "2a:8": [
+    "按要求装果盘",
+    "We have apples and pears. Mei wants two pears and no apples.",
+    "有苹果也有梨。小梅要两个梨，不要苹果。",
+    "把选中的水果交给她时说什么？",
+    "Here are your two pears.",
+    "Here are your two apples.",
+    "Here is a pear and an apple.",
+    "品种和数量都要对，还要记住她不要苹果。",
+    [
+      "room",
+      "🍎🍐",
+      "🍐🍐"
+    ]
+  ],
+  "2a:9": [
+    "黑袋子侦探",
+    "I cannot see inside the bag. The thing I touch is soft and warm.",
+    "我看不见袋子里面，摸到的东西又软又暖。",
+    "请报告你用到的感觉和一个发现。",
+    "I can feel something soft.",
+    "I can see something blue.",
+    "I can hear something loud.",
+    "袋子里看不到；柔软是手摸出来的。",
+    [
+      "room",
+      "🛍️",
+      "✋"
+    ]
+  ],
+  "2a:10": [
+    "给校园演出帮忙",
+    "I cannot sing, but I can draw well. Our class needs a poster.",
+    "我不会唱歌，但擅长画画。班里需要一张海报。",
+    "向同学介绍你能帮的忙。",
+    "I can draw a class poster.",
+    "I can sing at the show.",
+    "I can dance at the show.",
+    "会画画和需要海报两条线索正好对上。",
+    [
+      "room",
+      "🎤🎨",
+      "🖼️"
+    ]
+  ],
+  "2a:11": [
+    "给探险卡配说明",
+    "It is cold outside. We can see a white rabbit under a tree.",
+    "外面很冷。一只白兔在树下。",
+    "请选择一句同时描述动物和位置的话。",
+    "A white rabbit is under the tree.",
+    "A white rabbit is on the tree.",
+    "A black rabbit is under the tree.",
+    "白色和树下都是关键，不能只看其中一个。",
+    [
+      "rain",
+      "❄️",
+      "🌳🐇"
+    ]
+  ],
+  "2b:1": [
+    "相册里少了哪张？",
+    "We fed the cows and saw a film. My album only has a photo of the cinema.",
+    "假期里，我们喂了牛，也看了电影。相册里只有一张电影院的照片。",
+    "想让相册记下两件事，下一步做什么？",
+    "Add the photo of the cows.",
+    "Add another photo of the cinema.",
+    "Take the cinema photo out.",
+    "电影已有照片；补上牛的照片，两件事才都记下了。",
+    [
+      "park",
+      "🐄🎬",
+      "📸"
+    ]
+  ],
+  "2b:2": [
+    "把碗碟送回家",
+    "The dishes are clean, but they are wet. Mum puts dry dishes in the cupboard.",
+    "碗碟洗干净了，但还是湿的。妈妈把干的碗碟收进橱柜。",
+    "不用再洗，又想把碗碟收好，你先怎么做？",
+    "Dry the dishes before putting them away.",
+    "Wash the dishes again before dinner.",
+    "Put the wet dishes in the cupboard.",
+    "干净了就不用再洗；要放进橱柜，还得先擦干。",
+    [
+      "room",
+      "🍽️💧",
+      "🍽️🗄️"
+    ]
+  ],
+  "2b:3": [
+    "陪一陪妮娜",
+    "Nina lost her toy and feels sad. She wants someone to sit with her.",
+    "妮娜弄丢了玩具，有点难过。她想有人坐在旁边陪她。",
+    "你想帮妮娜，怎么说最合适？",
+    "I can sit with you, Nina.",
+    "Come and race with me, Nina.",
+    "You can sit here by yourself, Nina.",
+    "妮娜既难过又想有人陪，坐在她身边正好回应她的需要。",
+    [
+      "room",
+      "🧸❔",
+      "🪑"
+    ]
+  ],
+  "2b:4": [
+    "轻声机器人",
+    "The baby is asleep and loud sounds wake him. Our robot can sing or carry toys.",
+    "宝宝睡着了，大声响会吵醒他。机器人会唱歌，也会搬玩具。",
+    "不吵醒宝宝，还想让机器人帮忙收玩具，你怎么安排？",
+    "Let the robot carry the toys quietly.",
+    "Let the robot sing a song.",
+    "Let the robot do nothing for now.",
+    "轻轻搬玩具能帮忙，又不会吵醒宝宝。",
+    [
+      "room",
+      "💤",
+      "🤖🧸"
+    ]
+  ],
+  "2b:5": [
+    "让每个人都能玩",
+    "It's Mia's turn to roll the dice. She has crayons in both hands.",
+    "轮到米娅掷骰子了，可她两只手都拿着蜡笔。",
+    "既不抢她的回合，也让游戏继续，你怎么说？",
+    "I can hold your crayons, Mia.",
+    "I'll roll the dice for you, Mia.",
+    "Let's skip your turn this time, Mia.",
+    "帮她拿蜡笔，让双手空出来，她就能自己掷骰子了。",
+    [
+      "room",
+      "🎲",
+      "🖍️🖍️"
+    ]
+  ],
+  "2b:6": [
+    "给妈妈读故事",
+    "Mum likes this story, but she is cooking. She can listen while she cooks.",
+    "妈妈喜欢这个故事，但正在做饭。她做饭时可以听。",
+    "不让妈妈停下手里的活，怎么和她分享这个故事？",
+    "I can read it to you, Mum.",
+    "Come and read the book with me, Mum.",
+    "Let's put the book away for now.",
+    "妈妈腾不出手翻书，但可以听。由你来读，她就能边做饭边听。",
+    [
+      "room",
+      "📖",
+      "🍳"
+    ]
+  ],
+  "2b:7": [
+    "给小植物让出光",
+    "The soil is still wet. This plant needs light, but a big box blocks it.",
+    "土还是湿的。植物需要光，但被一个大盒子挡住了。",
+    "看到这两个线索，先做什么最有用？",
+    "Move the box to let light in.",
+    "Give the plant another cup of water.",
+    "Put a bigger box in front of it.",
+    "湿土表示先不用再浇水；把遮光的盒子移开，植物才照得到光。",
+    [
+      "park",
+      "🪴💧",
+      "📦☀️"
+    ]
+  ],
+  "2b:8": [
+    "不踩草地也能看青蛙",
+    "The frogs are by the pond. The sign says to stay off the grass.",
+    "青蛙在池塘边。牌子写着不要踩草地。",
+    "你想看青蛙，又不能踩草地，怎么和朋友商量？",
+    "Let's watch them from the path.",
+    "Let's cross the grass to see them.",
+    "Let's go home without watching them.",
+    "站在小路上看，既能观察池塘边的青蛙，又不用踩草地。",
+    [
+      "water",
+      "🐸",
+      "⚠️🌱"
+    ]
+  ],
+  "2b:9": [
+    "点心之前做什么",
+    "My snack is ready. My hands are dirty from playing in the mud.",
+    "点心准备好了，但我刚玩过泥，手脏了。",
+    "想吃点心，又不把泥带到食物上，先做什么？",
+    "Wash your hands before you eat.",
+    "Eat first and wash your hands later.",
+    "Wash only your plate before you eat.",
+    "泥在手上，不只是在盘子上。吃东西之前先把双手洗干净。",
+    [
+      "room",
+      "🍪",
+      "🤲🟤"
+    ]
+  ],
+  "2b:10": [
+    "睡着了，怎么办？",
+    "My little brother is asleep. The story is over, but the lamp is still on.",
+    "弟弟睡着了。故事读完了，台灯还亮着。",
+    "想收尾又不吵醒弟弟，怎么做？",
+    "Turn off the lamp and walk quietly.",
+    "Leave the lamp on and read aloud.",
+    "Turn off the lamp and clap loudly.",
+    "故事读完，可以关灯；弟弟已经睡着，要轻轻走。",
+    [
+      "night",
+      "💤",
+      "📖💡"
+    ]
+  ],
+  "3a:0": [
+    "字母机器人排队",
+    "A letter robot stands after F and before H. Its card says to stand on the right of E.",
+    "字母机器人要找到自己的位置，再按提示卡站队。",
+    "机器人是哪个字母？它要站到哪里？",
+    "Put G just to the right of E.",
+    "Put G just to the left of E.",
+    "Put H just to the right of E.",
+    "在 F 和 H 之间的是 G。提示卡写的是 E 的右边，不是左边。",
+    [
+      "room",
+      "🔠🤖",
+      "⬅️🔠➡️"
+    ]
+  ],
+  "3a:1": [
+    "替目标卡补一行",
+    "I want to read three books this week. I have time after dinner, but not before school.",
+    "小朋友设好了阅读目标，要给自己定个可行的每天练习时间。",
+    "哪一句能写进他的练习计划？",
+    "I can read a book after dinner.",
+    "I can read a book before school.",
+    "I can play football after dinner.",
+    "目标是读书，而且晚饭后有空；上学前没时间。",
+    [
+      "room",
+      "📚",
+      "🍽️🕒"
+    ]
+  ],
+  "3a:2": [
+    "两人准备班级节目",
+    "I am good at drawing pictures but not telling stories. Mia is good at telling stories but not drawing.",
+    "班级节目同时需要图画和讲故事，两位同学各有特长。",
+    "如果说话的是第一位同学，怎样分工最合适？",
+    "I can draw and Mia can tell stories.",
+    "I can tell stories and Mia can draw.",
+    "Mia can draw and I can draw too.",
+    "第一位同学擅长画画，Mia 擅长讲故事；分工要同时用上两个长处。",
+    [
+      "room",
+      "🖌️🖼️",
+      "📕🗣️"
+    ]
+  ],
+  "3a:3": [
+    "找准要浇的花盆",
+    "The soil is dry in the pot by the door. The carrot plant by the window has enough water.",
+    "观察员发现门边和窗边各有一盆植物，要决定给哪盆浇水。",
+    "你会给搭档什么指令？",
+    "Please water the plant by the door.",
+    "Please water the plant by the window.",
+    "Please water both plants in the room.",
+    "门边那盆土是干的；窗边的胡萝卜苗已经有足够的水。",
+    [
+      "park",
+      "🚪🪴",
+      "🥕🪟"
+    ]
+  ],
+  "3a:4": [
+    "冰块去哪里了",
+    "There is ice in a bowl on my desk. The room is warm and the bowl stays on my desk.",
+    "桌上的碗里有东西，观察员准备过一会儿再来看。",
+    "过一会儿，再看这个碗最可能观察到什么？",
+    "I can see some water in the bowl.",
+    "I can see some snow in the bowl.",
+    "I can see a cloud in the bowl.",
+    "碗里原来有冰，房间又是暖和的，冰会慢慢融化成水。",
+    [
+      "room",
+      "🧊🥣",
+      "🌡️"
+    ]
+  ],
+  "3a:5": [
+    "晚饭后当小帮手",
+    "The plates are still on the table after dinner. Dad is already washing the dishes in the kitchen.",
+    "晚饭后爸爸在厨房忙，桌上还有活可以做。",
+    "不重复爸爸正在做的事，你怎么主动帮忙？",
+    "I can take the plates to Dad.",
+    "I can wash the dishes with Dad.",
+    "I can bring dinner to the table.",
+    "盘子还在桌上，爸爸已经在洗碗；把盘子拿给爸爸最能接上他的工作。",
+    [
+      "room",
+      "🍽️",
+      "🚰"
+    ]
+  ],
+  "3a:6": [
+    "给朋友出个好主意",
+    "I am tired after football. I still want to talk with you.",
+    "朋友运动后有些累，但还想跟你聊一会儿。",
+    "你怎么提议，能让他休息也能继续聊天？",
+    "We can sit down and talk together.",
+    "We can run and talk together.",
+    "You can sit here while I go home.",
+    "他需要休息，也想聊天；坐下来一起聊能同时满足这两件事。",
+    [
+      "park",
+      "⚽😮‍💨",
+      "💬"
+    ]
+  ],
+  "3a:7": [
+    "谁来照看受伤小狗",
+    "The little dog hurt its leg. It needs someone who helps sick animals.",
+    "一只小狗受伤了，大家要从不同职业的人里找能帮忙的那位。",
+    "你建议找谁？",
+    "We can take the dog to a vet.",
+    "We can take the dog to a cook.",
+    "We can take the dog to a driver.",
+    "受伤的是小狗，需要的是能给动物看病的人。vet 指兽医。",
+    [
+      "park",
+      "🐶",
+      "🩹"
+    ]
+  ],
+  "3a:8": [
+    "带游客找到图书馆",
+    "Walk along this road to the museum. The library is on the left, and the park is on the right.",
+    "游客走这条路时，会先碰到一个要留意的地标。",
+    "想去图书馆，该怎样指路？",
+    "Turn left at the museum for the library.",
+    "Turn right at the museum for the library.",
+    "Turn left at the park for the library.",
+    "先走到博物馆，再往左去图书馆；右边是公园。",
+    [
+      "road",
+      "🛣️🏛️",
+      "📚↔️🌳"
+    ]
+  ],
+  "3a:9": [
+    "猜猜外公的邀约",
+    "Grandpa brings us to the foot of a hill. He says it is the Double Ninth Festival today.",
+    "外公带大家到了山脚，提醒今天是个特别的传统节日。",
+    "哪句邀请同时符合地点和节日活动？",
+    "Let us climb the hill with Grandpa.",
+    "Let us watch boat races with Grandpa.",
+    "Let us make a snowman with Grandpa.",
+    "到了山脚，又是重阳节，和长辈一起登高最符合两条线索。",
+    [
+      "park",
+      "👴⛰️",
+      "🗓️"
+    ]
+  ],
+  "3a:10": [
+    "给客人做美食卡",
+    "Nina wants pizza, not a sandwich. She likes cheese but does not eat beef.",
+    "来参加美食展的客人选好了食物类型，还说明了配料偏好。",
+    "应该递给 Nina 哪一张图卡？",
+    "Here is a pizza with cheese on it.",
+    "Here is a pizza with beef on it.",
+    "Here is a sandwich with cheese in it.",
+    "她要披萨，不要三明治；配料选奶酪，避开牛肉。",
+    [
+      "room",
+      "🍕🥪",
+      "🧀🥩"
+    ]
+  ],
+  "3b:1": [
+    "隔窗做感官记录",
+    "A ship moves past the window. I hear a bus behind me.",
+    "观察员望向窗外，同时背后传来交通工具的声音。",
+    "笔记里怎么记，才不会把看到和听到的记反？",
+    "I see a ship and hear a bus.",
+    "I see a bus and hear a ship.",
+    "I see and hear the same ship.",
+    "窗外经过的船是看到的，背后的公交车是听到的。",
+    [
+      "water",
+      "🪟🚢",
+      "🚌🎵"
+    ]
+  ],
+  "3b:2": [
+    "摸一摸，找队友",
+    "The smooth one is hard like a spoon. The other one is soft like a towel.",
+    "手伸进盒子，摸到两个物品。只靠表面和软硬来判断。",
+    "选出表面光滑的那个，再向同伴描述它的两种触感。",
+    "This one feels smooth and hard.",
+    "This one feels rough and hard.",
+    "This one feels smooth and soft.",
+    "像勺子的东西既光滑又硬；软的是另一件。描述要同时说对两种触感。",
+    [
+      "room",
+      "🥄",
+      "🧺"
+    ]
+  ],
+  "3b:3": [
+    "帮摊主选一杯",
+    "I want a drink that smells like apples. I want it to taste sour, not sweet.",
+    "客人选饮料时说了两项要求：一种气味和一种味道。",
+    "听清气味和味道，选出你该给客人的那杯。",
+    "This drink smells like apples and tastes sour.",
+    "This drink smells like apples and tastes sweet.",
+    "This drink smells like lemons and tastes sour.",
+    "客人要闻起来像苹果、尝起来酸。只有这杯两项都对。",
+    [
+      "room",
+      "🍎🥤",
+      "🍋"
+    ]
+  ],
+  "3b:4": [
+    "给双胞胎选路线",
+    "Lily likes pandas and lions. Leo likes lions and tigers.",
+    "两位同学对动物各有偏好，但游园路线只能先选一处。",
+    "哪种动物两个人都喜欢？用英文建议先去看它。",
+    "Let us go and see the lions.",
+    "Let us go and see the pandas.",
+    "Let us go and see the tigers.",
+    "把两个人喜欢的动物各列一次，只有狮子出现在两张清单里。",
+    [
+      "park",
+      "🐼🦁",
+      "🦁🐯"
+    ]
+  ],
+  "3b:5": [
+    "挑个会动的玩具",
+    "I need a toy that can move on the floor. I want it to look like a person.",
+    "玩具要能在地板上移动，还得符合一个外形条件。",
+    "下列哪句话推荐的玩具两项都符合？",
+    "Take this robot that can walk.",
+    "Take this robot that cannot walk.",
+    "Take this toy car that can roll.",
+    "玩具车能移动，却不是人的模样；会走的机器人同时满足两个条件。",
+    [
+      "room",
+      "🛞",
+      "🤖"
+    ]
+  ],
+  "3b:6": [
+    "拿对那双袜子",
+    "These blue socks here are wet. Those red socks over there are dry.",
+    "手边和远处各有一双袜子，只有一双能马上穿。",
+    "你要穿哪双？说清楚距离和颜色。",
+    "I can wear those red socks.",
+    "I can wear these blue socks.",
+    "I can wear those blue socks.",
+    "手边的蓝袜子是湿的，远处的红袜子是干的；远处用 those。",
+    [
+      "room",
+      "🟦🧦💧",
+      "🟥🧦"
+    ]
+  ],
+  "3b:7": [
+    "给机器人选脸",
+    "My shape has four straight sides. All four sides are the same length.",
+    "做纸片机器人时，需要根据边的数量和长短来选脸。",
+    "该从圆形、非正方形长方形和正方形中选哪个？",
+    "A square is right for the face.",
+    "A circle is right for the face.",
+    "A long rectangle is right for the face.",
+    "圆形没有四条直边；这里的长方形相邻边不等长；正方形有四条一样长的直边。",
+    [
+      "room",
+      "▱",
+      "▫️"
+    ]
+  ],
+  "3b:8": [
+    "按清单给旗子上色",
+    "The flags by the door are blue. One flag by the window is green.",
+    "两处都摆着彩旗，老师请你核对门边的那一组。",
+    "如果老师问门边的旗子是什么颜色，该怎么答？",
+    "The flags by the door are blue.",
+    "The flags by the door are green.",
+    "The flags by the window are blue.",
+    "要找门边，不是窗边；门边不止一面旗，回答用 flags 和 are。",
+    [
+      "room",
+      "🚪🟦🏳️",
+      "🪟🟩🏳️"
+    ]
+  ],
+  "3b:9": [
+    "断定是哪一季",
+    "The cold winter is over. The days are getting warmer and new leaves are growing.",
+    "天气在变，树也有变化；小侦探要把季节卡翻到下一面。",
+    "是哪一个季节刚到？",
+    "It is spring in the park now.",
+    "It is summer in the park now.",
+    "It is winter in the park now.",
+    "冬季刚过，加上气温回暖、新叶长出来，两条线索一起指向春天。",
+    [
+      "park",
+      "❄️",
+      "🌱"
+    ]
+  ],
+  "3b:10": [
+    "照指令画小怪兽",
+    "The monster has one big head and two long arms. Its three legs are all short.",
+    "同伴念出小怪兽的外形，你已经画好它的脑袋。",
+    "下一笔该怎么画四肢才不会漏掉任何要求？",
+    "Draw two long arms and three short legs.",
+    "Draw two short arms and three long legs.",
+    "Draw three long arms and two short legs.",
+    "手臂是两条且长，腿是三条且短，数量和长短都不能弄反。",
+    [
+      "room",
+      "👾",
+      "🦵🦵🦵"
+    ]
+  ],
+  "3b:11": [
+    "把儿童节安排讲清楚",
+    "We go to the zoo in the morning. The class party starts after lunch.",
+    "儿童节有两场活动，广播员要简短介绍先后顺序。",
+    "哪条广播的地点和顺序都没弄反？",
+    "We visit the zoo before the class party.",
+    "We have the class party before the zoo.",
+    "We visit the cinema before the class party.",
+    "早上先去动物园，午饭后才开班级聚会；也别把 zoo 听成 cinema。",
+    [
+      "park",
+      "🐒🦒",
+      "🍽️🎉"
+    ]
+  ],
+  "3b:12": [
+    "提醒小猪守住家",
+    "The little pigs are inside the brick house. The wolf is outside and wants to come in.",
+    "小猪找到了结实的房子，但门外还有一位不速之客。",
+    "你给小猪什么建议，才能继续留在安全处？",
+    "Stay inside and keep the door closed.",
+    "Go outside and keep the door closed.",
+    "Stay inside and open the door now.",
+    "小猪已在砖房里，狼在外面想进来，所以要留在屋里，并让门一直关着。",
+    [
+      "night",
+      "🧱🐷",
+      "🐺🚪"
+    ]
+  ]
+}

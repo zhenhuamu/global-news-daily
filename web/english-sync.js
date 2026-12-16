@@ -76,11 +76,22 @@ function render(){
     const details=element('details');
     const phonics=/语音|拼读|字母|短元音/.test(point.label);
     const story=/故事|儿歌|阅读|预测|歌谣|诗/.test(point.label);
-    const external=phonics?['Oxford Phonics World 2 自然拼读','study-english.html#phonics','用例词听辨中间音，再回来听本题。']:story?['British Council 儿童故事','https://learnenglishkids.britishcouncil.org/listen-watch/short-stories','任选短故事，先看画面猜意思，再听一次核对。']:['Cambridge 儿童英语图画练习','https://www.cambridgeenglish.org/exams-and-tests/qualifications/young-learners/paper/starters/preparation/','借用看图说话的方式，请家人换一张相似图片来练。'];
+    const external=phonics?['Oxford Phonics World 2 自然拼读','https://www.oupjapan.co.jp/en/products/detail/63744?language=en','参考短元音主题，用例词听辨中间音。']:story?['British Council 儿童故事','https://learnenglishkids.britishcouncil.org/listen-watch/short-stories','任选短故事，先看画面猜意思，再听一次核对。']:['Cambridge 儿童英语图画练习','https://www.cambridgeenglish.org/exams-and-tests/qualifications/young-learners/paper/starters/preparation/','借用看图说话的方式，请家人换一张相似图片来练。'];
     const a=element('a',external[0]);a.href=external[1];
     details.append(element('summary','课外资料参考'),a,element('p',external[2],'small'));body.append(details);
   }
-  grid.append(visual,body);lesson.append(grid);
+  grid.append(visual,body);
+  // The unit game is separate from the existing per-point exercise and completion keys.
+  if(route==='extra'&&u.mission&&window.mountEnglishAdventure){
+    const holder=element('section',undefined,'adventure');
+    lesson.append(holder);
+    window.mountEnglishAdventure(holder,u,voice,element);
+    const practice=element('details',undefined,'point-practice');
+    practice.append(element('summary','学习点加练：'+point.label),grid);
+    lesson.append(practice);
+  }else{
+    lesson.append(grid);
+  }
 }
 grade.onchange=term.onchange=listBook;
 unitSelect.onchange=listPoints;
