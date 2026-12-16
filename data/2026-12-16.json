@@ -1,8 +1,16 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T14:49:19+08:00",
+  "updated_at": "2026-12-16T15:00:37+08:00",
   "window_hours": 72,
   "items": [
+    {
+      "title": "台股收市升逾2%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881750-20261216.htm",
+      "published_at": "2026-12-16T14:47:20+08:00",
+      "category": "全球经济"
+    },
     {
       "title": "G20峰会落幕：俄乌战争、黄仁勋、高市早苗对华表态与AI监管等六大看点",
       "summary": "",
@@ -129,14 +137,6 @@
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881729-20261216.htm",
       "published_at": "2026-12-16T10:44:17+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "人行隔夜逆回购535亿元人民币",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881724-20261216.htm",
-      "published_at": "2026-12-16T10:11:20+08:00",
       "category": "全球经济"
     },
     {
