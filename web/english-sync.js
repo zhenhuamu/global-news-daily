@@ -23,7 +23,7 @@ function listBook(){
   const book=currentBook();unitSelect.replaceChildren();
   for(const u of book)addOption(unitSelect,(u.unit===0?'Starter':u.unit===11&&u.grade===2&&u.term==='a'?'复习':'Unit '+u.unit)+' · '+u.title,u.unit);
   $('book').textContent=book[0]?.book||defaultBook(Number(grade.value),term.value);
-  $('coverage').textContent=book.length?'本册已开放 '+book.length+' 个栏目（含预备／复习时单列），'+book.reduce((n,u)=>n+u.points.length,0)+' 个学习点。':'本册暂未开放可核对的学习点，不使用其他版本填充。';
+  $('coverage').textContent=book.length?'本册已开放 '+book.length+' 个教学模块（预备、复习单列），'+book.reduce((n,u)=>n+u.points.length,0)+' 个学习点。':'本册暂未开放可核对的学习点，不使用其他版本填充。';
   listPoints();
 }
 function listPoints(){
@@ -56,13 +56,30 @@ function render(){
   const feedback=element('p','');feedback.setAttribute('role','status');
   const meter=element('p','', 'small');
   const setMeter=()=>{meter.textContent='这个学习点：课内'+(completed[key+'school']?'✓':'未完成')+' · 课外'+(completed[key+'extra']?'✓':'未完成')};setMeter();
-  choices.forEach((text,i)=>{const b=element('button',text);b.type='button';b.onclick=()=>{group.querySelectorAll('button').forEach(v=>v.classList.remove('good','nope'));const right=i===goodIndex;b.classList.add(right?'good':'nope');if(right){markDone(key+route);setMeter();}feedback.textContent=right?'答对了！'+correct+'。':'再听一遍，特别留意人数、动作、位置或先后顺序。'};group.append(b)});
+  choices.forEach((text,i)=>{const b=element('button',text);b.type='button';b.onclick=()=>{group.querySelectorAll('button').forEach(v=>v.classList.remove('good','nope'));const right=i===goodIndex;b.classList.add(right?'good':'nope');if(right){markDone(key+route);setMeter();}feedback.textContent=right?'答对了！'+correct+(/[。！？.!?]$/.test(correct)?'':'。'):'再听一遍，特别留意人数、动作、位置或先后顺序。'};group.append(b)});
   const source=element('p','课本定位：'+point.page+' · ','small');
   const link=element('a','核对来源');link.href=u.source;link.target='_blank';link.rel='noopener noreferrer';source.append(link);
   const activities=element('div',undefined,'nav-actions');
   const switcher=element('button',route==='school'?'做同一学习点的课外拓展':'回到这个学习点的课内');switcher.type='button';switcher.onclick=()=>{route=route==='school'?'extra':'school';render();$(route).focus()};activities.append(switcher);
-  if(index<u.points.length-1){const next=element('button','下一学习点');next.type='button';next.onclick=()=>{pointSelect.value=String(index+1);route='school';render();pointSelect.focus()};activities.append(next);}
+  if(index<u.points.length-1){
+    const next=element('button','下一学习点');next.type='button';
+    next.onclick=()=>{pointSelect.value=String(index+1);route='school';render();pointSelect.focus()};activities.append(next);
+  }else{
+    const book=currentBook(),nextUnit=book[book.indexOf(u)+1];
+    if(nextUnit){
+      const next=element('button','下一教学模块');next.type='button';
+      next.onclick=()=>{unitSelect.value=String(nextUnit.unit);listPoints();unitSelect.focus()};activities.append(next);
+    }
+  }
   body.append(element('p',label,'green'),element('h2',point.label),source,e,play,details,element('p','听完选出意思：'),group,feedback,element('p','动手说：'+point.task,'small'),meter,activities);
+    if(route==='extra'){
+    const details=element('details');
+    const phonics=/语音|拼读|字母|短元音/.test(point.label);
+    const story=/故事|儿歌|阅读|预测|歌谣|诗/.test(point.label);
+    const external=phonics?['Oxford Phonics World 2 自然拼读','study-english.html#phonics','用例词听辨中间音，再回来听本题。']:story?['British Council 儿童故事','https://learnenglishkids.britishcouncil.org/listen-watch/short-stories','任选短故事，先看画面猜意思，再听一次核对。']:['Cambridge 儿童英语图画练习','https://www.cambridgeenglish.org/exams-and-tests/qualifications/young-learners/paper/starters/preparation/','借用看图说话的方式，请家人换一张相似图片来练。'];
+    const a=element('a',external[0]);a.href=external[1];
+    details.append(element('summary','课外资料参考'),a,element('p',external[2],'small'));body.append(details);
+  }
   grid.append(visual,body);lesson.append(grid);
 }
 grade.onchange=term.onchange=listBook;

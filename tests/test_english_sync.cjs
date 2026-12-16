@@ -50,3 +50,16 @@ test('a missing book does not silently substitute another edition',()=>{
  assert.match(get('lesson').items[0].textContent,/本册待校对/);
  assert.equal(get('school').disabled,true);
 });
+test('the end of a unit advances to the next module at its first school activity',()=>{
+ const {get}=ui(units);
+ get('unit').value='1';get('unit').onchange();
+ get('point').value='3';get('point').onchange();
+ get('extra').onclick();
+ const body=get('lesson').items[0].items[1].items;
+ const button=body.flatMap(e=>e.items).find(b=>b.textContent==='下一教学模块');
+ assert.ok(button);
+ button.onclick();
+ assert.equal(get('unit').value,'2');
+ assert.equal(get('point').value,'0');
+ assert.equal(get('school').attr['aria-pressed'],'true');
+});

@@ -39,6 +39,10 @@ class EnglishSyncTests(unittest.TestCase):
                             self.assertTrue(all(isinstance(x, str) and x.strip() for x in p[lane]))
                             self.assertEqual(len(set(p[lane][1:])), 3)
                         self.assertNotEqual(p["school"][0], p["extra"][0])
-            for n in range(1, 11):
-                self.assertIn((2, "a", n), ids)
-            self.assertEqual(counts[(2, "a")], 44)
+            expected_units = {
+                (1, "a"): range(0, 11), (1, "b"): range(1, 11),
+                (2, "a"): range(0, 12), (2, "b"): range(1, 11),
+                (3, "a"): range(0, 11), (3, "b"): range(1, 13),
+            }
+            self.assertEqual(ids, {(g, t, n) for (g, t), numbers in expected_units.items() for n in numbers})
+            self.assertEqual(sum(counts.values()), 275)
