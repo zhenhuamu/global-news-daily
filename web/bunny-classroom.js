@@ -13,9 +13,17 @@ const bunnyQuestions=[
 // Curriculum data contains only authored text; UI values are still escaped before markup.
 const $ = (selector) => document.querySelector(selector);
 const escapeMarkup = (value) => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
-// Brief quotations checked against the Shanghai Education Publishing House Grade 2A sample;
+// Short quotations checked against the corresponding Shanghai Education Publishing House book previews;
 // page numbers below are printed page numbers, not the PDF viewer's page indices.
 const textbook = {
+  'g1a-hello':{unit:1,page:8,part:'Talking time',en:'Good afternoon, class.',zh:'同学们，下午好。',task:'家长扮老师，孩子扮学生。先在下午问好，然后换成早晨，看看该改哪个词。',note:'早上用 morning，下午用 afternoon。',extra:'Oxford Owl 分级阅读',href:'https://home.oxfordowl.co.uk/reading/free-ebooks/',family:'找一本开学主题的图画小书，指着人物轮流问好。',source:'https://www.scribd.com/document/1050147282/'},
+  'g1a-bag':{unit:3,page:20,part:'Talking time',en:'Don’t worry. Use my pencil.',zh:'别担心。用我的铅笔吧。',task:'家长假装忘带铅笔，孩子听完原句，把自己的铅笔递过去。再换成橡皮试一遍。',note:'把 pencil 换成 eraser，就成了请别人用自己的橡皮。',extra:'Cambridge Starters 图画词汇册',href:'https://www.cambridgeenglish.org/images/351849-pre-a1-starters-wordlist-picture-book.pdf',family:'用图画词汇册玩「听词找文具」。',source:'https://www.scribd.com/document/1050147282/'},
+  'g3a-friends':{unit:1,page:10,part:'Talking time',en:'I want to make some new friends.',zh:'我想交一些新朋友。',task:'说一个自己的开学目标，再说一件能帮助你实现目标的小事。',note:'I want to 后面接动作。可以说想在周五邀请一位同学一起读书。',extra:'Oxford Owl 分级阅读',href:'https://home.oxfordowl.co.uk/reading/free-ebooks/',family:'读完交朋友的小故事，说出主人公想做什么，又采取了什么行动。',source:'https://www.scribd.com/document/1077733018/'},
+  'g3a-garden':{unit:3,page:26,part:'Talking time',en:'It’s a carrot plant.',zh:'这是一株胡萝卜。',task:'给两种你见过的植物画卡片。家长指着卡片问，孩子先说名称，再补一句它的特征。',note:'可以先用 It’s a/an… 说是什么，再用颜色、叶子或大小描述。',extra:'British Council 短故事',href:'https://learnenglishkids.britishcouncil.org/listen-watch/short-stories',family:'练习从画面找线索，不只猜词；找到后再用一句英语描述。',source:'https://www.scribd.com/document/1077733018/'},
+  'g4a-school':{unit:1,page:10,part:'Talking time',en:'James is in the reading room.',zh:'詹姆斯在阅览室里。',task:'画两个校园地点。先请家长找詹姆斯，再换一个人物和地点，让家长跟着你的提示去找。',note:'用 in 指室内空间；说自己学校的位置时，再补一个楼层或参照物。',extra:'Cambridge Starters 看图口语',href:'https://www.cambridgeenglish.org/exams-and-tests/qualifications/young-learners/paper/starters/preparation/',family:'借用看图问答形式，自己画校园平面图，不必练考试套题。',source:'https://www.scribd.com/document/1068243842/'},
+  'g4a-polar':{unit:3,page:28,part:'Reading time',en:'Polar bears live near the North Pole.',zh:'北极熊生活在北极附近。',task:'先用原句回答北极熊住在哪里，再在纸质课文里找一条它能做什么的证据。',note:'课本区分栖息地和能力。记录时用两个短句，不把自己的猜测写成课文信息。',extra:'Oxford Owl 分级阅读',href:'https://home.oxfordowl.co.uk/reading/free-ebooks/',family:'另选动物非虚构读物，做同样的「住在哪里／会做什么」两栏卡。',source:'https://www.scribd.com/document/1068243842/'},
+  'g5a-clubs':{unit:1,part:'Fun time',kind:'heading',en:'Come and join our clubs',zh:'来加入我们的社团吧',task:'回到课本 Fun time 看招新海报，找出一个社团名称和一条参加理由，再自己做一张迷你海报。',note:'可以用 I’m going to… 写计划，再补一句自己的理由；这不是课本正文。',extra:'British Council 儿童英语',href:'https://learnenglishkids.britishcouncil.org/',family:'参考情境对话做社团招新角色扮演，一人介绍，一人问细节。',source:'https://julebu.co/course-packs/y1kiiivkf6witfwtr4umeohp/'},
+  'g5a-games':{unit:2,part:'Story time',kind:'heading',en:'The dragon dance',zh:'舞龙',task:'回到课本 Story time，找出舞龙时两个人怎样配合，再用 First… Then… 讲一个你玩过的传统游戏。',note:'课本标题讲舞龙；本站动画里的跳格子是另一个例子，用来练习说明规则。',extra:'British Council《The Great Race》',href:'https://learnenglishkids.britishcouncil.org/listen-watch/short-stories/great-race',family:'参考故事后的排序任务，给自己的游戏步骤做三张顺序卡。',source:'https://julebu.co/course-packs/y1kiiivkf6witfwtr4umeohp/'},
   'g2a-morning':{unit:1,page:8,part:'Talking time',en:'Brush your teeth.',zh:'刷牙。',task:'听完做出动作，再用自己的话说下一件早晨要做的事。',note:'可以用 I 开头说自己的动作，比如说自己要洗脸。',extra:'Oxford Owl 分级阅读',href:'https://home.oxfordowl.co.uk/reading/free-ebooks/',family:'找一本讲日常生活的入门小书，看图说一个早晨的动作。'},
   'g2a-room':{unit:2,page:14,part:'Talking time',en:'Where’s my ball?',zh:'我的球在哪里？',task:'拿一个球藏起来。孩子先用原句找球，再用 in、on 或 under 回答。',note:'回答要和球的真实位置一致。看到球在盒子里，可以说 It’s in the box.',extra:'Cambridge Starters 图画词汇册',href:'https://www.cambridgeenglish.org/images/351849-pre-a1-starters-wordlist-picture-book.pdf',family:'挑一张有家具的图，请孩子指物回答位置。'},
   'g2a-way':{unit:3,page:19,part:'Rhyme time',en:'I go to school by bus.',zh:'我坐公交车去上学。',task:'如果今天是走路上学，你该换掉哪一部分？',note:'保留 I go to school，把交通方式换成 on foot。',extra:'British Council 故事听力',href:'https://learnenglishkids.britishcouncil.org/listen-watch/short-stories/great-race',family:'借用故事里的先后顺序练法：排三张自己的上学路线图，再说出接下来的交通方式。'},
@@ -77,8 +85,11 @@ function renderCourse(){
   const bookLabel=gradeNames[active.grade]+(active.term==='a'?'上学期':'下学期');
   $('#course-scope').textContent=bookLabel+(active.term==='a'?' · 教材主题':' · 主题拓展');
   $('#progress-text').textContent='已完成 '+count+' / '+book.length+' 课';
+  const samples=book.filter(l=>textbook[l.id]&&!textbook[l.id].kind).length;
+  const headings=book.filter(l=>textbook[l.id]?.kind==='heading').length;
+  $('#coverage-text').textContent='课本短句 '+samples+' 课'+(headings?' · 课本标题 '+headings+' 课':'')+' · 仅拓展 '+(book.length-samples-headings)+' 课';
   $('#progress-bar').max=book.length;$('#progress-bar').value=count;
-  lessonSelect.innerHTML=book.map((l,i)=>'<option value="'+l.id+'">'+(i+1)+'. '+escapeMarkup(l.title)+(state.complete[l.id]?'（已完成）':'')+'</option>').join('');
+  lessonSelect.innerHTML=book.map((l,i)=>'<option value="'+l.id+'">'+(i+1)+'. '+escapeMarkup(l.title)+(textbook[l.id]?.kind==='heading'?' · 课本标题':textbook[l.id]?' · 课本短句':' · 仅拓展')+(state.complete[l.id]?'（已完成）':'')+'</option>').join('');
   lessonSelect.value=active.id;
   courseList.innerHTML=book.map(l=>'<li><button type="button" data-lesson="'+l.id+'"'+(l.id===active.id?' aria-current="true"':'')+'>'+escapeMarkup(l.title)+'</button> <small>'+(state.complete[l.id]?'已完成':'未完成')+'</small></li>').join('');
   renderTextbook();
@@ -90,7 +101,11 @@ function renderTextbook(){
     card.innerHTML='<h3>本课为原创拓展</h3><p>暂未加入可核对的课本原句，不当作教材同步内容。</p>';
     return;
   }
-  card.innerHTML='<p class="eyebrow">先读课本</p><h3>课本原文节选</h3><p>上海教育出版社《英语（二年级上册）》· Unit '+x.unit+' · 第 '+x.page+' 页 · '+h(x.part)+'</p><blockquote lang="en">'+h(x.en)+'</blockquote><button type="button" class="plain" data-textbook-audio>🔊 听课本这句</button><details><summary>查看中文意思</summary><p>'+h(x.zh)+'</p></details><div class="practice"><p><strong>跟读后试一试：</strong>'+h(x.task)+'</p><details><summary>看看提示</summary><p>'+h(x.note)+'</p></details></div><details><summary>同主题的课外延伸</summary><p><a href="'+h(x.href)+'">'+h(x.extra)+'</a>：'+h(x.family)+'</p></details>';
+  const titleOnly=x.kind==='heading';
+  const book=gradeNames[active.grade]+(active.term==='a'?'上册':'下册');
+  const location='上海教育出版社《英语（'+book+'）》· Unit '+x.unit+ (x.page ? ' · 第 '+x.page+' 页' : '')+' · '+h(x.part);
+  const provenance=x.source?'<a href="'+h(x.source)+'">核对来源</a>':'<a href="https://www.sh.smartedu.cn/">教材配套资源入口</a>';
+  card.innerHTML='<p class="eyebrow">先读课本</p><h3>'+(titleOnly?'课本栏目标题':'课本原文节选')+'</h3><p>'+location+' · '+provenance+'</p>'+(titleOnly?'<p>目前只核对到栏目标题，正文和页码请以纸质课本为准。</p>':'')+'<blockquote lang="en">'+h(x.en)+'</blockquote><button type="button" class="plain" data-textbook-audio>'+(titleOnly?'🔊 听标题':'🔊 听课本这句')+'</button><details><summary>查看中文意思</summary><p>'+h(x.zh)+'</p></details><div class="practice"><p><strong>跟读后试一试：</strong>'+h(x.task)+'</p><details><summary>看看提示</summary><p>'+h(x.note)+'</p></details></div><details><summary>同主题的课外延伸</summary><p><a href="'+h(x.href)+'">'+h(x.extra)+'</a>：'+h(x.family)+'</p></details>';
 }
 $('#textbook').addEventListener('click',event=>{
   if(event.target.closest('[data-textbook-audio]')&&textbook[active.id])speak(textbook[active.id].en);

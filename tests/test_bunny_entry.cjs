@@ -66,7 +66,7 @@ test('five 2A lessons show exact short quotations with their printed page and hi
     assert.ok(body.includes(en));
     assert.ok(ui.selector('#content').innerHTML.includes('场景 1 / 4'));
   }
-  ui.choose('g1a-bag');
+  ui.choose('g1b-picnic');
   assert.match(ui.selector('#textbook').innerHTML,/暂未加入可核对的课本原句/);
   assert.doesNotMatch(ui.selector('#textbook').innerHTML,/blockquote/);
 });
@@ -82,4 +82,34 @@ test('phonics practises all five vowels without completing a school lesson',()=>
     assert.match(ui.selector('#phonicsFeedback').textContent,/答对了/);
   }
   assert.deepEqual(ui.stored(),{});
+});
+
+test('each grade has accurately labelled textbook material and a correct book location',()=>{
+  const ui=open({});
+  for(const [id,book,unit,page,quote] of [
+    ['g1a-hello','一年级上册',1,8,'Good afternoon, class.'],
+    ['g1a-bag','一年级上册',3,20,'Don’t worry. Use my pencil.'],
+    ['g2a-morning','二年级上册',1,8,'Brush your teeth.'],
+    ['g3a-friends','三年级上册',1,10,'I want to make some new friends.'],
+    ['g3a-garden','三年级上册',3,26,'It’s a carrot plant.'],
+    ['g4a-school','四年级上册',1,10,'James is in the reading room.'],
+    ['g4a-polar','四年级上册',3,28,'Polar bears live near the North Pole.'],
+    ['g5a-clubs','五年级上册',1,0,'Come and join our clubs'],
+    ['g5a-games','五年级上册',2,0,'The dragon dance']
+  ]){
+    ui.choose(id);
+    const card=ui.selector('#textbook').innerHTML;
+    assert.ok(card.includes(book)&&card.includes('Unit '+unit)&&card.includes(quote));
+    if(page){
+      assert.match(card,/课本原文节选/);
+      assert.ok(card.includes('第 '+page+' 页'));
+    }else{
+      assert.match(card,/课本栏目标题/);
+      assert.doesNotMatch(card,/第 \d+ 页|课本原文节选/);
+    }
+  }
+  assert.match(ui.selector('#coverage-text').textContent,/课本标题 2 课/);
+  ui.choose('g5b-trip');
+  assert.match(ui.selector('#textbook').innerHTML,/本课为原创拓展/);
+  assert.doesNotMatch(ui.selector('#textbook').innerHTML,/The dragon dance/);
 });
