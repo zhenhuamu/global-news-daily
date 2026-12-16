@@ -1,15 +1,71 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T12:56:35+08:00",
+  "updated_at": "2026-12-16T14:49:19+08:00",
   "window_hours": 72,
   "items": [
     {
-      "title": "矽晶圆上种人脑细胞，中国团队培育「迷你大脑」 锁定下一代 AI 活体运算",
+      "title": "G20峰会落幕：俄乌战争、黄仁勋、高市早苗对华表态与AI监管等六大看点",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad",
+      "published_at": "2026-12-16T14:17:12+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "Anthropic 公司 AI 代理量达员工八倍，却出现代理自建官僚流程的「瞎忙」问题",
       "summary": "",
       "source": "科技新报",
-      "url": "https://technews.tw/2026/12/16/chinese-team-cultivates-mini-brains-silicon-wafers-ai-hardware-breakthrough/",
-      "published_at": "2026-12-16T12:50:49+08:00",
+      "url": "https://technews.tw/2026/12/16/ai-agents-are-running-into-a-busywork-problem/",
+      "published_at": "2026-12-16T14:10:52+08:00",
       "category": "AI 与科技"
+    },
+    {
+      "title": "渣打预期内地及香港AI股明年首季维持波动",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881747-20261216.htm",
+      "published_at": "2026-12-16T14:10:37+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "你的 AI 代理背叛了你，新型病毒锁定 AI 开发工具",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2026/12/16/ai-hulud/",
+      "published_at": "2026-12-16T14:10:04+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "美超微整合 DCBBS 主动式服务与 SuperCloud 软体套件及 AI 驱动维运，提供 99.9% GPU 及 AI 基础设施正常运作时间保证",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/16/supermicro-dcbbs-supercloud-ai-operations-99-percent-gpu-infrastructure-uptime/",
+      "published_at": "2026-12-16T14:00:56+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "特朗普警告古巴「可能有事发生」，美国会发动入侵吗？",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad",
+      "published_at": "2026-12-16T14:00:13+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "恒指下午开市后跌幅收窄",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881744-20261216.htm",
+      "published_at": "2026-12-16T13:13:22+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "调查：近三成本港投资者今年股市获利",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881742-20261216.htm",
+      "published_at": "2026-12-16T12:57:15+08:00",
+      "category": "全球经济"
     },
     {
       "title": "Anthropic：人类无法再跟上AI发展的时代已经来临",
@@ -36,28 +92,12 @@
       "category": "国际动态"
     },
     {
-      "title": "新创 Troveo 砸 2,500 万美元收购「未公开影片」把废片变黄金，开辟 AI 训练资料新市场",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/16/troveo-acquires-unpublished-footage-25m-youtubers-ai-training/",
-      "published_at": "2026-12-16T12:20:45+08:00",
-      "category": "AI 与科技"
-    },
-    {
       "title": "港股半日跌幅收窄至182点",
       "summary": "",
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881737-20261216.htm",
       "published_at": "2026-12-16T12:17:20+08:00",
       "category": "全球经济"
-    },
-    {
-      "title": "纽约时报与 Google 签署多年期 AI 内容授权协议，合作 AI 摘要",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/16/new-york-times-enters-ai-content-partnership-with-google/",
-      "published_at": "2026-12-16T12:00:21+08:00",
-      "category": "AI 与科技"
     },
     {
       "title": "唐宁街调查英国大使特朗普简报如何外泄",
@@ -74,14 +114,6 @@
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881735-20261216.htm",
       "published_at": "2026-12-16T11:41:57+08:00",
       "category": "全球经济"
-    },
-    {
-      "title": "甲骨文云端业绩强劲挹注 AI 信心，辉达仍受出口审查与高波动阴影笼罩",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/16/watch-oracles-cloud-boom-meets-nvidias-ai-jitters/",
-      "published_at": "2026-12-16T11:40:13+08:00",
-      "category": "AI 与科技"
     },
     {
       "title": "渣打料美国明年首季加息一次后结束加息周期",
@@ -108,36 +140,12 @@
       "category": "全球经济"
     },
     {
-      "title": "内地股市初段下跌",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881725-20261216.htm",
-      "published_at": "2026-12-16T09:40:50+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "恒指竞价时段报21807点 创今年新低 跌318点",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881723-20261216.htm",
-      "published_at": "2026-12-16T09:29:29+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "二十国集团峰会闭幕 白宫发表《多拉尔宣言》",
       "summary": "",
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881721-20261216.htm",
       "published_at": "2026-12-16T09:19:15+08:00",
       "category": "国际动态"
-    },
-    {
-      "title": "人民币兑美元中间价微升",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881720-20261216.htm",
-      "published_at": "2026-12-16T09:19:03+08:00",
-      "category": "全球经济"
     },
     {
       "title": "Nvidia丑闻会否让竞争对手得利？",
@@ -161,14 +169,6 @@
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881706-20261216.htm",
       "published_at": "2026-12-16T07:24:15+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "习近平晤卢拉 吁双方继续共同践行真正多边主义",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881704-20261216.htm",
-      "published_at": "2026-12-16T07:00:40+08:00",
       "category": "国际动态"
     },
     {
