@@ -1,8 +1,80 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T16:00:38+08:00",
+  "updated_at": "2026-12-16T18:16:30+08:00",
   "window_hours": 72,
   "items": [
+    {
+      "title": "海关联同内地和澳洲瓦解跨国私烟走私集团 检获约1亿支私烟",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881776-20261216.htm",
+      "published_at": "2026-12-16T17:55:58+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "字节跳动 11 月底大模型业务 ARR 已逾 500 亿人币",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/16/bytedances-llm-business-arr-exceeds-50-billion-yuan-by-late-november/",
+      "published_at": "2026-12-16T17:10:41+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "瑞典央行维持利率不变 料明年初加息机会下降",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881770-20261216.htm",
+      "published_at": "2026-12-16T16:52:42+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "英国政府将强制向每户家庭征收每年150镑 资助BBC运作",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881771-20261216.htm",
+      "published_at": "2026-12-16T16:52:27+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "在岸人民币兑美元创近3个半月新低",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881768-20261216.htm",
+      "published_at": "2026-12-16T16:50:57+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "港股曾创年内新低 全日跌幅收窄至169点",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881765-20261216.htm",
+      "published_at": "2026-12-16T16:49:07+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "EML、CW-DFB LD 晶片成 AI 时代战略资产，2031 年市场需求估达 49.5 亿颗",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/16/eml-cw-dfb-ld/",
+      "published_at": "2026-12-16T16:46:31+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "巴西、墨西哥与加拿大宣布启动关键矿产等领域三边合作",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881763-20261216.htm",
+      "published_at": "2026-12-16T16:11:53+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "分析：投资者今年股市失利明年信心较低 或调整投资配置",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881761-20261216.htm",
+      "published_at": "2026-12-16T16:07:49+08:00",
+      "category": "全球经济"
+    },
     {
       "title": "印度西孟加拉邦煤矿爆炸增至18死 约40名矿工仍被困",
       "summary": "",
@@ -17,14 +89,6 @@
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881759-20261216.htm",
       "published_at": "2026-12-16T15:41:49+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "共同社：高市早苗在G20会场与习近平交谈数分钟",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881758-20261216.htm",
-      "published_at": "2026-12-16T15:35:27+08:00",
       "category": "国际动态"
     },
     {
@@ -100,6 +164,14 @@
       "category": "AI 与科技"
     },
     {
+      "title": "美超微整合 DCBBS 主动式服务与 SuperCloud 软体套件及 AI 驱动维运，提供 99.9% GPU 及 AI 基础设施正常运作时间保证",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/16/supermicro-dcbbs-supercloud-ai-operations-99-percent-gpu-infrastructure-uptime/",
+      "published_at": "2026-12-16T14:00:56+08:00",
+      "category": "AI 与科技"
+    },
+    {
       "title": "特朗普警告古巴「可能有事发生」，美国会发动入侵吗？",
       "summary": "",
       "source": "BBC 中文",
@@ -108,19 +180,19 @@
       "category": "国际动态"
     },
     {
+      "title": "使用 iPhone 镜像输出功能，ChatGPT Skydive 也能操控 iPhone",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/16/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/",
+      "published_at": "2026-12-16T13:40:01+08:00",
+      "category": "AI 与科技"
+    },
+    {
       "title": "恒指下午开市后跌幅收窄",
       "summary": "",
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1881744-20261216.htm",
       "published_at": "2026-12-16T13:13:22+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "调查：近三成本港投资者今年股市获利",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881742-20261216.htm",
-      "published_at": "2026-12-16T12:57:15+08:00",
       "category": "全球经济"
     },
     {
@@ -132,28 +204,12 @@
       "category": "AI 与科技"
     },
     {
-      "title": "分析料美债息明年初见顶",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881739-20261216.htm",
-      "published_at": "2026-12-16T12:41:14+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "特斯拉自动驾驶系统获准在欧盟全境使用",
       "summary": "",
       "source": "BBC 中文",
       "url": "https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/trad",
       "published_at": "2026-12-16T12:32:29+08:00",
       "category": "国际动态"
-    },
-    {
-      "title": "港股半日跌幅收窄至182点",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881737-20261216.htm",
-      "published_at": "2026-12-16T12:17:20+08:00",
-      "category": "全球经济"
     },
     {
       "title": "唐宁街调查英国大使特朗普简报如何外泄",
@@ -164,11 +220,11 @@
       "category": "国际动态"
     },
     {
-      "title": "二十国集团峰会闭幕 白宫发表《多拉尔宣言》",
+      "title": "Nvidia丑闻会否让竞争对手得利？",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881721-20261216.htm",
-      "published_at": "2026-12-16T09:19:15+08:00",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad",
+      "published_at": "2026-12-16T08:16:16+08:00",
       "category": "国际动态"
     },
     {
@@ -180,68 +236,12 @@
       "category": "AI 与科技"
     },
     {
-      "title": "特朗普指将与习近平讨论AI安全防护 称反对全面监管",
+      "title": "G20峰会：特朗普习近平今年第四次会面 普京遭多国领袖施压",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881682-20261216.htm",
-      "published_at": "2026-12-16T01:17:50+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "联合国：古巴面临数十年来“最艰难的一年”",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143368",
-      "published_at": "2026-12-15T20:00:00+08:00",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/trad",
+      "published_at": "2026-12-15T23:02:48+08:00",
       "category": "国际动态"
-    },
-    {
-      "title": "联合国呼吁加强青年参与和平进程 赋予青年实质性决策权",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143367",
-      "published_at": "2026-12-15T20:00:00+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "联合国：利比亚政治僵局持续近五年，亟需推进选举和机构统一",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143363",
-      "published_at": "2026-12-15T20:00:00+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143369",
-      "published_at": "2026-12-15T20:00:00+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "联大主席呼吁加强人工智能全球治理 确保发展成果惠及所有国家",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143366",
-      "published_at": "2026-12-15T20:00:00+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "全球互联网论坛在内罗毕召开，联合国呼吁建立包容性的人工智能治理机制",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143362",
-      "published_at": "2026-12-15T20:00:00+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "国际劳工组织：农业工人收入低于整体经济水平",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143356",
-      "published_at": "2026-12-14T20:00:00+08:00",
-      "category": "全球经济"
     }
   ]
 }
