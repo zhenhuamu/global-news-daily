@@ -30,19 +30,6 @@
       "excerpt_zh": "New, from me: AI attack Tools are Making Margin Calls on Tech Doward 最近容易使用AI的网络攻击的激增…"
     },
     {
-      "author": "Dan Gillmor",
-      "platform": "Mastodon",
-      "handle": "dangillmor@mastodon.social",
-      "published_at": "2026-12-15T00:25:43.223000+00:00",
-      "excerpt": "…on the history of KDE, one of the major Linux-based computing environments. Note that it's served via a PeerTube instance...",
-      "url": "https://mastodon.social/@dangillmor/117787482077586989",
-      "role": "科技与媒体研究者",
-      "sector": "tech",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "… 关于 KDE 的历史, 以 Linux 为基础的主要计算环境之一。 请注意, 它通过 PeerTube 实例服务..."
-    },
-    {
       "author": "Simon Willison",
       "platform": "Bluesky",
       "handle": "simonwillison.net",
@@ -85,40 +72,27 @@
       "author": "欧洲央行",
       "platform": "Bluesky",
       "handle": "ecb.europa.eu",
-      "published_at": "2026-12-17T13:50:06.916000+00:00",
-      "excerpt": "See below the baseline economic growth outlook for the euro area, taken from our latest macroeconomic projections.…",
-      "url": "https://bsky.app/profile/did:plc:vi4avkjbr6ja6eyuhhaj5cx5/post/3n4umpoxih22b",
+      "published_at": "2026-12-17T17:29:48.328000+00:00",
+      "excerpt": "…The decision considered the views of nearly 10 million Europeans who responded to our public online survey.…",
+      "url": "https://bsky.app/profile/did:plc:vi4avkjbr6ja6eyuhhaj5cx5/post/3n4uyyjqa4s24",
       "role": "央行官方账号",
       "sector": "economy",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "参见以下欧元地区基线经济增长前景,取自我们最新的宏观经济预测…"
+      "excerpt_zh": "…决定考虑了将近1000万欧洲人对公众在线调查的反应…"
     },
     {
-      "author": "Eric Topol",
+      "author": "世界卫生组织",
       "platform": "Bluesky",
-      "handle": "erictopol.bsky.social",
-      "published_at": "2026-12-14T19:32:45.276000+00:00",
-      "excerpt": "Real cures are exceptionally rare in medicine.…",
-      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n4nohmlp222v",
-      "role": "医学研究者",
+      "handle": "who.int",
+      "published_at": "2026-12-16T09:53:45.497913+00:00",
+      "excerpt": "…case in November 2021. Definitely a public health win!",
+      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n4rp25poam23",
+      "role": "公共卫生机构官方账号",
       "sector": "health",
-      "language": "en",
+      "language": "",
       "leadership": false,
-      "excerpt_zh": "真正的治疗方法在医学中非常罕见…"
-    },
-    {
-      "author": "Ursula von der Leyen",
-      "platform": "Bluesky",
-      "handle": "vonderleyen.ec.europa.eu",
-      "published_at": "2026-12-14T21:47:55.924000+00:00",
-      "excerpt": "…Europe and Canada have never been closer.…",
-      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n4nvzdhyjk2l",
-      "role": "欧盟委员会主席",
-      "sector": "policy",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "…欧洲和加拿大从来没有更接近过…"
+      "excerpt_zh": "…2021年11月的案子 绝对是公共卫生胜利!"
     },
     {
       "author": "Ursula von der Leyen",
@@ -132,6 +106,32 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "增长又回到了G20的顶端,那就是…"
+    },
+    {
+      "author": "Ed Zitron",
+      "platform": "Bluesky",
+      "handle": "edzitron.com",
+      "published_at": "2026-12-15T15:22:49.856000+00:00",
+      "excerpt": "It just occurred to me this is so much worse than it seems. Nvidia is pushing Amazon to take billions of dollars’ worth…",
+      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n4pqxnbkx22e",
+      "role": "科技行业评论员",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "Nvidia正逼迫亚马逊耗资数十亿美元,…"
+    },
+    {
+      "author": "Brian Krebs",
+      "platform": "Mastodon",
+      "handle": "briankrebs@infosec.exchange",
+      "published_at": "2026-12-17T18:11:43.659000+00:00",
+      "excerpt": "Ever notice how whenever people start pointing out what an utter shitshow AI has turned out to be for a lot of enterprise…",
+      "url": "https://infosec.exchange/@briankrebs/117802998409586071",
+      "role": "网络安全记者",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "每当人们开始指出什么是 彻底的狗屎秀AI 变成了很多企业…"
     }
   ]
 }
