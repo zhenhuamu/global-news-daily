@@ -4,19 +4,6 @@
   "status": "ok",
   "posts": [
     {
-      "author": "Ed Zitron",
-      "platform": "Bluesky",
-      "handle": "edzitron.com",
-      "published_at": "2026-12-15T16:45:46.475000+00:00",
-      "excerpt": "Free Newsletter: SkyVault AI is trying to censor me with legal threats.…",
-      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n4pvlxqgs22o",
-      "role": "科技行业评论员",
-      "sector": "tech",
-      "language": "",
-      "leadership": false,
-      "excerpt_zh": "自由通讯:SkyVault AI试图用法律威胁来检查我…"
-    },
-    {
       "author": "Brian Krebs",
       "platform": "Mastodon",
       "handle": "briankrebs@infosec.exchange",
@@ -30,43 +17,43 @@
       "excerpt_zh": "New, from me: AI Attack Tools is Making Margin Call on Tech Doward 最近易用AI的网络攻击的激增…"
     },
     {
-      "author": "Simon Willison",
+      "author": "Ed Zitron",
       "platform": "Bluesky",
-      "handle": "simonwillison.net",
-      "published_at": "2026-12-16T02:28:45.850000+00:00",
-      "excerpt": "I used @fly.io's new Sprites 2.0 sandboxing platform to add sandboxed code…",
-      "url": "https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3n4qw6gbmgk2j",
-      "role": "开源开发者",
+      "handle": "edzitron.com",
+      "published_at": "2026-12-18T15:21:37.025000+00:00",
+      "excerpt": "…NVIDIA, when it wrote off inventory in FY2016 then sold it in FY2017, boosting its gross margins by 0.7%.",
+      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n4xcca73yk2j",
+      "role": "科技行业评论员",
       "sector": "tech",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "我用@fly.io的新Sprites 2.0沙箱平台添加了沙箱代码…"
+      "excerpt_zh": "…NVIDIA公司在2016财政年度注销库存时,然后在2017财政年度出售,其总利润提高了0.7%。"
     },
     {
       "author": "Casey Newton",
       "platform": "Bluesky",
       "handle": "caseynewton.bsky.social",
-      "published_at": "2026-12-16T01:49:23.136000+00:00",
-      "excerpt": "…www.platformer.news/openais-skyd...",
-      "url": "https://bsky.app/profile/did:plc:jg7zvku4khzmvyjwbzv4lnly/post/3n4qtxyzck223",
+      "published_at": "2026-12-18T01:28:01.005000+00:00",
+      "excerpt": "…Here's one www.platformer.news/7-prediction...",
+      "url": "https://bsky.app/profile/did:plc:jg7zvku4khzmvyjwbzv4lnly/post/3n4vtpn7chk2w",
       "role": "科技记者",
       "sector": "tech",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "…www.plateformer. news/openais-skyd... 互联网档案馆的存檔,存档日期2013-12-02."
+      "excerpt_zh": "…这是www.platformer.news/7的预测..."
     },
     {
       "author": "Mark Carney",
       "platform": "Bluesky",
       "handle": "mark-carney.bsky.social",
-      "published_at": "2026-12-15T20:45:46.992000+00:00",
-      "excerpt": "…Canada will always stand with Ukraine.",
-      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n4qcz4qogs2t",
+      "published_at": "2026-12-18T16:42:44.521000+00:00",
+      "excerpt": "The new free trade agreement between Canada and India will mean more opportunity for…",
+      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n4xgtc7a422b",
       "role": "加拿大总理",
       "sector": "policy",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "…加拿大将永远与乌克兰站在一起。"
+      "excerpt_zh": "加拿大和印度之间新的自由贸易协定将意味着有更多的机会…"
     },
     {
       "author": "欧洲央行",
@@ -95,19 +82,6 @@
       "excerpt_zh": "…2021年11月的案子 绝对是公共卫生胜利!"
     },
     {
-      "author": "Ed Zitron",
-      "platform": "Bluesky",
-      "handle": "edzitron.com",
-      "published_at": "2026-12-15T22:23:52.954000+00:00",
-      "excerpt": "Per @rohangoswami.bsky.social, NVIDIA shipped Amazon billions of dollars’ worth of GPUs months before it had anywhere to plug…",
-      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n4qiik225s2i",
-      "role": "科技行业评论员",
-      "sector": "tech",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "NVIDIA向亚马逊运送价值数十亿美元的GPU,…"
-    },
-    {
       "author": "Brian Krebs",
       "platform": "Mastodon",
       "handle": "briankrebs@infosec.exchange",
@@ -132,6 +106,32 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "欧盟和印度正在加强海上和贸易联系…"
+    },
+    {
+      "author": "Steve Vladeck",
+      "platform": "Bluesky",
+      "handle": "stevevladeck.bsky.social",
+      "published_at": "2026-12-17T12:23:16.399000+00:00",
+      "excerpt": "…And yet, as today's bonus issue of \"One First\" explains, the Court couldn't even get *that* right:",
+      "url": "https://bsky.app/profile/did:plc:nwnlnixtjh3qhkwpz2uy5uwv/post/3n4uhuft4ws2h",
+      "role": "美国联邦司法学者",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…然而,正如今天的奖金\"第一\"(One First)所解释的,法院甚至不能得到 *这是正确的:"
+    },
+    {
+      "author": "Ursula von der Leyen",
+      "platform": "Bluesky",
+      "handle": "vonderleyen.ec.europa.eu",
+      "published_at": "2026-12-16T17:38:26.360000+00:00",
+      "excerpt": "Today, we are connecting Europe and India in ways our predecessors could barely have imagined.…",
+      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n4siz2ckqs2q",
+      "role": "欧盟委员会主席",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "今天,我们正在以我们的前任们几乎无法想象的方式连接欧洲和印度…"
     }
   ]
 }

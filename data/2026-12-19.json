@@ -1,15 +1,151 @@
 {
   "date": "2026-12-19",
-  "updated_at": "2026-12-19T00:37:17+08:00",
+  "updated_at": "2026-12-19T10:31:08+08:00",
   "window_hours": 72,
   "items": [
     {
-      "title": "哥伦比亚首都发生爆炸袭击 1死4伤",
+      "title": "AI 接手例行工作后，专家吁企业重新设计留给人的任务",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/",
+      "published_at": "2026-12-19T10:30:04+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "Google 推出 Gemini Helium 模型，称可将部分程式开发成本降低 20% 至 30%",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
+      "published_at": "2026-12-19T10:27:24+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "以国总理称计划予哈马斯4个月解除武装 否则有大规模军事行动",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882099-20261219.htm",
-      "published_at": "2026-12-19T00:11:40+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882125-20261219.htm",
+      "published_at": "2026-12-19T10:04:34+08:00",
       "category": "国际动态"
+    },
+    {
+      "title": "技嘉土城 AI 算力中心开幕：叶培城直球回应转运风波，GB300 新机台与商用算力抢手满载",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
+      "published_at": "2026-12-19T10:00:54+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "华为 AI 晶片扩产遭遇 HBM 瓶颈，客户被要求自备记忆体",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/",
+      "published_at": "2026-12-19T10:00:19+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "便宜 270 倍、速度快 100 倍，Memories.ai 推视觉模型套件正面挑战 OpenAI Astra",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/19/robot-vision-model-breakthrough/",
+      "published_at": "2026-12-19T09:30:22+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "AI 载板成为新瓶颈，日本百年企业揖斐电让辉达、英特尔抢着要产能",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/19/ibiden-abf/",
+      "published_at": "2026-12-19T09:00:31+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "《环看天下》：菲国副总统弹劾案折射两大政治家族斗争",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882115-20261219.htm",
+      "published_at": "2026-12-19T07:24:19+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "港股ADR个别发展",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882114-20261219.htm",
+      "published_at": "2026-12-19T06:58:29+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "日本加息后日圆一度上升 其后偏软",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882112-20261219.htm",
+      "published_at": "2026-12-19T06:51:33+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "美股高收 纳指升逾1.9% 美光绩后挫逾6%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882111-20261219.htm",
+      "published_at": "2026-12-19T06:16:29+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "中国驻法国使领馆提醒在法中国公民远离游行示威",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882110-20261219.htm",
+      "published_at": "2026-12-19T06:15:01+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "金价跌逾1% 现货金跌至3660美元以下",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882109-20261219.htm",
+      "published_at": "2026-12-19T05:54:12+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "油价全星期升逾5%至6%以上",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882108-20261219.htm",
+      "published_at": "2026-12-19T05:46:12+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "欧洲3大指数升逾0.8%至1%以上 德股表现较好",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882107-20261219.htm",
+      "published_at": "2026-12-19T05:45:55+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "华裔厨师梁杰财葬礼在纽约举行 大批市民及政界人士到场悼念",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882105-20261219.htm",
+      "published_at": "2026-12-19T05:33:17+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "美国消费者信心改善 惟忧经济前景仍不确定",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882096-20261219.htm",
+      "published_at": "2026-12-19T01:37:04+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "美国第3季经常帐赤字增至3614亿美元 AI带动商品进口额",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882095-20261219.htm",
+      "published_at": "2026-12-19T00:48:29+08:00",
+      "category": "全球经济"
     },
     {
       "title": "十款 AI 皮肤癌检测 App 实测，没有一款能同时通过准确度门槛",
@@ -36,35 +172,11 @@
       "category": "全球经济"
     },
     {
-      "title": "外交部：强烈不满和坚决反对日本新版「安保三文件」炒作中国威胁",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882092-20261218.htm",
-      "published_at": "2026-12-18T22:47:17+08:00",
-      "category": "国际动态"
-    },
-    {
       "title": "梁杰财出殡前夕 纽约法官下令释放15岁女孩",
       "summary": "",
       "source": "BBC 中文",
       "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad",
       "published_at": "2026-12-18T22:11:09+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "国常会：加强财政资源及预算统筹 做好地震灾区抗震救灾工作",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882088-20261218.htm",
-      "published_at": "2026-12-18T21:38:48+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "日本北海道东部近海发生7.2级地震",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882087-20261218.htm",
-      "published_at": "2026-12-18T21:12:28+08:00",
       "category": "国际动态"
     },
     {
@@ -76,60 +188,12 @@
       "category": "国际动态"
     },
     {
-      "title": "一艘载有非法移民的橡皮艇在意大利兰佩杜萨岛触礁至少14死",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882085-20261218.htm",
-      "published_at": "2026-12-18T20:40:01+08:00",
-      "category": "国际动态"
-    },
-    {
       "title": "【子午播报】2026年12月18日",
       "summary": "",
       "source": "联合国新闻",
       "url": "https://news.un.org/zh/story/2026/12/1143381",
       "published_at": "2026-12-18T20:00:00+08:00",
       "category": "国际动态"
-    },
-    {
-      "title": "在岸人民币兑美元高收近百点子",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882074-20261218.htm",
-      "published_at": "2026-12-18T19:39:20+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "国泰与快运上月客运量按年升4% 对圣诞旅游高峰需求前景乐观",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882069-20261218.htm",
-      "published_at": "2026-12-18T18:12:16+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "鸿升证券交易系统遭入侵 暂停网上交易平台操作",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882066-20261218.htm",
-      "published_at": "2026-12-18T18:09:20+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "沙田小沥源学生宿舍用地下周四起招标",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882063-20261218.htm",
-      "published_at": "2026-12-18T17:38:54+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "地政总署：沙田石门大涌桥路住宅地收到7份标书",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882061-20261218.htm",
-      "published_at": "2026-12-18T17:31:07+08:00",
-      "category": "全球经济"
     },
     {
       "title": "央行：美资料中心建置趋缓但不致停摆，AI 风险三管道牵动股市",
@@ -140,76 +204,12 @@
       "category": "AI 与科技"
     },
     {
-      "title": "本港二手楼价按星期反弹逾0.5% 中原料楼价调整未结束",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882056-20261218.htm",
-      "published_at": "2026-12-18T16:56:26+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "如果 AI 有意识，该不该给它权利？Anthropic 讨论 Claude 的道德地位",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/18/anthropic-debates-whether-ai-chatbot-might-deserve-rights/",
-      "published_at": "2026-12-18T16:50:58+08:00",
-      "category": "AI 与科技"
-    },
-    {
       "title": "美国两党罕见联手推翻爱泼斯坦案否决 对特朗普意味着什么？",
       "summary": "",
       "source": "BBC 中文",
       "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad",
       "published_at": "2026-12-18T16:45:45+08:00",
       "category": "国际动态"
-    },
-    {
-      "title": "OpenAI 首款 Apple Watch 版 ChatGPT App 登场，手腕上直接语音呼叫 Dots",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/18/openai-first-apple-watch-app-live/",
-      "published_at": "2026-12-18T16:40:29+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "港股全日升幅收窄至133点 恒指重上22000点收市",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882052-20261218.htm",
-      "published_at": "2026-12-18T16:39:21+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "华电网看好 AI 基建、后量子资安带动 2027 年营收成长",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/18/hwacom-ai-pqc/",
-      "published_at": "2026-12-18T16:21:01+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "说话取代打字，Claude 桌面版新增「快速撰写」功能",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/18/talk-instead-of-type-with-claude-in-more-apps-and-languages/",
-      "published_at": "2026-12-18T16:14:43+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "联发科投资小晶片公司 TYLsemi，锁定 AI 资料中心客制化晶片",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/18/mediatek-invests-in-tylsemis-chiplet-technology/",
-      "published_at": "2026-12-18T14:40:17+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "1 分钟产生 AI 故人，RightBack.ai 揭日本用户人均支出高 3 倍：不为告别只为聊日常",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/18/rightback-ai-japanese-users-spend-3x-more-daily-chats/",
-      "published_at": "2026-12-18T14:30:10+08:00",
-      "category": "AI 与科技"
     },
     {
       "title": "安理会呼吁加强追究侵害维和人员罪行责任",
