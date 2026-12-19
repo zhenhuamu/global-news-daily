@@ -4,19 +4,6 @@
   "status": "ok",
   "posts": [
     {
-      "author": "Brian Krebs",
-      "platform": "Mastodon",
-      "handle": "briankrebs@infosec.exchange",
-      "published_at": "2026-12-16T03:54:03.237000+00:00",
-      "excerpt": "New, from me: AI Attack Tools are Making Margin Calls on Tech Debt The recent proliferation of easy to use AI-based cyberattack…",
-      "url": "https://infosec.exchange/@briankrebs/117793963588509301",
-      "role": "网络安全记者",
-      "sector": "tech",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "New, from me: AI Attack Tools is Making Margin Call on Tech Doward 最近易用AI的网络攻击的激增…"
-    },
-    {
       "author": "Ed Zitron",
       "platform": "Bluesky",
       "handle": "edzitron.com",
@@ -28,6 +15,45 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "…NVIDIA公司在2016财政年度注销库存时,然后在2017财政年度出售,其总利润提高了0.7%。"
+    },
+    {
+      "author": "Brian Krebs",
+      "platform": "Mastodon",
+      "handle": "briankrebs@infosec.exchange",
+      "published_at": "2026-12-17T18:11:43.659000+00:00",
+      "excerpt": "Ever notice how whenever people start pointing out what an utter shitshow AI has turned out to be for a lot of enterprise…",
+      "url": "https://infosec.exchange/@briankrebs/117802998409586071",
+      "role": "网络安全记者",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "当人们开始指出 AI对很多企业来说 是个什么烂摊子…"
+    },
+    {
+      "author": "Dan Gillmor",
+      "platform": "Mastodon",
+      "handle": "dangillmor@mastodon.social",
+      "published_at": "2026-12-19T05:00:10.954000+00:00",
+      "excerpt": "Confused by the many commentaries and articles about AI and…",
+      "url": "https://mastodon.social/@dangillmor/117811210548417833",
+      "role": "科技与媒体研究者",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "被很多关于AI的评论和文章所迷惑,以及…"
+    },
+    {
+      "author": "Simon Willison",
+      "platform": "Bluesky",
+      "handle": "simonwillison.net",
+      "published_at": "2026-12-18T23:24:25.823000+00:00",
+      "excerpt": "…provides search over government open data portals to find URLs to import! datasette.io/videos/day-1...",
+      "url": "https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3n4y5bkymss27",
+      "role": "开源开发者",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…提供对政府开放数据门户的搜索,以找到要导入的URL! datasette.io/videos/day-1..."
     },
     {
       "author": "Casey Newton",
@@ -69,30 +95,17 @@
       "excerpt_zh": "…决定考虑了近一千万欧洲人的观点,…"
     },
     {
-      "author": "世界卫生组织",
+      "author": "Eric Topol",
       "platform": "Bluesky",
-      "handle": "who.int",
-      "published_at": "2026-12-16T09:53:45.497913+00:00",
-      "excerpt": "…case in November 2021. Definitely a public health win!",
-      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n4rp25poam23",
-      "role": "公共卫生机构官方账号",
+      "handle": "erictopol.bsky.social",
+      "published_at": "2026-12-18T17:39:22.116000+00:00",
+      "excerpt": "My choice for life science breakthrough of the year.…",
+      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n4xjykflxs2a",
+      "role": "医学研究者",
       "sector": "health",
-      "language": "",
-      "leadership": false,
-      "excerpt_zh": "…2021年11月的案子 绝对是公共卫生胜利!"
-    },
-    {
-      "author": "Brian Krebs",
-      "platform": "Mastodon",
-      "handle": "briankrebs@infosec.exchange",
-      "published_at": "2026-12-17T18:11:43.659000+00:00",
-      "excerpt": "Ever notice how whenever people start pointing out what an utter shitshow AI has turned out to be for a lot of enterprise…",
-      "url": "https://infosec.exchange/@briankrebs/117802998409586071",
-      "role": "网络安全记者",
-      "sector": "tech",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "当人们开始指出 AI对很多企业来说 是个什么烂摊子…"
+      "excerpt_zh": "我选择了生命科学今年的突破…"
     },
     {
       "author": "Kaja Kallas",
@@ -119,19 +132,6 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "…然而,正如今天的奖金\"第一\"(One First)所解释的,法院甚至不能得到 *这是正确的:"
-    },
-    {
-      "author": "Ursula von der Leyen",
-      "platform": "Bluesky",
-      "handle": "vonderleyen.ec.europa.eu",
-      "published_at": "2026-12-16T17:38:26.360000+00:00",
-      "excerpt": "Today, we are connecting Europe and India in ways our predecessors could barely have imagined.…",
-      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n4siz2ckqs2q",
-      "role": "欧盟委员会主席",
-      "sector": "policy",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "今天,我们正在以我们的前任们几乎无法想象的方式连接欧洲和印度…"
     }
   ]
 }

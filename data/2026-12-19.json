@@ -1,8 +1,128 @@
 {
   "date": "2026-12-19",
-  "updated_at": "2026-12-19T10:31:08+08:00",
+  "updated_at": "2026-12-19T23:40:44+08:00",
   "window_hours": 72,
   "items": [
+    {
+      "title": "美国把47个实体列管制名单 包括Megaspeed印尼分公司",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882164-20261219.htm",
+      "published_at": "2026-12-19T21:10:11+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "法国赛峰集团一个厂区起火造成4人轻伤",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882161-20261219.htm",
+      "published_at": "2026-12-19T20:26:12+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "《沙丘3》中国首映礼取消，发行方就达赖喇嘛言论风波道歉",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad",
+      "published_at": "2026-12-19T19:52:35+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "梁杰财纽约举殡，数百人出席悼念",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad",
+      "published_at": "2026-12-19T17:25:34+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "再有驻日本冲绳美军涉嫌酒驾被捕",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882154-20261219.htm",
+      "published_at": "2026-12-19T17:13:42+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "AI 比价成购物新常态，零售商面临顾客跳槽危机",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/",
+      "published_at": "2026-12-19T16:30:31+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "同问题换个语言问 AI，耗电量可能差上百倍",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/19/ask-ai-the-same-question-in-another-language-and-its-energy-use-can-soar/",
+      "published_at": "2026-12-19T15:55:48+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "叫 AI 一次做完常后悔？OpenAI 工程师分享五步骤心法：先做原型再分段实作",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/19/ai-development-practical-insights/",
+      "published_at": "2026-12-19T15:30:23+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "AI 4 秒可追平 500 万字著作，知名作家乔普拉：未来价值将从内容转向可信度",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/19/ai-epoch-writing-value/",
+      "published_at": "2026-12-19T13:30:17+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "纬创豪砸 223 亿元扩大全球 AI 布局，订单能见度直达 2028 年",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/19/wistron-splashes-nt22-3-billion-to-expand-global-ai-footprint/",
+      "published_at": "2026-12-19T13:00:56+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "李在明访美晤特朗普 谈及贸易与驻韩美军等议题",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882144-20261219.htm",
+      "published_at": "2026-12-19T12:52:55+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "AI 揭露密码学弱点、NSA 催促后量子迁移，EE Times：晶片硬体信任根恐成瓶颈",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2026/12/19/ai-crypto-vulnerabilities-nsa-post-quantum-migration-ee-times-hardware-root-trust-bottleneck/",
+      "published_at": "2026-12-19T12:30:48+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "OpenAI 语音操控电脑功能 Skydive 推 Windows 版，Plus 用户每周免费试用一小时",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
+      "published_at": "2026-12-19T11:15:07+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "Nvidia据报获美国政府高层保证不涉国安才同意黄仁勋回巢",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882133-20261219.htm",
+      "published_at": "2026-12-19T10:47:38+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 语音可边说话边看即时影像与分享荧幕",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/19/openai-gpt-live-1-2-chatgpt-voice-real-time-video-screen-sharing/",
+      "published_at": "2026-12-19T10:38:54+08:00",
+      "category": "AI 与科技"
+    },
     {
       "title": "AI 接手例行工作后，专家吁企业重新设计留给人的任务",
       "summary": "",
@@ -18,54 +138,6 @@
       "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
       "published_at": "2026-12-19T10:27:24+08:00",
       "category": "AI 与科技"
-    },
-    {
-      "title": "以国总理称计划予哈马斯4个月解除武装 否则有大规模军事行动",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882125-20261219.htm",
-      "published_at": "2026-12-19T10:04:34+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "技嘉土城 AI 算力中心开幕：叶培城直球回应转运风波，GB300 新机台与商用算力抢手满载",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
-      "published_at": "2026-12-19T10:00:54+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "华为 AI 晶片扩产遭遇 HBM 瓶颈，客户被要求自备记忆体",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/",
-      "published_at": "2026-12-19T10:00:19+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "便宜 270 倍、速度快 100 倍，Memories.ai 推视觉模型套件正面挑战 OpenAI Astra",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/19/robot-vision-model-breakthrough/",
-      "published_at": "2026-12-19T09:30:22+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "AI 载板成为新瓶颈，日本百年企业揖斐电让辉达、英特尔抢着要产能",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/19/ibiden-abf/",
-      "published_at": "2026-12-19T09:00:31+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "《环看天下》：菲国副总统弹劾案折射两大政治家族斗争",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882115-20261219.htm",
-      "published_at": "2026-12-19T07:24:19+08:00",
-      "category": "国际动态"
     },
     {
       "title": "港股ADR个别发展",
@@ -92,14 +164,6 @@
       "category": "全球经济"
     },
     {
-      "title": "中国驻法国使领馆提醒在法中国公民远离游行示威",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882110-20261219.htm",
-      "published_at": "2026-12-19T06:15:01+08:00",
-      "category": "国际动态"
-    },
-    {
       "title": "金价跌逾1% 现货金跌至3660美元以下",
       "summary": "",
       "source": "香港电台",
@@ -124,14 +188,6 @@
       "category": "全球经济"
     },
     {
-      "title": "华裔厨师梁杰财葬礼在纽约举行 大批市民及政界人士到场悼念",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882105-20261219.htm",
-      "published_at": "2026-12-19T05:33:17+08:00",
-      "category": "国际动态"
-    },
-    {
       "title": "美国消费者信心改善 惟忧经济前景仍不确定",
       "summary": "",
       "source": "香港电台",
@@ -148,27 +204,11 @@
       "category": "全球经济"
     },
     {
-      "title": "十款 AI 皮肤癌检测 App 实测，没有一款能同时通过准确度门槛",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
-      "published_at": "2026-12-19T00:00:59+08:00",
-      "category": "AI 与科技"
-    },
-    {
       "title": "独立投票顾问ISS吁新世界股东投票赞成供股",
       "summary": "",
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882090-20261218.htm",
       "published_at": "2026-12-18T22:59:33+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "道指初段升逾200点 标普500指数及纳指反覆向上",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882091-20261218.htm",
-      "published_at": "2026-12-18T22:51:06+08:00",
       "category": "全球经济"
     },
     {
@@ -180,68 +220,28 @@
       "category": "国际动态"
     },
     {
-      "title": "美国人口成长率创有纪录以来最低 迁出移民首次超过迁入",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad",
-      "published_at": "2026-12-18T21:06:20+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "【子午播报】2026年12月18日",
+      "title": "【世界进行时】2026年12月18日",
       "summary": "",
       "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143381",
+      "url": "https://news.un.org/zh/story/2026/12/1143388",
       "published_at": "2026-12-18T20:00:00+08:00",
       "category": "国际动态"
     },
     {
-      "title": "央行：美资料中心建置趋缓但不致停摆，AI 风险三管道牵动股市",
+      "title": "安理会通过黎巴嫩问题决议 联黎部队将于年底结束任务并启动撤离",
       "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
-      "published_at": "2026-12-18T17:20:37+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "美国两党罕见联手推翻爱泼斯坦案否决 对特朗普意味着什么？",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad",
-      "published_at": "2026-12-18T16:45:45+08:00",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143387",
+      "published_at": "2026-12-18T20:00:00+08:00",
       "category": "国际动态"
     },
     {
-      "title": "安理会呼吁加强追究侵害维和人员罪行责任",
+      "title": "国际移民组织：全球反移民情绪日益加剧",
       "summary": "",
       "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143380",
-      "published_at": "2026-12-17T20:00:00+08:00",
+      "url": "https://news.un.org/zh/story/2026/12/1143386",
+      "published_at": "2026-12-18T20:00:00+08:00",
       "category": "国际动态"
-    },
-    {
-      "title": "安理会向即将离任的古特雷斯致敬",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143379",
-      "published_at": "2026-12-17T20:00:00+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "人权高专：必须加强人工智能监管 确保人权和人类控制",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143372",
-      "published_at": "2026-12-16T20:00:00+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "Anthropic：人类无法再跟上AI发展的时代已经来临",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad",
-      "published_at": "2026-12-16T12:48:17+08:00",
-      "category": "AI 与科技"
     }
   ]
 }
