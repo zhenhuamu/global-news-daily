@@ -59,14 +59,14 @@
       "author": "Simon Willison",
       "platform": "Bluesky",
       "handle": "simonwillison.net",
-      "published_at": "2026-12-18T23:24:25.823000+00:00",
-      "excerpt": "…provides search over government open data portals to find URLs to import! datasette.io/videos/day-1...",
-      "url": "https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3n4y5bkymss27",
+      "published_at": "2026-12-21T23:50:37.414000+00:00",
+      "excerpt": "…the pelicans are great, but the new models are overshadowed by Anthropic's new usage policies simonwillison.net/2026/D…",
+      "url": "https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3n57q5663m22m",
       "role": "开源开发者",
       "sector": "tech",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "…提供在政府开放数据门户上的搜索,以找到要导入的URL! datasette.io/videos/day-1..."
+      "excerpt_zh": "… ⁇ 是伟大的,但新模式被Anthropic的新使用政策 simonwillison.net/2026/D所掩盖. …"
     },
     {
       "author": "Gavin Newsom（州长办公室）",
@@ -121,16 +121,17 @@
       "excerpt_zh": "…欧盟继续呼吁黑海停火 允许粮食出口安全通过…"
     },
     {
-      "author": "Ursula von der Leyen",
+      "author": "Ed Zitron",
       "platform": "Bluesky",
-      "handle": "vonderleyen.ec.europa.eu",
-      "published_at": "2026-12-19T15:20:18.386000+00:00",
-      "excerpt": "…They threaten freedom of navigation and European security.…",
-      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n4zsosnx4k2f",
-      "role": "欧盟委员会主席",
-      "sector": "policy",
-      "language": "fr",
-      "leadership": false
+      "handle": "edzitron.com",
+      "published_at": "2026-12-21T03:55:10.625000+00:00",
+      "excerpt": "…had a great conversation about how these AI “whistleblowers” never actually blow the whistle on anything, along with a spirited…",
+      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n55ndk65bc2e",
+      "role": "科技行业评论员",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…在一次精彩的谈话中,…"
     }
   ]
 }
