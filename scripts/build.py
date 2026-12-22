@@ -3,6 +3,8 @@ import argparse
 from datetime import date, datetime
 from html import escape
 import json
+import os
+import sys
 from pathlib import Path
 import shutil
 from urllib.parse import urlsplit
@@ -23,6 +25,26 @@ DEFAULT_DESK = "ai-tech"
 SOCIAL_DESK = "social-focus"
 DESKS = ((DEFAULT_DESK, AI_TECH), *((slug, name) for slug, name in TOPICS if slug != DEFAULT_DESK),
          (SOCIAL_DESK, "社交平台焦点"))
+
+
+# Pin the independent public login origin; no repository variable is required.
+# This value is public; never put a family code, a secret, or a private device name here.
+APPROVED_TUTOR_HOST = "pip-english-tutor.onrender.com"
+
+
+def tutor_entry():
+    origin = "https://" + APPROVED_TUTOR_HOST
+    url = os.environ.get("TUTOR_PUBLIC_URL", origin + "/" if APPROVED_TUTOR_HOST else "")
+    if not url:
+        return ""
+    if not APPROVED_TUTOR_HOST or url not in (origin, origin + "/", origin + "/login"):
+        # Report the setting name, not its value. Keep the news publishing if misconfigured.
+        print("Ignoring invalid TUTOR_PUBLIC_URL; classroom entry omitted.", file=sys.stderr)
+        return ""
+    return (
+        f'<p><a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">'
+        'AI 英语私教（家庭专用）</a><br>在独立课堂登录，和老师练习听说。</p>'
+    )
 
 
 def safe_url(value):
@@ -197,6 +219,7 @@ def write(path, html):
 
 
 def build(data_dir, out_dir):
+    tutor_link = tutor_entry()
     editions = [
         json.loads(p.read_text(encoding="utf-8"))
         for p in data_dir.glob("????-??-??.json")
@@ -222,12 +245,12 @@ def build(data_dir, out_dir):
     listing = "".join(f'<li><a href="{issue["date"]}.html"><time datetime="{issue["date"]}">{issue["date"]}</time><strong>{day_label(issue["date"])}</strong><span>{visible_count(issue)} 条报道 →</span></a></li>' for issue in editions)
     body=head("../",dated,updated,None,archive_index=True)+f'<main id="main" class="archive"><div class="kicker">PAST EDITIONS</div><h1>历史归档</h1><p>按日期查看往期全球新闻简报。</p><ul class="editions">{listing or "<li>尚无往期简报。</li>"}</ul></main>'
     write(out_dir/"archive"/"index.html",shell("历史归档",body,"../"))
-    hub = head("", "上海小学五四学制", "原创互动课程", "study") + """<main id="main" class="study-page">
+    hub = head("", "上海小学五四学制", "原创互动课程", "study") + f"""<main id="main" class="study-page">
 <div class="kicker">小学互动课堂</div><h1>宝贝学习计划</h1>
 <p>按学科选课。英语学习已开放，语文和数学留待后续扩展。</p>
 <section class="study-card" aria-labelledby="english-entry"><h2 id="english-entry">英语学习</h2>
 <p>一至三年级 · 可切换上下册。课内按教材逐点练，课外每个单元都有原创动画闯关。</p>
-<p><a href="study-english-sync.html">教材逐点学（一至三年级）</a></p></section>
+<p><a href="study-english-sync.html">教材逐点学（一至三年级）</a></p>{tutor_link}</section>
 <section class="study-card" aria-label="后续学科"><h2>语文学习、数学学习</h2><p>尚未开放。</p></section>
 </main>"""
     write(out_dir / "study.html", shell("宝贝学习计划", hub, description="小学分学科的互动学习入口。"))

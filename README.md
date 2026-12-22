@@ -65,6 +65,10 @@ GitHub Actions 使用锁定版本和校验值的 Argos 英中模型离线翻译�
 
 教材逐点同步版在 `study-english-sync.html`，范围为一至三年级、按 2026 秋季／春季教材拆分册别。共用渲染器和稳定的年级、册次、单元、学习点编号，让每个学习点拥有相同的两套听读、反馈和实际任务；仅在本机记录完成标记。每册在 `scripts/english_sync/` 下独立存放，缺失版本不能用别册替换。课本短引、栏目依据与原创拓展要区分，未核印刷页码只用已核实的单元或栏目定位。
 
+#### 可选：家庭 AI 英语私教入口
+
+英语卡片链接到独立课堂的 HTTPS 根地址。课堂自行验证家庭身份；日报不收集家庭码、教材或录音。允许的精确主机名在 `scripts/build.py` 的 `APPROVED_TUTOR_HOST`，无需设置 GitHub 变量。将常量留空即可停用。若在本地显式提供 `TUTOR_PUBLIC_URL`，只接受这个主机的根地址或 `/login`；空值或无效值只隐藏入口，不影响其他栏目。
+
 ### AI 学习计划
 
 `ai-study.html` 是独立的八周 AI 学习入口；八节课分别生成 `ai-lesson-01.html` 至 `ai-lesson-08.html`，每课提供分段讲解、原始示例、可编辑的站内实验、三个小测、验收清单及逐课参考资料。不需要 API、注册或安装；只有完成标记保存在当前浏览器，草稿不会保存或上传。路线与课文在 `scripts/ai_study.py`、`scripts/ai_lessons.json` 与 `scripts/ai_course_depth.json`。浏览器实验只执行 `web/ai-lab.js` 中的固定规则，不执行用户代码、不访问输入的 URL，也不依赖新闻。

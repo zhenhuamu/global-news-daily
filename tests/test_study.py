@@ -1,4 +1,8 @@
 from collections import Counter
+from contextlib import redirect_stderr
+from io import StringIO
+from os import environ
+from unittest.mock import patch
 import json
 from pathlib import Path
 import re
@@ -56,3 +60,46 @@ class StudyTests(TestCase):
                     self.assertEqual(len(set(r["challenge"]["choices"])), 3)
                     for scene in r["scenes"]:
                         self.assertTrue(all(scene[key] for key in ("label", "art", "en", "zh")))
+
+class TutorEntryTests(TestCase):
+    origin = "classroom.unit-test.invalid"
+
+    def test_production_build_has_pinned_login_without_actions_variable(self):
+        with TemporaryDirectory() as tmp, patch.dict(environ, {}):
+            environ.pop("TUTOR_PUBLIC_URL", None)
+            out = Path(tmp) / "site"
+            build(Path(tmp) / "missing", out)
+            section = (out / "study.html").read_text().split('id="english-entry"', 1)[1].split('</section>', 1)[0]
+            self.assertIn('href="https://pip-english-tutor.onrender.com/" target="_blank" rel="noopener noreferrer"', section)
+
+    def test_only_english_hub_changes_when_private_classroom_enabled(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            with patch.dict(environ, {"TUTOR_PUBLIC_URL": ""}):
+                build(root / "missing", root / "off")
+            url = f"https://{self.origin}/login"
+            with patch("scripts.build.APPROVED_TUTOR_HOST", self.origin, create=True), patch.dict(environ, {"TUTOR_PUBLIC_URL": url}):
+                build(root / "missing", root / "on")
+            off = root / "off"
+            on = root / "on"
+            self.assertEqual({p.relative_to(off) for p in off.rglob("*")}, {p.relative_to(on) for p in on.rglob("*")})
+            for old in off.rglob("*"):
+                if old.is_file() and old != off / "study.html":
+                    self.assertEqual(old.read_bytes(), (on / old.relative_to(off)).read_bytes(), str(old))
+            self.assertNotIn("AI 英语私教", (off / "study.html").read_text())
+            hub = (on / "study.html").read_text()
+            section = hub.split('id="english-entry"', 1)[1].split('</section>', 1)[0]
+            self.assertEqual(hub.count(url), 1)
+            self.assertIn(f'href="{url}" target="_blank" rel="noopener noreferrer"', section)
+            self.assertIn("AI 英语私教", section)
+            self.assertEqual(section.count('href="study-english-sync.html"'), 1)
+
+    def test_only_exact_verified_origin_and_public_paths_are_accepted(self):
+        with TemporaryDirectory() as temp, patch("scripts.build.APPROVED_TUTOR_HOST", self.origin, create=True):
+            root = Path(temp)
+            for url in (f"http://{self.origin}/", f"https://other.{self.origin}/", "https://127.0.0.1:8787/", f"https://{self.origin}/?token=sample", f"https://{self.origin}/#family", f"https://parent@{self.origin}/", f"https://{self.origin}:4444/", f"https://{self.origin}/session/private"):
+                with self.subTest(url=url), patch.dict(environ, {"TUTOR_PUBLIC_URL": url}), redirect_stderr(StringIO()) as warning:
+                    build(root / "missing", root / "site")
+                    self.assertNotIn("AI 英语私教", (root / "site/study.html").read_text())
+                    self.assertIn("TUTOR_PUBLIC_URL", warning.getvalue())
+                    self.assertNotIn(url, warning.getvalue())
