@@ -1,14 +1,174 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T12:05:21+08:00",
+  "updated_at": "2026-12-22T20:44:11+08:00",
   "window_hours": 72,
   "items": [
     {
-      "title": "资料中心建置遇阻，OpenAI、甲骨文天然气管线再延 3 个月",
+      "title": "西班牙马德里大区发生枪击一死两伤",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882493-20261222.htm",
+      "published_at": "2026-12-22T20:22:16+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "分析料今年底金价将持续偏软",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882491-20261222.htm",
+      "published_at": "2026-12-22T20:00:49+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "马来西亚总理安华宣布暂缓改组内阁",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882487-20261222.htm",
+      "published_at": "2026-12-22T19:10:28+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "英特尔传取得中国逾 200 万颗 AI 晶片采购承诺，潜在规模上看 220 亿美元",
       "summary": "",
       "source": "科技新报",
-      "url": "https://technews.tw/2026/12/22/openai-oracle-gas-pipeline-delayed-data-center/",
-      "published_at": "2026-12-22T12:05:03+08:00",
+      "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
+      "published_at": "2026-12-22T18:20:44+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "港交所推出先进制造指数 已授权基金管理公司发行相关ETF",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882480-20261222.htm",
+      "published_at": "2026-12-22T17:55:28+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "Google AI 搜寻冲击广告金鸡母，拟测试对话式新广告",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/22/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business/",
+      "published_at": "2026-12-22T17:50:42+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "亚马逊结盟 AI 新创 Instinct 掌控 AI 购物主导权",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/22/amazon-partners-ai-startup-instinct-control-ai-shopping/",
+      "published_at": "2026-12-22T17:45:12+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "AI 晶片大型化带动抗翘曲需求，山太士平衡膜 2027 年迎放量契机",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/22/httpstranslate-google-comslzh-twtlentextamc%e7%9a%84%e5%b9%b3%e8%a1%a1%e8%86%9c-2027-%e5%b9%b4%e8%bf%8e%e6%94%be%e9%87%8f%e5%a5%91%e6%a9%9foptranslatetextamcs-bipolar-membr/",
+      "published_at": "2026-12-22T17:30:45+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "普京：俄罗斯愿进一步加强与独联体其他国家合作",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882477-20261222.htm",
+      "published_at": "2026-12-22T17:15:19+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "在岸人民币兑美元升约23点子",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882476-20261222.htm",
+      "published_at": "2026-12-22T17:10:45+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "BBC数据分析：霍尔木兹海峡船舶袭击密度再创新高",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad",
+      "published_at": "2026-12-22T16:47:17+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "港股高收15点 公用股造好 晶片及AI相关股份大跌",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882470-20261222.htm",
+      "published_at": "2026-12-22T16:40:37+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "中银保险发起「香港黄金及贵重物品共保池」明年1月起正式运作",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882466-20261222.htm",
+      "published_at": "2026-12-22T16:32:56+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "日本男子虐杀55只仓鼠拍摄「粉碎影片」被判监禁",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad",
+      "published_at": "2026-12-22T15:36:28+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "内地股市下跌 创业板指数跌逾3%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882464-20261222.htm",
+      "published_at": "2026-12-22T15:26:33+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "韩股收市跌逾2%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882458-20261222.htm",
+      "published_at": "2026-12-22T14:46:33+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "日股收市跌约0.7%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882457-20261222.htm",
+      "published_at": "2026-12-22T14:41:03+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "台股低收逾2%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882456-20261222.htm",
+      "published_at": "2026-12-22T14:27:01+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "「我在派对上感到恐慌」：如何应对圣诞节社交焦虑",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad",
+      "published_at": "2026-12-22T14:24:26+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "美国国会通过「史上最强」AI晶片出口管制法案 对中国意味着什么？",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad",
+      "published_at": "2026-12-22T13:56:39+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "AI模型自行建立虚拟世界办「婚礼」 OpenAI 叫停实验",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad",
+      "published_at": "2026-12-22T12:23:25+08:00",
       "category": "AI 与科技"
     },
     {
@@ -20,131 +180,11 @@
       "category": "AI 与科技"
     },
     {
-      "title": "日股表现反覆 半日升约0.1%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882431-20261222.htm",
-      "published_at": "2026-12-22T10:44:50+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "美国国会通过「史上最强」AI晶片出口管制法案 对中国意味着什么？",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad",
-      "published_at": "2026-12-22T10:27:47+08:00",
-      "category": "AI 与科技"
-    },
-    {
       "title": "金正恩称朝鲜进入应对最新威胁战备态势 强调增强核力量",
       "summary": "",
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882429-20261222.htm",
       "published_at": "2026-12-22T10:15:01+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "澳洲央行会议纪录：货币政策需在一段时间内维持限制性",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882426-20261222.htm",
-      "published_at": "2026-12-22T10:01:36+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "OpenAI 发表 Voyager 计划，开放特定企业抢先使用首款 GPT-Ada 模型",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/22/introducing-openai-voyager/",
-      "published_at": "2026-12-22T09:54:23+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "人行开展2470亿元人民币隔夜逆回购",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882424-20261222.htm",
-      "published_at": "2026-12-22T09:53:20+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "AI 打乱资安转型时程，微软提前两年推动 PQC 导入",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/22/ai-microsoft-pqc/",
-      "published_at": "2026-12-22T09:53:18+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "沪深股市初段变动不大",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882423-20261222.htm",
-      "published_at": "2026-12-22T09:50:02+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "黄仁勋年终信向辉达员工致歉，并敦促在 AI 保持领先",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/22/jensen-huang-nvidia-apology-year-end-letter-ai-leadership/",
-      "published_at": "2026-12-22T09:40:35+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "人民币中间价上调23点子",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882421-20261222.htm",
-      "published_at": "2026-12-22T09:26:38+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "恒指窄幅低开",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882422-20261222.htm",
-      "published_at": "2026-12-22T09:25:53+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "安理会向联大推荐联合国副秘书长波拉德为代理秘书长",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882419-20261222.htm",
-      "published_at": "2026-12-22T09:10:35+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "台股初段跌逾1%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882418-20261222.htm",
-      "published_at": "2026-12-22T09:04:52+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "旭辉控股：滙丰对公司提出清盘呈请 明年3月首次聆讯",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882412-20261222.htm",
-      "published_at": "2026-12-22T08:41:30+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "保留标签、立即转售：如何靠不想要的圣诞礼物赚钱",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad",
-      "published_at": "2026-12-22T08:25:04+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "《环看天下》：联合国未选出新秘书长 波拉德获推荐任代理秘书长",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882411-20261222.htm",
-      "published_at": "2026-12-22T08:15:22+08:00",
       "category": "国际动态"
     },
     {
@@ -154,22 +194,6 @@
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882393-20261222.htm",
       "published_at": "2026-12-22T04:15:00+08:00",
       "category": "AI 与科技"
-    },
-    {
-      "title": "贝安德称正调查政府内部针对英王查理斯三世匿名批评",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882390-20261222.htm",
-      "published_at": "2026-12-22T02:34:44+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "威廉王子一家发放拖曳圣诞树应节照片",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad",
-      "published_at": "2026-12-21T21:35:40+08:00",
-      "category": "国际动态"
     },
     {
       "title": "【前方视野】守护蓝色星球：2026年联合国“地球卫士”的故事",
@@ -212,36 +236,12 @@
       "category": "AI 与科技"
     },
     {
-      "title": "新疆报告三例MERS 一人死亡 我们都知道什么",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad",
-      "published_at": "2026-12-21T18:45:13+08:00",
-      "category": "国际动态"
-    },
-    {
       "title": "在人工智能时代，还能公平地评核学生吗？",
       "summary": "",
       "source": "BBC 中文",
       "url": "https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad",
       "published_at": "2026-12-21T12:49:45+08:00",
       "category": "AI 与科技"
-    },
-    {
-      "title": "我让AI替我打电话，发现了什么？",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad",
-      "published_at": "2026-12-21T08:20:43+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "美国扩大出口管制清单 台湾实体罕见入列",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad",
-      "published_at": "2026-12-20T16:14:52+08:00",
-      "category": "全球经济"
     }
   ]
 }
