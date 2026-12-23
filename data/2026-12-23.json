@@ -1,55 +1,175 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T01:50:05+08:00",
+  "updated_at": "2026-12-23T11:33:13+08:00",
   "window_hours": 72,
   "items": [
     {
-      "title": "克宫指所谓俄罗斯参与塞尔维亚炸药厂爆炸事故完全无任何事实依据",
+      "title": "苹果继隐形浮水印后再升级，iOS 27.3 为 AI 影像加上可验证数位签章",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882511-20261223.htm",
-      "published_at": "2026-12-23T01:32:55+08:00",
-      "category": "国际动态"
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/23/ios-27-3-digital-id-photos-ai-editing-transparency/",
+      "published_at": "2026-12-23T11:10:16+08:00",
+      "category": "AI 与科技"
     },
     {
-      "title": "莫斯称俄方冀新年假期后围绕乌克兰问题举行新一轮俄美乌三方会谈",
+      "title": "比尔盖兹：骇客取得更强 AI 工具，未来一年重大网路攻击恐每周上演",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882510-20261223.htm",
-      "published_at": "2026-12-23T00:47:19+08:00",
-      "category": "国际动态"
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2026/12/23/bill-gates-says-we-are-pretty-much-screwed-from-here-on-out/",
+      "published_at": "2026-12-23T11:05:53+08:00",
+      "category": "AI 与科技"
     },
     {
-      "title": "泽连斯基称乌克兰自主研发弹道导弹首次百分百有效打击俄方目标",
+      "title": "中国 AI 业者调整模型架构以配合华为升腾晶片，MiniMax 受惠股价激升",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882509-20261223.htm",
-      "published_at": "2026-12-23T00:38:41+08:00",
-      "category": "国际动态"
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/23/chinas-ai-startups-adapt-as-us-curbs-limit-access-to-nvidia-chips/",
+      "published_at": "2026-12-23T10:50:39+08:00",
+      "category": "AI 与科技"
     },
     {
-      "title": "贝尔格莱德市长涉未申报财产收入被拘留 将被带至检察院受查",
+      "title": "AI 技能排行榜也能造假，近万个恶意技能锁定 Windows 用户",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882506-20261223.htm",
-      "published_at": "2026-12-23T00:28:54+08:00",
-      "category": "国际动态"
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2026/12/23/faje-ai-skills-tool/",
+      "published_at": "2026-12-23T10:49:37+08:00",
+      "category": "AI 与科技"
     },
     {
-      "title": "Visa：美国假日购物季开支按年增长5%",
+      "title": "日股半日跌逾1%",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882498-20261222.htm",
-      "published_at": "2026-12-22T23:20:27+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882559-20261223.htm",
+      "published_at": "2026-12-23T10:40:52+08:00",
       "category": "全球经济"
     },
     {
-      "title": "美股初段个别发展 纳指跌逾1%",
+      "title": "日央行议息纪录：委员认为有必要继续加息",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882502-20261222.htm",
-      "published_at": "2026-12-22T22:47:41+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882553-20261223.htm",
+      "published_at": "2026-12-23T10:32:58+08:00",
       "category": "全球经济"
+    },
+    {
+      "title": "恒指升幅扩大至逾500点 科指升约2%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882557-20261223.htm",
+      "published_at": "2026-12-23T10:30:43+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "美国荷里活著名影星兼导演奇连伊士活逝世 享年96岁",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882556-20261223.htm",
+      "published_at": "2026-12-23T10:28:34+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "证监会吁券商节日期间保持警觉 与业界商讨免费网络安全「体检」",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882546-20261223.htm",
+      "published_at": "2026-12-23T10:24:59+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "恒指升幅扩大至逾400点 重磅股造好",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882554-20261223.htm",
+      "published_at": "2026-12-23T10:11:19+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "马勒当拿2020年离世 法院裁定6名医护疏忽致死判囚最多十年",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882552-20261223.htm",
+      "published_at": "2026-12-23T09:57:24+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "内地股市初段偏软",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882550-20261223.htm",
+      "published_at": "2026-12-23T09:41:32+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "人行开展1170亿元人民币隔夜逆回购操作",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882549-20261223.htm",
+      "published_at": "2026-12-23T09:39:33+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "恒指竞价时段升192点 科指升1%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882548-20261223.htm",
+      "published_at": "2026-12-23T09:26:09+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "人民币兑美元中间价偏软",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882547-20261223.htm",
+      "published_at": "2026-12-23T09:25:28+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "日本东京发生列车出轨意外 4人受伤",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882545-20261223.htm",
+      "published_at": "2026-12-23T09:12:12+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "特朗普：没有立即针对伊朗采取新军事行动的计划",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882541-20261223.htm",
+      "published_at": "2026-12-23T08:23:28+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "圣诞节放假期间，饮食和健身习惯会受多大影响？",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad",
+      "published_at": "2026-12-23T08:21:36+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "不满前座乘客调低椅背，男子机上打人致航班折返终被判监",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad",
+      "published_at": "2026-12-23T08:21:34+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "特朗普未明确表态是否签署加强管制先进人工智能晶片出口的法案",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882538-20261223.htm",
+      "published_at": "2026-12-23T08:09:51+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "《环看天下》：OpenAI模型「办婚礼」 AI意识疑虑升温",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882531-20261223.htm",
+      "published_at": "2026-12-23T07:21:35+08:00",
+      "category": "AI 与科技"
     },
     {
       "title": "BBC数据分析：霍尔木兹海峡船舶袭击密度再创新高",
@@ -60,107 +180,27 @@
       "category": "国际动态"
     },
     {
-      "title": "分析料今年底金价将持续偏软",
+      "title": "凯瑟琳·波拉德：在联合国幕后工作的职业生涯",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882491-20261222.htm",
-      "published_at": "2026-12-22T20:00:49+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "英特尔传取得中国逾 200 万颗 AI 晶片采购承诺，潜在规模上看 220 亿美元",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
-      "published_at": "2026-12-22T19:00:44+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "Google AI 搜寻冲击广告金鸡母，拟测试对话式新广告",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/22/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business/",
-      "published_at": "2026-12-22T18:00:42+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "港交所推出先进制造指数 已授权基金管理公司发行相关ETF",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882480-20261222.htm",
-      "published_at": "2026-12-22T17:55:28+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "亚马逊结盟 AI 新创 Instinct 掌控 AI 购物主导权",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/22/amazon-partners-ai-startup-instinct-control-ai-shopping/",
-      "published_at": "2026-12-22T17:50:12+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "AI 晶片大型化带动抗翘曲需求，山太士平衡膜 2027 年迎放量契机",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/22/httpstranslate-google-comslzh-twtlentextamc%e7%9a%84%e5%b9%b3%e8%a1%a1%e8%86%9c-2027-%e5%b9%b4%e8%bf%8e%e6%94%be%e9%87%8f%e5%a5%91%e6%a9%9foptranslatetextamcs-bipolar-membr/",
-      "published_at": "2026-12-22T17:30:45+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "在岸人民币兑美元升约23点子",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882476-20261222.htm",
-      "published_at": "2026-12-22T17:10:45+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "港股高收15点 公用股造好 晶片及AI相关股份大跌",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882470-20261222.htm",
-      "published_at": "2026-12-22T16:40:37+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "中银集团保险发起「香港黄金及贵重物品共保池」 下月起正式运作",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882466-20261222.htm",
-      "published_at": "2026-12-22T16:32:56+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "日本男子虐杀55只仓鼠拍摄「粉碎影片」被判监禁",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad",
-      "published_at": "2026-12-22T15:36:28+08:00",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143403",
+      "published_at": "2026-12-22T20:00:00+08:00",
       "category": "国际动态"
     },
     {
-      "title": "内地股市下跌 创业板指数跌逾3%",
+      "title": "联合国警告乌克兰平民和儿童面临日益严重的袭击威胁",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882464-20261222.htm",
-      "published_at": "2026-12-22T15:26:33+08:00",
-      "category": "全球经济"
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143402",
+      "published_at": "2026-12-22T20:00:00+08:00",
+      "category": "国际动态"
     },
     {
-      "title": "韩股收市跌逾2%",
+      "title": "联合国呼吁筹集46亿美元 向巴勒斯坦被占领土300万人提供援助",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882458-20261222.htm",
-      "published_at": "2026-12-22T14:46:33+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "「我在派对上感到恐慌」：如何应对圣诞节社交焦虑",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad",
-      "published_at": "2026-12-22T14:24:26+08:00",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143401",
+      "published_at": "2026-12-22T20:00:00+08:00",
       "category": "国际动态"
     },
     {
@@ -178,46 +218,6 @@
       "url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad",
       "published_at": "2026-12-22T12:23:25+08:00",
       "category": "AI 与科技"
-    },
-    {
-      "title": "美国众议院通过收紧人工智能晶片出口管制法案",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882440-20261222.htm",
-      "published_at": "2026-12-22T11:39:18+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "OpenAI发现AI代理有预期以外行为 叫停实验检视控制措施",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882393-20261222.htm",
-      "published_at": "2026-12-22T04:15:00+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "【前方视野】守护蓝色星球：2026年联合国“地球卫士”的故事",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143390",
-      "published_at": "2026-12-21T20:00:00+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "联合国维和事务主管：联黎部队明年逐步撤离 未来多边支持安排尚未确定",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143396",
-      "published_at": "2026-12-21T20:00:00+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "安理会建议任命凯瑟琳·波拉德为联合国代理秘书长",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143395",
-      "published_at": "2026-12-21T20:00:00+08:00",
-      "category": "国际动态"
     },
     {
       "title": "货币基金组织：债务攀升持续推高长期利率",

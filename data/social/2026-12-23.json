@@ -69,17 +69,17 @@
       "excerpt_zh": "… 肽是伟大的,但新模型被Anthropic的新使用政策simonwillison.net/2026/D所掩盖…"
     },
     {
-      "author": "Gavin Newsom（州长办公室）",
+      "author": "Mark Carney",
       "platform": "Bluesky",
-      "handle": "governor.ca.gov",
-      "published_at": "2026-12-19T20:13:55.556000+00:00",
-      "excerpt": "…We fought back, and today a federal court ordered him to restore every single dollar.…",
-      "url": "https://bsky.app/profile/did:plc:mojhr33bx3rw4dxxpehd32qz/post/3n52d3tpenk2z",
-      "role": "加州州长办公室",
+      "handle": "mark-carney.bsky.social",
+      "published_at": "2026-12-22T16:19:44.449000+00:00",
+      "excerpt": "Hockey is our game, and every great Canadian hockey story starts at a local rink. Through Budget 2026, we're…",
+      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n5bhftvsjc2l",
+      "role": "加拿大总理",
       "sector": "policy",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "…我们反击了,今天一个联邦法院 命令他恢复每一美元…"
+      "excerpt_zh": "冰球是我们的游戏 每个伟大的加拿大曲棍球故事 都从当地的冰球场开始…"
     },
     {
       "author": "欧洲央行",
@@ -98,39 +98,40 @@
       "author": "Eric Topol",
       "platform": "Bluesky",
       "handle": "erictopol.bsky.social",
-      "published_at": "2026-12-19T19:00:23.172000+00:00",
-      "excerpt": "…To put this in perspective, there has only been one human disease ever eradicated—smallpox.…",
-      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n526ydq2wc2h",
+      "published_at": "2026-12-21T02:03:42.428000+00:00",
+      "excerpt": "Cancer research under siege in the US…",
+      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n55h47sluc2l",
       "role": "医学研究者",
       "sector": "health",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "…从这个角度讲,只有一种人类疾病被根除——小鼠疫…"
+      "excerpt_zh": "癌症研究在美国被包围…"
     },
     {
-      "author": "Ed Zitron",
+      "author": "Mark Carney",
       "platform": "Bluesky",
-      "handle": "edzitron.com",
-      "published_at": "2026-12-21T03:55:10.625000+00:00",
-      "excerpt": "…had a great conversation about how these AI “whistleblowers” never actually blow the whistle on anything, along with a spirited…",
-      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n55ndk65bc2e",
-      "role": "科技行业评论员",
-      "sector": "tech",
+      "handle": "mark-carney.bsky.social",
+      "published_at": "2026-12-22T20:13:41.910000+00:00",
+      "excerpt": "…Canadian economy looks like.",
+      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n5bui733kc2z",
+      "role": "加拿大总理",
+      "sector": "policy",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "…在一次精彩的谈话中,这些AI“告密者”如何从不向任何东西吹哨,…"
+      "excerpt_zh": "…加拿大经济看起来像。"
     },
     {
-      "author": "Ursula von der Leyen",
+      "author": "Gavin Newsom（州长办公室）",
       "platform": "Bluesky",
-      "handle": "vonderleyen.ec.europa.eu",
-      "published_at": "2026-12-22T10:54:23.308000+00:00",
-      "excerpt": "The news of agreed ceasefires over Christmas brings hope for Ukraine.…",
-      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n5ava33tbs2j",
-      "role": "欧盟委员会主席",
+      "handle": "governor.ca.gov",
+      "published_at": "2026-12-22T19:06:11.217000+00:00",
+      "excerpt": "I’m leaving California’s budget with RECORD-HIGH revenues and…",
+      "url": "https://bsky.app/profile/did:plc:mojhr33bx3rw4dxxpehd32qz/post/3n5bqphzqo223",
+      "role": "加州州长办公室",
       "sector": "policy",
-      "language": "fr",
-      "leadership": false
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "我离开加州的预算 记录HIGH收入和…"
     }
   ]
 }
