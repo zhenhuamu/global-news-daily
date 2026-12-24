@@ -33,14 +33,14 @@
       "author": "Ed Zitron",
       "platform": "Bluesky",
       "handle": "edzitron.com",
-      "published_at": "2026-12-20T20:04:17.748000+00:00",
-      "excerpt": "Talked to @gamersnexus.bsky.social about the flimsy scam of AI demand standing in…",
-      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n54szk4uy22w",
+      "published_at": "2026-12-23T17:48:32.646000+00:00",
+      "excerpt": "Anthropic is increasingly looking like AI psychosis Chernobyl, there is no way their accounting is fully auditable…",
+      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n5e4tkqgqc2s",
       "role": "科技行业评论员",
       "sector": "tech",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "与@gamersnexus.bsky…"
+      "excerpt_zh": "Anthropic越来越像AI 神经病切尔诺贝利, 他们的会计无法完全审计…"
     },
     {
       "author": "Dan Gillmor",
@@ -69,17 +69,17 @@
       "excerpt_zh": "… 肽是伟大的,但新模型被Anthropic的新使用政策simonwillison.net/2026/D所掩盖…"
     },
     {
-      "author": "Mark Carney",
+      "author": "Kaja Kallas",
       "platform": "Bluesky",
-      "handle": "mark-carney.bsky.social",
-      "published_at": "2026-12-22T16:19:44.449000+00:00",
-      "excerpt": "Hockey is our game, and every great Canadian hockey story starts at a local rink. Through Budget 2026, we're…",
-      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n5bhftvsjc2l",
-      "role": "加拿大总理",
+      "handle": "kajakallas.bsky.social",
+      "published_at": "2026-12-23T15:30:54.795000+00:00",
+      "excerpt": "…many civilian lives across Ukraine. The Kremlin’s brutality is on full display,…",
+      "url": "https://bsky.app/profile/did:plc:5ba3zjugf4kis434frdolgr3/post/3n5dv5hglck2a",
+      "role": "欧盟外交与安全政策高级代表",
       "sector": "policy",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "冰球是我们的游戏 每个伟大的加拿大曲棍球故事 都从当地的冰球场开始…"
+      "excerpt_zh": "…克里姆林宫的暴行已充分展现出来,…"
     },
     {
       "author": "欧洲央行",
@@ -98,14 +98,14 @@
       "author": "Eric Topol",
       "platform": "Bluesky",
       "handle": "erictopol.bsky.social",
-      "published_at": "2026-12-21T02:03:42.428000+00:00",
-      "excerpt": "Cancer research under siege in the US…",
-      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n55h47sluc2l",
+      "published_at": "2026-12-23T15:32:20.653000+00:00",
+      "excerpt": "…This may be indicative of a higher risk for Alzheimer's disease www.thelancet.com/journals/lan...",
+      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n5dv7zcryc2x",
       "role": "医学研究者",
       "sector": "health",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "癌症研究在美国被包围…"
+      "excerpt_zh": "…这可能表明阿尔茨海默症的风险更高 www.thelancet.com/journals/lan..."
     },
     {
       "author": "Mark Carney",
@@ -121,17 +121,17 @@
       "excerpt_zh": "…加拿大经济看起来像。"
     },
     {
-      "author": "Kaja Kallas",
+      "author": "Mark Carney",
       "platform": "Bluesky",
-      "handle": "kajakallas.bsky.social",
-      "published_at": "2026-12-23T15:30:54.795000+00:00",
-      "excerpt": "…many civilian lives across Ukraine. The Kremlin’s brutality is on full display,…",
-      "url": "https://bsky.app/profile/did:plc:5ba3zjugf4kis434frdolgr3/post/3n5dv5hglck2a",
-      "role": "欧盟外交与安全政策高级代表",
+      "handle": "mark-carney.bsky.social",
+      "published_at": "2026-12-22T16:19:44.449000+00:00",
+      "excerpt": "Hockey is our game, and every great Canadian hockey story starts at a local rink. Through Budget 2026, we're…",
+      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n5bhftvsjc2l",
+      "role": "加拿大总理",
       "sector": "policy",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "…克里姆林宫的暴行已充分展现出来,…"
+      "excerpt_zh": "冰球是我们的游戏 每个伟大的加拿大曲棍球故事 都从当地的冰球场开始…"
     }
   ]
 }
