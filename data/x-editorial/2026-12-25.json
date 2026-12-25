@@ -2,18 +2,5 @@
   "date": "2026-12-25",
   "window_hours": 72,
   "status": "ok",
-  "posts": [
-    {
-      "platform": "X",
-      "author": "Sam Altman",
-      "handle": "sama",
-      "url": "https://x.com/sama/status/2135841878721589325",
-      "published_at": "2026-12-23T20:56:00.567000+00:00",
-      "excerpt": "…To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate…",
-      "language": "en",
-      "report": "https://technews.tw/2026/12/24/openai-proposes-a-federal-agency-to-address-ai-risks-and-expand-access-to-the-technology/",
-      "report_source": "科技新报",
-      "excerpt_zh": "…很明显,OpenAI对安全的承诺并不取决于政府是否或如何管理…"
-    }
-  ]
+  "posts": []
 }

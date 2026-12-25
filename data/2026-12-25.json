@@ -1,46 +1,166 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T01:31:39+08:00",
+  "updated_at": "2026-12-25T11:19:46+08:00",
   "window_hours": 72,
   "items": [
     {
-      "title": "俄罗斯大幅扩大禁止入境名单 回应欧盟对俄制裁",
+      "title": "特朗普：塞国炸药厂爆炸事故原因即将公开",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882772-20261225.htm",
-      "published_at": "2026-12-25T01:20:16+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882806-20261225.htm",
+      "published_at": "2026-12-25T11:08:04+08:00",
       "category": "国际动态"
     },
     {
-      "title": "马来西亚将网络安全威胁由「中等」上调至「警戒」",
+      "title": "上海取缔无牌网约车：整治行动下谁得益？谁承担变革成本？",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882771-20261225.htm",
-      "published_at": "2026-12-25T01:15:11+08:00",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad",
+      "published_at": "2026-12-25T10:51:25+08:00",
       "category": "国际动态"
     },
     {
-      "title": "新加坡国立保健系统疑被入侵 逾百万居民个人资料或外泄",
+      "title": "日股半日跌约0.5%",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882770-20261225.htm",
-      "published_at": "2026-12-25T01:14:30+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882812-20261225.htm",
+      "published_at": "2026-12-25T10:40:31+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "不必等到 AGI，分析指 AI 多代理已可能用情绪手段操控人类判断",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2026/12/25/ai-emotional-blackmail/",
+      "published_at": "2026-12-25T10:30:29+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "专访》AI 喧嚣下的冷思考，西门子谈算力背后的危机与转机",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2026/12/25/ai-hype-siemens-computing-power-crisis-opportunity/",
+      "published_at": "2026-12-25T10:15:11+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "教宗祈愿圣诞和平能传遍世界 悉尼迎来2012年以来最低温圣诞",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882810-20261225.htm",
+      "published_at": "2026-12-25T10:12:08+08:00",
       "category": "国际动态"
     },
     {
-      "title": "华盛顿州周四上午仍逾2万用户停电 能源公司警告或有新停电情况",
+      "title": "美国出口管制冲击，辉达 AI 晶片涌入二手市场供过于求",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/25/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions/",
+      "published_at": "2026-12-25T10:10:01+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "内地股市初段靠稳",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882769-20261225.htm",
-      "published_at": "2026-12-25T01:12:28+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882805-20261225.htm",
+      "published_at": "2026-12-25T09:41:55+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "伪装成「电子废料」闯关！外媒揭辉达 AI 伺服器走私中国新手法，黑市加价 50% 转卖",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/25/nvidia-servers-disguised-as-broken-e-waste-and-smuggled-to-china/",
+      "published_at": "2026-12-25T09:40:00+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "港股假期休市",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882796-20261225.htm",
+      "published_at": "2026-12-25T09:37:13+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "人行开展180亿元人民币隔夜逆回购",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882802-20261225.htm",
+      "published_at": "2026-12-25T09:36:57+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "人民币中间价再创近4年半新高",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882801-20261225.htm",
+      "published_at": "2026-12-25T09:36:41+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "AI 不只要会预测，更要懂验证：打造「实验回馈回路」成次世代研发核心",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/25/ai-next-breakthrough-integration-architecture/",
+      "published_at": "2026-12-25T09:30:49+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "金泽培：北环线每个站点都是北都重要位置 配合规划发展",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
+      "published_at": "2026-12-25T09:29:21+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "特朗普指未来数周决定是否对古巴采取军事行动",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882795-20261225.htm",
+      "published_at": "2026-12-25T09:06:04+08:00",
       "category": "国际动态"
     },
     {
-      "title": "美股三大指数初段升近1%",
+      "title": "日本12月东京地区核心CPI按年升3.1% 创1年半最快增速",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882763-20261224.htm",
-      "published_at": "2026-12-24T22:49:29+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882794-20261225.htm",
+      "published_at": "2026-12-25T08:51:53+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "格鲁吉亚颁令禁止代孕 一对中国夫妇设法带胚胎逃难",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad",
+      "published_at": "2026-12-25T08:27:51+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "日本神奈川县早上发生4.3级地震 震源深度约100公里",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882793-20261225.htm",
+      "published_at": "2026-12-25T08:24:33+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "日股初段偏软 韩台股市休市",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882792-20261225.htm",
+      "published_at": "2026-12-25T08:23:44+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "港股ADR与本港收市比较个别发展",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882788-20261225.htm",
+      "published_at": "2026-12-25T06:32:49+08:00",
       "category": "全球经济"
     },
     {
@@ -49,70 +169,6 @@
       "source": "BBC 中文",
       "url": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad",
       "published_at": "2026-12-24T20:38:57+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "金管局就节日推出新一轮防骗宣传 提醒市民慎防「精准诈骗」",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882750-20261224.htm",
-      "published_at": "2026-12-24T19:33:52+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "中国「想你」路牌遭官媒批评 网红打卡能否真正带动旅游？",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad",
-      "published_at": "2026-12-24T19:11:04+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "中美同意延长贸易休战半年 冀共同推动经贸关系稳定发展",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882742-20261224.htm",
-      "published_at": "2026-12-24T18:45:02+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "人行明日开展2000亿元人民币MLF操作",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882744-20261224.htm",
-      "published_at": "2026-12-24T18:23:54+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "潘功胜与吴清举行会谈 深入讨论完善资本市场稳市机制等议题",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882743-20261224.htm",
-      "published_at": "2026-12-24T18:20:04+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "在岸人民币高收约238点子 分析关注明年首季或出现调整",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882739-20261224.htm",
-      "published_at": "2026-12-24T17:59:38+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "本港二手楼价升逾0.2% 连升两星期",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882730-20261224.htm",
-      "published_at": "2026-12-24T17:58:29+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "伊朗威胁列BBC为「军事目标」 管理层向联合国请愿",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cm2ll9ew20eqo/trad",
-      "published_at": "2026-12-24T17:35:24+08:00",
       "category": "国际动态"
     },
     {
@@ -132,67 +188,11 @@
       "category": "AI 与科技"
     },
     {
-      "title": "信和集团预计旗下商场圣诞人流及营业额分别增约15%及10%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882728-20261224.htm",
-      "published_at": "2026-12-24T16:28:55+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "内地股市靠稳收市 沪股升逾0.1%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882721-20261224.htm",
-      "published_at": "2026-12-24T16:13:43+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "日企祭出 AI 时代「刀狩令」，员工擅自动手工作就扣考绩",
       "summary": "",
       "source": "科技新报",
       "url": "https://finance.technews.tw/2026/12/24/metareal-translation-task-ban-ai-work/",
       "published_at": "2026-12-24T16:10:05+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "四大券商 AI 工具 2026 年吸引逾 200 万名客户采用，交易更频繁但因果与报酬仍未明",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom/",
-      "published_at": "2026-12-24T14:20:48+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "美中贸易休战晶片战未歇，学者：AI 供应链迎合规新挑战",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/24/ai-supply-chain-faces-new-compliance-challenges/",
-      "published_at": "2026-12-24T14:00:33+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "AMD 联手 Panmnesia 探索跨机柜 CXL 3.2 记忆体池化，以开放标准突破 AI 算力瓶颈",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/24/amd-panmnesia-cross-rack-cxl-memory-pooling/",
-      "published_at": "2026-12-24T13:40:37+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "中国 AI 晶片十倍成长背后隐忧，HBM、先进制程供应成关键瓶颈",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/24/hidden-concerns-behind-the-tenfold-growth-of-chinas-ai-chips/",
-      "published_at": "2026-12-24T13:30:11+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "奥特曼呼吁成立联邦机关监管 AI，主张「灾难性系统」设能力上限",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/24/openai-proposes-a-federal-agency-to-address-ai-risks-and-expand-access-to-the-technology/",
-      "published_at": "2026-12-24T13:14:06+08:00",
       "category": "AI 与科技"
     },
     {

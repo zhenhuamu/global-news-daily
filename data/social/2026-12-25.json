@@ -30,32 +30,6 @@
       "excerpt_zh": "所以厌倦了从人们的AI助手那里得到邮件…"
     },
     {
-      "author": "Dan Gillmor",
-      "platform": "Mastodon",
-      "handle": "dangillmor@mastodon.social",
-      "published_at": "2026-12-22T00:40:57.224000+00:00",
-      "excerpt": "…-- but it's the data that helps privacy-minded journalists and activists find out about rampant…",
-      "url": "https://mastodon.social/@dangillmor/117827178148802601",
-      "role": "科技与媒体研究者",
-      "sector": "tech",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "… - 但数据帮助 隐私的记者和活动家 发现猖獗…"
-    },
-    {
-      "author": "Simon Willison",
-      "platform": "Bluesky",
-      "handle": "simonwillison.net",
-      "published_at": "2026-12-21T23:50:37.414000+00:00",
-      "excerpt": "…the pelicans are great, but the new models are overshadowed by Anthropic's new usage policies simonwillison.net/2026/D…",
-      "url": "https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3n57q5663m22m",
-      "role": "开源开发者",
-      "sector": "tech",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "… ⁇ 是伟大的,但新模式被Anthropic的新使用政策 simonwillison.net/2026/D所掩盖. …"
-    },
-    {
       "author": "Kaja Kallas",
       "platform": "Bluesky",
       "handle": "kajakallas.bsky.social",
@@ -85,14 +59,14 @@
       "author": "Eric Topol",
       "platform": "Bluesky",
       "handle": "erictopol.bsky.social",
-      "published_at": "2026-12-23T15:32:20.653000+00:00",
-      "excerpt": "…This may be indicative of a higher risk for Alzheimer's disease www.thelancet.com/journals/lan...",
-      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n5dv7zcryc2x",
+      "published_at": "2026-12-24T15:50:02.273000+00:00",
+      "excerpt": "…A new vaccine, effective in pre-clinical models, could mitigate the risk science.org/doi/10.1126/...",
+      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n5ggol7q6c25",
       "role": "医学研究者",
       "sector": "health",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "…这可能表明阿尔茨海默症的风险更高 www.thelancet.com/journals/lan..."
+      "excerpt_zh": "…在临床前模式中有效的新疫苗可以减轻风险科学.org/doi/10.1126/."
     },
     {
       "author": "Ed Zitron",
@@ -132,6 +106,32 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "… 加拿大经济看起来像。"
+    },
+    {
+      "author": "Eric Topol",
+      "platform": "Bluesky",
+      "handle": "erictopol.bsky.social",
+      "published_at": "2026-12-24T19:11:52.467000+00:00",
+      "excerpt": "…—Patients seeking health advice need to be made aware of this issue —Assessed in 13 AI models",
+      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n5grxifz4s2k",
+      "role": "医学研究者",
+      "sector": "health",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…——需要让寻求保健咨询的病人了解这个问题——以13种AI模式评估。"
+    },
+    {
+      "author": "Gavin Newsom（州长办公室）",
+      "platform": "Bluesky",
+      "handle": "governor.ca.gov",
+      "published_at": "2026-12-22T19:06:11.217000+00:00",
+      "excerpt": "I’m leaving California’s budget with RECORD-HIGH revenues and…",
+      "url": "https://bsky.app/profile/did:plc:mojhr33bx3rw4dxxpehd32qz/post/3n5bqphzqo223",
+      "role": "加州州长办公室",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "我离开加州的预算 记录HIGH收入和…"
     }
   ]
 }
