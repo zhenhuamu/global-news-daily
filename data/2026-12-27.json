@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T00:45:47+08:00",
+  "window_hours": 72,
+  "items": [
+    {
+      "title": "美当局据报要求往迈阿密及周边机场国际航班沿指定航线飞行",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882948-20261227.htm",
+      "published_at": "2026-12-27T00:25:10+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "伊拉克与伊朗外长通话 阿拉格齐称关注巴格达局势及事态发展",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882947-20261226.htm",
+      "published_at": "2026-12-26T22:58:02+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "沙特称拦截也门胡塞武装导弹 碎片坠落利雅得导致两死逾廿伤",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882946-20261226.htm",
+      "published_at": "2026-12-26T22:43:11+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "俄媒称约20架美国军机向佛罗里达州集结",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882944-20261226.htm",
+      "published_at": "2026-12-26T22:30:54+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "Livi Bank流动应用程式有异常活动 转数快功能暂停服务",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm",
+      "published_at": "2026-12-26T21:55:04+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "韩国启动核潜艇建造程序 将与美国协商进口核燃料所需浓缩铀",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882932-20261226.htm",
+      "published_at": "2026-12-26T19:26:28+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "从 AI 融资破兆到 CCC 级债警讯！PIMCO 用 11 张图解读 2027 年信用分化",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/26/pimco-ccc/",
+      "published_at": "2026-12-26T17:43:59+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "帮程式码「瘦身」能解决 AI 吃电怪兽危机，MIT 学者揭资料中心减碳新解方",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/",
+      "published_at": "2026-12-26T16:30:06+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "《哈利波特》电视剧首播：比电影更忠于原著，却少了魔力？",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad",
+      "published_at": "2026-12-26T14:31:54+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "PGi 桦鼎携手 Denodo 与 Tableau 破解制造业 AI Agent 落地与资料治理难题",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/26/pgi-denodo-tableau-manufacturing-ai-agent-data-governance/",
+      "published_at": "2026-12-26T14:00:42+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "从叫声独特的企鹅，到「像泰勒丝」的昆虫：认识2026年前不为人知的物种",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad",
+      "published_at": "2026-12-26T13:21:50+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "代理型 AI 让攻击更快更自动，企业资安须从「阻绝」转向「韧性优先」",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/26/agentic-ai-cybersecurity-threats/",
+      "published_at": "2026-12-26T10:30:39+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "Superheat 将发表 AI 伺服器热水器 I2C：双 RTX 4090 废热烧水，出租算力月赚最高 600 美元",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c/",
+      "published_at": "2026-12-26T09:30:54+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "内地首11月实际使用外资按年减少4.6%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882876-20261226.htm",
+      "published_at": "2026-12-26T06:05:24+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "人行：继续适度宽松货币政策 运用多种政策工具保持流动性充裕",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882875-20261226.htm",
+      "published_at": "2026-12-26T06:05:14+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "中证监与人行、国资委与金管总局 讨论完善资本市场稳市机制等",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882874-20261226.htm",
+      "published_at": "2026-12-26T06:05:01+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "英王圣诞文告谈 AI：科技绝不能掩盖人性光辉",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad",
+      "published_at": "2026-12-26T01:09:33+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "「我们时刻保持战斗警戒」：停火协议下 乌克兰前线的不安圣诞",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad",
+      "published_at": "2026-12-25T20:39:59+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "【世界进行时】2026年12月25日",
+      "summary": "",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143416",
+      "published_at": "2026-12-25T20:00:00+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "【子午播报】2026年12月25日",
+      "summary": "",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143414",
+      "published_at": "2026-12-25T20:00:00+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "分析：国际品牌在港扩展策略出现转变",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882854-20261225.htm",
+      "published_at": "2026-12-25T19:20:08+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "研究：与 AI 对话五分钟，29% 受试者放弃错误信念",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
+      "published_at": "2026-12-25T17:00:20+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "内地3大指数低收逾0.7%至2%以上",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882838-20261225.htm",
+      "published_at": "2026-12-25T16:56:37+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "韩国海关疑遭 AI 骇客入侵，恐酿约 86 万人个资外泄",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+      "published_at": "2026-12-25T16:10:52+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "只花 300 欧元就取代玛丽亚·凯莉？德国圣诞市集为省授权费，整条街都播 AI 圣诞歌",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/25/german-christmas-markets-turn-to-ai-carols-to-avoid-licensing-fees/",
+      "published_at": "2026-12-25T16:00:02+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "联交所建议将GEM并入主板 分析料流动性不会短期急升",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882822-20261225.htm",
+      "published_at": "2026-12-25T13:16:40+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "沪指半日跌0.4% 深证成指跌逾1%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882817-20261225.htm",
+      "published_at": "2026-12-25T11:48:34+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "让圣诞奇迹照亮乌克兰前线社区",
+      "summary": "",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143413",
+      "published_at": "2026-12-24T20:00:00+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "美中同意贸易休战期再延六个月",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/trad",
+      "published_at": "2026-12-24T11:45:14+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "美国「史上最强」AI晶片出口管制法案在东南亚的三个「不可能」",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad",
+      "published_at": "2026-12-24T08:19:24+08:00",
+      "category": "AI 与科技"
+    }
+  ]
+}

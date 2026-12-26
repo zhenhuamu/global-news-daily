@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-27",
+  "window_hours": 72,
+  "status": "ok",
+  "posts": [
+    {
+      "author": "Ed Zitron",
+      "platform": "Bluesky",
+      "handle": "edzitron.com",
+      "published_at": "2026-12-23T17:48:32.646000+00:00",
+      "excerpt": "Anthropic is increasingly looking like AI psychosis Chernobyl, there is no way their accounting is fully auditable…",
+      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n5e4tkqgqc2s",
+      "role": "科技行业评论员",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "Anthropic越来越像AI 神经病切尔诺贝利, 他们的会计无法完全审计…"
+    },
+    {
+      "author": "Ursula von der Leyen",
+      "platform": "Bluesky",
+      "handle": "vonderleyen.ec.europa.eu",
+      "published_at": "2026-12-25T12:31:41.571000+00:00",
+      "excerpt": "On Christmas Day, we receive worrying confirmation of yet another violation of European airspace.…",
+      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n5im2tbqxs2f",
+      "role": "欧盟委员会主席",
+      "sector": "policy",
+      "language": "fr",
+      "leadership": false
+    },
+    {
+      "author": "欧洲央行",
+      "platform": "Bluesky",
+      "handle": "ecb.europa.eu",
+      "published_at": "2026-12-24T07:00:47.266000+00:00",
+      "excerpt": "…with Frankfurter Allgemeine Zeitung. Our monetary policy strategy, operational framework and payments innovations prepare the ECB…",
+      "url": "https://bsky.app/profile/did:plc:vi4avkjbr6ja6eyuhhaj5cx5/post/3n5fj47bv422q",
+      "role": "央行官方账号",
+      "sector": "economy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…我们的货币政策战略、业务框架和支付创新为欧洲央行…"
+    },
+    {
+      "author": "Eric Topol",
+      "platform": "Bluesky",
+      "handle": "erictopol.bsky.social",
+      "published_at": "2026-12-24T15:50:02.273000+00:00",
+      "excerpt": "…A new vaccine, effective in pre-clinical models, could mitigate the risk science.org/doi/10.1126/...",
+      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n5ggol7q6c25",
+      "role": "医学研究者",
+      "sector": "health",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…在临床前模式中有效的新疫苗可以减轻风险科学.org/doi/10.1126/."
+    },
+    {
+      "author": "Ed Zitron",
+      "platform": "Bluesky",
+      "handle": "edzitron.com",
+      "published_at": "2026-12-24T04:01:02.121000+00:00",
+      "excerpt": "…becoming mainstream to question OpenAI’s economics and whether it can afford to pay its bills - or, put…",
+      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n5f72rr73c2b",
+      "role": "科技行业评论员",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…成为质疑OpenAI经济学和它是否有能力支付账单的主流,或者说…"
+    },
+    {
+      "author": "Eric Topol",
+      "platform": "Bluesky",
+      "handle": "erictopol.bsky.social",
+      "published_at": "2026-12-24T19:11:52.467000+00:00",
+      "excerpt": "…—Patients seeking health advice need to be made aware of this issue —Assessed in 13 AI models",
+      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n5grxifz4s2k",
+      "role": "医学研究者",
+      "sector": "health",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…——需要让寻求健康咨询的病人了解这个问题——以13种AI模式评估"
+    },
+    {
+      "author": "Ursula von der Leyen",
+      "platform": "Bluesky",
+      "handle": "vonderleyen.ec.europa.eu",
+      "published_at": "2026-12-25T09:08:37.467000+00:00",
+      "excerpt": "…And fresh energy for the year ahead.",
+      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n5iappmitk2c",
+      "role": "欧盟委员会主席",
+      "sector": "policy",
+      "language": "fr",
+      "leadership": false
+    },
+    {
+      "author": "António Costa",
+      "platform": "Bluesky",
+      "handle": "eucopresident.consilium.europa.eu",
+      "published_at": "2026-12-25T12:33:54.186000+00:00",
+      "excerpt": "The European Union stands in full solidarity with Finland following the action taken by the Finnish Air Force on the 23rd of…",
+      "url": "https://bsky.app/profile/did:plc:fw7xt52fifjxrmre5yfmbdfk/post/3n5im6rqstc2j",
+      "role": "欧洲理事会主席",
+      "sector": "policy",
+      "language": "pt",
+      "leadership": false
+    },
+    {
+      "author": "世界卫生组织",
+      "platform": "Bluesky",
+      "handle": "who.int",
+      "published_at": "2026-12-25T09:31:14.594000+00:00",
+      "excerpt": "…🔬 Promising Ebola vaccine trials are underway in #DRC.…",
+      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n5iby5uq6c24",
+      "role": "公共卫生机构官方账号",
+      "sector": "health",
+      "language": "en",
+      "leadership": false
+    },
+    {
+      "author": "世界卫生组织",
+      "platform": "Bluesky",
+      "handle": "who.int",
+      "published_at": "2026-12-26T08:15:37.272000+00:00",
+      "excerpt": "…✅ RTS,S vaccine prevented an estimated 1 in 8 child deaths among eligible children.…",
+      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n5ko7u7eok2c",
+      "role": "公共卫生机构官方账号",
+      "sector": "health",
+      "language": "en",
+      "leadership": false
+    }
+  ]
+}
