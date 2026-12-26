@@ -69,19 +69,6 @@
       "excerpt_zh": "…成为质疑OpenAI经济学和它是否有能力支付账单的主流,或者说…"
     },
     {
-      "author": "Mark Carney",
-      "platform": "Bluesky",
-      "handle": "mark-carney.bsky.social",
-      "published_at": "2026-12-22T20:13:41.910000+00:00",
-      "excerpt": "…Canadian economy looks like.",
-      "url": "https://bsky.app/profile/did:plc:kx375dszrbvqtu7o4xxxmojn/post/3n5bui733kc2z",
-      "role": "加拿大总理",
-      "sector": "policy",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "…加拿大经济看起来像。"
-    },
-    {
       "author": "Eric Topol",
       "platform": "Bluesky",
       "handle": "erictopol.bsky.social",
@@ -93,19 +80,6 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "…——需要让寻求保健咨询的病人了解这个问题——以13种AI模式评估。"
-    },
-    {
-      "author": "Gavin Newsom（州长办公室）",
-      "platform": "Bluesky",
-      "handle": "governor.ca.gov",
-      "published_at": "2026-12-22T19:06:11.217000+00:00",
-      "excerpt": "I’m leaving California’s budget with RECORD-HIGH revenues and…",
-      "url": "https://bsky.app/profile/did:plc:mojhr33bx3rw4dxxpehd32qz/post/3n5bqphzqo223",
-      "role": "加州州长办公室",
-      "sector": "policy",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "我离开加州的预算 记录HIGH收入和…"
     },
     {
       "author": "Ursula von der Leyen",
@@ -129,6 +103,31 @@
       "role": "欧盟委员会主席",
       "sector": "policy",
       "language": "fr",
+      "leadership": false
+    },
+    {
+      "author": "世界卫生组织",
+      "platform": "Bluesky",
+      "handle": "who.int",
+      "published_at": "2026-12-23T13:06:10.711000+00:00",
+      "excerpt": "12 reasons to be positive about global health in 2026 Millions of lives saved by vaccines 💙 Between 2024 & 2026, more than…",
+      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n5dn2nnkf22t",
+      "role": "公共卫生机构官方账号",
+      "sector": "health",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "2026年全球健康有12个积极因素,…"
+    },
+    {
+      "author": "António Costa",
+      "platform": "Bluesky",
+      "handle": "eucopresident.consilium.europa.eu",
+      "published_at": "2026-12-25T12:33:54.186000+00:00",
+      "excerpt": "The European Union stands in full solidarity with Finland following the action taken by the Finnish Air Force on the 23rd of…",
+      "url": "https://bsky.app/profile/did:plc:fw7xt52fifjxrmre5yfmbdfk/post/3n5im6rqstc2j",
+      "role": "欧洲理事会主席",
+      "sector": "policy",
+      "language": "pt",
       "leadership": false
     }
   ]

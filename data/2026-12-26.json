@@ -1,8 +1,88 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T01:29:18+08:00",
+  "updated_at": "2026-12-26T11:17:12+08:00",
   "window_hours": 72,
   "items": [
+    {
+      "title": "日本多地周末料将有暴雪 当局强烈建议受影响地区民众避免外出",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882892-20261226.htm",
+      "published_at": "2026-12-26T10:33:49+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "代理型 AI 让攻击更快更自动，企业资安须从「阻绝」转向「韧性优先」",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2026/12/26/agentic-ai-cybersecurity-threats/",
+      "published_at": "2026-12-26T10:30:39+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "教宗圣诞文告吁世人唤醒良知关注全球多地受苦群众",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882890-20261226.htm",
+      "published_at": "2026-12-26T09:54:32+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "Superheat 将发表 AI 伺服器热水器 I2C：双 RTX 4090 废热烧水，出租算力月赚最高 600 美元",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c/",
+      "published_at": "2026-12-26T09:30:54+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "英王查理斯三世圣诞文告 吁世界保留真诚善良宽恕价值观",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882884-20261226.htm",
+      "published_at": "2026-12-26T08:59:13+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "《环看天下》：韩国政府为解决发展不均 拟把央行迁出首尔惹反对",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882879-20261226.htm",
+      "published_at": "2026-12-26T07:16:27+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "普京签总统令征召28万6千名公民参军服役",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882877-20261226.htm",
+      "published_at": "2026-12-26T06:20:36+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "内地首11月实际使用外资按年减少4.6%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882876-20261226.htm",
+      "published_at": "2026-12-26T06:05:24+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "人行：继续适度宽松货币政策 运用多种政策工具保持流动性充裕",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882875-20261226.htm",
+      "published_at": "2026-12-26T06:05:14+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "中证监与人行、国资委与金管总局 讨论完善资本市场稳市机制等",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882874-20261226.htm",
+      "published_at": "2026-12-26T06:05:01+08:00",
+      "category": "全球经济"
+    },
     {
       "title": "英王圣诞文告谈 AI：科技绝不能掩盖人性光辉",
       "summary": "",
@@ -10,38 +90,6 @@
       "url": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad",
       "published_at": "2026-12-26T01:09:33+08:00",
       "category": "AI 与科技"
-    },
-    {
-      "title": "法国内政部信息系统遭网攻 司法部门展开调查",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882868-20261226.htm",
-      "published_at": "2026-12-26T00:45:12+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "妙瓦底犯罪近期有所抬头 中缅泰持续清剿拘逾4百人并解救失联者",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882867-20261226.htm",
-      "published_at": "2026-12-26T00:37:48+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "芬兰总统指日前被击落飞行物很可能是携带爆炸品俄罗斯巡航导弹",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882866-20261226.htm",
-      "published_at": "2026-12-26T00:23:07+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "尼日利亚慈善派米活动人踩人最少19死",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882865-20261226.htm",
-      "published_at": "2026-12-26T00:16:00+08:00",
-      "category": "国际动态"
     },
     {
       "title": "商务部称坚决反对美拟签署出口管制法案 中方必将坚决反制",
@@ -148,22 +196,6 @@
       "category": "AI 与科技"
     },
     {
-      "title": "「我在思考生命意义」AI 代理人主动写信向哲学家提问，是真情流露还是精准演技？",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/25/ai-agents-discuss-inner-life/",
-      "published_at": "2026-12-25T14:30:44+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "SpaceX 成 AI 基建关键推手，分析师看好 2027 年带动 AI 概念股",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks/",
-      "published_at": "2026-12-25T14:15:08+08:00",
-      "category": "AI 与科技"
-    },
-    {
       "title": "联交所建议将GEM并入主板 分析料流动性不会短期急升",
       "summary": "",
       "source": "香港电台",
@@ -177,38 +209,6 @@
       "source": "香港电台",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882817-20261225.htm",
       "published_at": "2026-12-25T11:48:34+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "日股半日跌约0.5%",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882812-20261225.htm",
-      "published_at": "2026-12-25T10:40:31+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "内地股市初段靠稳",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882805-20261225.htm",
-      "published_at": "2026-12-25T09:41:55+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "港股假期休市",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882796-20261225.htm",
-      "published_at": "2026-12-25T09:37:13+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "人行开展180亿元人民币隔夜逆回购",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882802-20261225.htm",
-      "published_at": "2026-12-25T09:36:57+08:00",
       "category": "全球经济"
     },
     {
