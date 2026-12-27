@@ -1,38 +1,78 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T00:45:47+08:00",
+  "updated_at": "2026-12-27T10:45:29+08:00",
   "window_hours": 72,
   "items": [
     {
-      "title": "美当局据报要求往迈阿密及周边机场国际航班沿指定航线飞行",
+      "title": "古巴国家主席：古巴非常清楚面临的挑战 强调古巴不会投降",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882948-20261227.htm",
-      "published_at": "2026-12-27T00:25:10+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882970-20261227.htm",
+      "published_at": "2026-12-27T10:34:34+08:00",
       "category": "国际动态"
     },
     {
-      "title": "伊拉克与伊朗外长通话 阿拉格齐称关注巴格达局势及事态发展",
+      "title": "芬兰指俄罗斯一周两度侵犯领空，境内击落疑似巡航导弹",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882947-20261226.htm",
-      "published_at": "2026-12-26T22:58:02+08:00",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad",
+      "published_at": "2026-12-27T10:33:03+08:00",
       "category": "国际动态"
     },
     {
-      "title": "沙特称拦截也门胡塞武装导弹 碎片坠落利雅得导致两死逾廿伤",
+      "title": "从苏联到中国，为何看似牢不可破的强权可能比想像中脆弱？",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882946-20261226.htm",
-      "published_at": "2026-12-26T22:43:11+08:00",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad",
+      "published_at": "2026-12-27T10:05:49+08:00",
       "category": "国际动态"
     },
     {
-      "title": "俄媒称约20架美国军机向佛罗里达州集结",
+      "title": "AI 加速挖漏洞，iOS 还比 Android 安全吗？",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2026/12/27/ai-security-vulnerability-ios-android/",
+      "published_at": "2026-12-27T09:45:23+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "波兰国防部长指疑似俄罗斯无人机在波兰境内坠毁",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882944-20261226.htm",
-      "published_at": "2026-12-26T22:30:54+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882967-20261227.htm",
+      "published_at": "2026-12-27T09:32:05+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "AI 写作助手悄悄改变措辞，也牵动使用者心中的社交距离",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/27/ai-could-be-influencing-our-relationships-one-email-at-a-time/",
+      "published_at": "2026-12-27T09:30:47+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "哈马斯证实组织于约旦河西岸领导层成员死于以军空袭",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm",
+      "published_at": "2026-12-27T04:37:35+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "佛罗里达州有住宅发生怀疑凶杀案 4人死亡",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882954-20261227.htm",
+      "published_at": "2026-12-27T04:28:26+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "美当局据报要求往迈阿密地区及周边机场国际航班沿指定航线飞行",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882952-20261227.htm",
+      "published_at": "2026-12-27T03:28:54+08:00",
       "category": "国际动态"
     },
     {
@@ -148,22 +188,6 @@
       "category": "国际动态"
     },
     {
-      "title": "【世界进行时】2026年12月25日",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143416",
-      "published_at": "2026-12-25T20:00:00+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "【子午播报】2026年12月25日",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143414",
-      "published_at": "2026-12-25T20:00:00+08:00",
-      "category": "国际动态"
-    },
-    {
       "title": "分析：国际品牌在港扩展策略出现转变",
       "summary": "",
       "source": "香港电台",
@@ -196,14 +220,6 @@
       "category": "AI 与科技"
     },
     {
-      "title": "只花 300 欧元就取代玛丽亚·凯莉？德国圣诞市集为省授权费，整条街都播 AI 圣诞歌",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/25/german-christmas-markets-turn-to-ai-carols-to-avoid-licensing-fees/",
-      "published_at": "2026-12-25T16:00:02+08:00",
-      "category": "AI 与科技"
-    },
-    {
       "title": "联交所建议将GEM并入主板 分析料流动性不会短期急升",
       "summary": "",
       "source": "香港电台",
@@ -220,28 +236,12 @@
       "category": "全球经济"
     },
     {
-      "title": "让圣诞奇迹照亮乌克兰前线社区",
-      "summary": "",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/zh/story/2026/12/1143413",
-      "published_at": "2026-12-24T20:00:00+08:00",
-      "category": "国际动态"
-    },
-    {
       "title": "美中同意贸易休战期再延六个月",
       "summary": "",
       "source": "BBC 中文",
       "url": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/trad",
       "published_at": "2026-12-24T11:45:14+08:00",
       "category": "全球经济"
-    },
-    {
-      "title": "美国「史上最强」AI晶片出口管制法案在东南亚的三个「不可能」",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad",
-      "published_at": "2026-12-24T08:19:24+08:00",
-      "category": "AI 与科技"
     }
   ]
 }

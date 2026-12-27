@@ -7,14 +7,14 @@
       "author": "Ed Zitron",
       "platform": "Bluesky",
       "handle": "edzitron.com",
-      "published_at": "2026-12-23T17:48:32.646000+00:00",
-      "excerpt": "Anthropic is increasingly looking like AI psychosis Chernobyl, there is no way their accounting is fully auditable…",
-      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n5e4tkqgqc2s",
+      "published_at": "2026-12-24T04:01:02.121000+00:00",
+      "excerpt": "…becoming mainstream to question OpenAI’s economics and whether it can afford to pay its bills - or, put…",
+      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n5f72rr73c2b",
       "role": "科技行业评论员",
       "sector": "tech",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "Anthropic越来越像AI 神经病切尔诺贝利, 他们的会计无法完全审计…"
+      "excerpt_zh": "…成为质疑OpenAI经济学和它是否有能力支付账单的主流,或者说…"
     },
     {
       "author": "Ursula von der Leyen",
@@ -53,19 +53,6 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "…在临床前模式中有效的新疫苗可以减轻风险科学.org/doi/10.1126/."
-    },
-    {
-      "author": "Ed Zitron",
-      "platform": "Bluesky",
-      "handle": "edzitron.com",
-      "published_at": "2026-12-24T04:01:02.121000+00:00",
-      "excerpt": "…becoming mainstream to question OpenAI’s economics and whether it can afford to pay its bills - or, put…",
-      "url": "https://bsky.app/profile/did:plc:qc6xzgctorfsm35w6i3vdebx/post/3n5f72rr73c2b",
-      "role": "科技行业评论员",
-      "sector": "tech",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "…成为质疑OpenAI经济学和它是否有能力支付账单的主流,或者说…"
     },
     {
       "author": "Eric Topol",
@@ -114,7 +101,8 @@
       "role": "公共卫生机构官方账号",
       "sector": "health",
       "language": "en",
-      "leadership": false
+      "leadership": false,
+      "excerpt_zh": "…埃博拉疫苗试验有望在#DRC进行…"
     },
     {
       "author": "世界卫生组织",
@@ -127,6 +115,19 @@
       "sector": "health",
       "language": "en",
       "leadership": false
+    },
+    {
+      "author": "António Costa",
+      "platform": "Bluesky",
+      "handle": "eucopresident.consilium.europa.eu",
+      "published_at": "2026-12-24T08:03:10.336000+00:00",
+      "excerpt": "We welcome the start of the holiday ceasefire announced by President Trump.…",
+      "url": "https://bsky.app/profile/did:plc:fw7xt52fifjxrmre5yfmbdfk/post/3n5fmlqx52226",
+      "role": "欧洲理事会主席",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "我们欢迎川普总统宣布的节日停火开始…"
     }
   ]
 }
