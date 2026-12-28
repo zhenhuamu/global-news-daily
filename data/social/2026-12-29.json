@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-29",
+  "window_hours": 72,
+  "status": "ok",
+  "posts": [
+    {
+      "author": "Brian Krebs",
+      "platform": "Mastodon",
+      "handle": "briankrebs@infosec.exchange",
+      "published_at": "2026-12-28T15:12:45.442000+00:00",
+      "excerpt": "…Red Hat is still investigating the full scope of the incident.…",
+      "url": "https://infosec.exchange/@briankrebs/117864580084014300",
+      "role": "网络安全记者",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…红帽子仍在调查整个事件…"
+    },
+    {
+      "author": "Bellingcat",
+      "platform": "Bluesky",
+      "handle": "bellingcat.com",
+      "published_at": "2026-12-28T13:55:00.256000+00:00",
+      "excerpt": "Nvidia is investigating allegations that the Kinahan cartel has compromised its supply chain…",
+      "url": "https://bsky.app/profile/did:plc:sb54dpdfefflykmf5bcfvr7t/post/3n5qc4krrc22k",
+      "role": "开源调查机构",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "Nvidia正在调查Kinahan卡特尔破坏其供应链的指控…"
+    },
+    {
+      "author": "Eric Topol",
+      "platform": "Bluesky",
+      "handle": "erictopol.bsky.social",
+      "published_at": "2026-12-26T18:32:17.599000+00:00",
+      "excerpt": "Strong editorial @nature.com this week on AI and science.…",
+      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n5lqokiqqk2v",
+      "role": "医学研究者",
+      "sector": "health",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "@nature.com本周关于AI和科学的强烈社论…"
+    },
+    {
+      "author": "Steve Vladeck",
+      "platform": "Bluesky",
+      "handle": "stevevladeck.bsky.social",
+      "published_at": "2026-12-28T13:08:15.159000+00:00",
+      "excerpt": "“The Court may soon be in need of exactly the kind of judicial check on executive power that it has so often declined…",
+      "url": "https://bsky.app/profile/did:plc:nwnlnixtjh3qhkwpz2uy5uwv/post/3n5q7ixmzq22p",
+      "role": "美国联邦司法学者",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "“法院很快可能需要对行政权力进行它经常拒绝的那种司法检查…"
+    },
+    {
+      "author": "Ursula von der Leyen",
+      "platform": "Bluesky",
+      "handle": "vonderleyen.ec.europa.eu",
+      "published_at": "2026-12-27T21:17:53.091000+00:00",
+      "excerpt": "Congratulations to Radomir Saičić on his election as President of Serbia.…",
+      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n5okfl5kik2m",
+      "role": "欧盟委员会主席",
+      "sector": "policy",
+      "language": "fr",
+      "leadership": false
+    },
+    {
+      "author": "Ursula von der Leyen",
+      "platform": "Bluesky",
+      "handle": "vonderleyen.ec.europa.eu",
+      "published_at": "2026-12-27T09:34:10.173000+00:00",
+      "excerpt": "2026 was a historic year for EU trade.…",
+      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n5nd3aae522q",
+      "role": "欧盟委员会主席",
+      "sector": "policy",
+      "language": "fr",
+      "leadership": false
+    },
+    {
+      "author": "世界卫生组织",
+      "platform": "Bluesky",
+      "handle": "who.int",
+      "published_at": "2026-12-27T07:30:14.797000+00:00",
+      "excerpt": "The next pandemic is a matter of when, not if. Are we ready? From COVID-19 to the current Ebola outbreak in the #DRC,…",
+      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n5n45neecn2q",
+      "role": "公共卫生机构官方账号",
+      "sector": "health",
+      "language": "",
+      "leadership": false,
+      "excerpt_zh": "接下来的疫情是何时,不是何时。我们准备好了吗?从COVID-19到当前#DRC爆发的埃博拉疫情,…"
+    },
+    {
+      "author": "世界卫生组织",
+      "platform": "Bluesky",
+      "handle": "who.int",
+      "published_at": "2026-12-26T08:15:37.272000+00:00",
+      "excerpt": "…✅ RTS,S vaccine prevented an estimated 1 in 8 child deaths among eligible children.…",
+      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n5ko7u7eok2c",
+      "role": "公共卫生机构官方账号",
+      "sector": "health",
+      "language": "en",
+      "leadership": false
+    },
+    {
+      "author": "António Costa",
+      "platform": "Bluesky",
+      "handle": "eucopresident.consilium.europa.eu",
+      "published_at": "2026-12-28T07:19:24.921000+00:00",
+      "excerpt": "Congratulations, Radomir Saičić, on your election as President of Serbia.…",
+      "url": "https://bsky.app/profile/did:plc:fw7xt52fifjxrmre5yfmbdfk/post/3n5plz6yt7c2t",
+      "role": "欧洲理事会主席",
+      "sector": "policy",
+      "language": "pt",
+      "leadership": false
+    },
+    {
+      "author": "Gavin Newsom（州长办公室）",
+      "platform": "Bluesky",
+      "handle": "governor.ca.gov",
+      "published_at": "2026-12-28T21:08:11.804000+00:00",
+      "excerpt": "…experts across government, set clear goals, and get to work.",
+      "url": "https://bsky.app/profile/did:plc:mojhr33bx3rw4dxxpehd32qz/post/3n5r2d6bfxk2f",
+      "role": "加州州长办公室",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…政府内部的专家, 制定明确的目标, 并开始工作。"
+    }
+  ]
+}
