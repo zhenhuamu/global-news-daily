@@ -80,6 +80,19 @@
       "leadership": false
     },
     {
+      "author": "Gavin Newsom（州长办公室）",
+      "platform": "Bluesky",
+      "handle": "governor.ca.gov",
+      "published_at": "2026-12-28T21:08:11.804000+00:00",
+      "excerpt": "…experts across government, set clear goals, and get to work.",
+      "url": "https://bsky.app/profile/did:plc:mojhr33bx3rw4dxxpehd32qz/post/3n5r2d6bfxk2f",
+      "role": "加州州长办公室",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…政府内部的专家, 制定明确的目标, 并开始工作。"
+    },
+    {
       "author": "世界卫生组织",
       "platform": "Bluesky",
       "handle": "who.int",
@@ -115,19 +128,6 @@
       "sector": "policy",
       "language": "pt",
       "leadership": false
-    },
-    {
-      "author": "Gavin Newsom（州长办公室）",
-      "platform": "Bluesky",
-      "handle": "governor.ca.gov",
-      "published_at": "2026-12-28T21:08:11.804000+00:00",
-      "excerpt": "…experts across government, set clear goals, and get to work.",
-      "url": "https://bsky.app/profile/did:plc:mojhr33bx3rw4dxxpehd32qz/post/3n5r2d6bfxk2f",
-      "role": "加州州长办公室",
-      "sector": "policy",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "…政府内部的专家, 制定明确的目标, 并开始工作。"
     }
   ]
 }

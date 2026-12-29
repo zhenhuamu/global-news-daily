@@ -1,79 +1,183 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T05:20:52+08:00",
+  "updated_at": "2026-12-29T12:50:20+08:00",
   "window_hours": 72,
   "items": [
     {
-      "title": "古巴外长称所有领导人与人民并肩面对任何侵略行为",
+      "title": "特朗普称古巴的无人机与武器构成威胁，分析人士怎说？",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883188-20261229.htm",
-      "published_at": "2026-12-29T03:35:50+08:00",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad",
+      "published_at": "2026-12-29T12:43:45+08:00",
       "category": "国际动态"
     },
     {
-      "title": "古巴国家主席指美国政府企图消灭古巴 构成种族灭绝",
+      "title": "恒指半日升218点",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883187-20261229.htm",
-      "published_at": "2026-12-29T03:25:23+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "美军指攻击机及战斗机仍待命 随时准备按需要对古巴采取行动",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883186-20261229.htm",
-      "published_at": "2026-12-29T03:16:22+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "特朗普指古巴秘密开发武器计划 有理由确信迟早发生某种袭击",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883185-20261229.htm",
-      "published_at": "2026-12-29T02:55:04+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "冯德莱恩称欧盟密切关注美国军事打击古巴后局势发展",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883182-20261229.htm",
-      "published_at": "2026-12-29T01:25:03+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "金管局贴现窗向市场投放353亿港元 系统运作正常",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883176-20261229.htm",
-      "published_at": "2026-12-29T00:18:41+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883234-20261229.htm",
+      "published_at": "2026-12-29T12:17:04+08:00",
       "category": "全球经济"
     },
     {
-      "title": "纳指及标指初段跌近1%或以上 市场忧虑地缘政局及AI行业前景",
+      "title": "Google Gemini 新规 2027 年 1 月上路：来源标示趋严、违规恐波及全帐号",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/29/google-gemini-new-regulations-january-2027/",
+      "published_at": "2026-12-29T12:00:10+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "内地股市半日上升",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883172-20261228.htm",
-      "published_at": "2026-12-28T22:51:33+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883230-20261229.htm",
+      "published_at": "2026-12-29T11:48:44+08:00",
       "category": "全球经济"
     },
     {
-      "title": "瑶芯微及昆仑新材招股录千倍超额认购 优艾智合延迟上市计划",
+      "title": "辉达 AI 晶片恐吃掉全球 9% EUV 产能！HBM 占大半需求，ASML 设备供应告急",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/29/nvidia-ai-chips-euv-capacity-by-q2-2027/",
+      "published_at": "2026-12-29T11:37:21+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "美晶片出口管制法案将生效，经长：AI 趋势不变、订单持续",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/29/us-chip-export-controls-take-effect-ai-trend-orders-continue/",
+      "published_at": "2026-12-29T11:30:30+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "哈瓦那有游行不满美国发动打击 古巴国家主席强调绝不放弃自卫权",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883167-20261228.htm",
-      "published_at": "2026-12-28T22:47:44+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883228-20261229.htm",
+      "published_at": "2026-12-29T11:13:52+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "AI 网攻激增 美银行业者祭出「无上限」防骇预算",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2026/12/29/keeping-hackers-out-whatever-it-costs/",
+      "published_at": "2026-12-29T11:00:14+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "日股半日升逾1% 指数重返60000点关口",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883222-20261229.htm",
+      "published_at": "2026-12-29T11:00:13+08:00",
       "category": "全球经济"
     },
     {
-      "title": "美国11月商品贸易逆差初值意外按月扩大近9%",
+      "title": "Sony 更新 PlayStation 全球隐私政策：纳玩家数据训练 AI 模型，退出机制与用途成谜",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://ccc.technews.tw/2026/12/29/sony-privacy-policy-update-controversy/",
+      "published_at": "2026-12-29T10:40:19+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "迎接科幻与现实最贴近的 2027，两大实体 AI 走到哪了？",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2026/12/29/2027-autonomous-driving-humanoid-robot/",
+      "published_at": "2026-12-29T10:38:16+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "王毅：反对美国任意对古巴使用武力",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883166-20261228.htm",
-      "published_at": "2026-12-28T22:46:52+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883220-20261229.htm",
+      "published_at": "2026-12-29T10:24:14+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "本港11月私人住宅楼价指数按月跌逾0.7% 连跌两月",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883218-20261229.htm",
+      "published_at": "2026-12-29T10:20:37+08:00",
       "category": "全球经济"
+    },
+    {
+      "title": "普京证实一枚俄罗斯巡航导弹本月23日因故障误入芬兰领空",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883217-20261229.htm",
+      "published_at": "2026-12-29T10:14:36+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "沪深股市初段窄幅上落",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883214-20261229.htm",
+      "published_at": "2026-12-29T09:48:41+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "人行隔夜逆回购1030亿元人民币 同时开展2千亿元7日期操作",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883215-20261229.htm",
+      "published_at": "2026-12-29T09:45:27+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "恒指竞价时段升168点 两只新股挂牌高开",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883213-20261229.htm",
+      "published_at": "2026-12-29T09:28:20+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "人民币兑美元中间价创近4年半高位",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883212-20261229.htm",
+      "published_at": "2026-12-29T09:23:05+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "台股初段升约1%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883209-20261229.htm",
+      "published_at": "2026-12-29T09:09:35+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "塞国大选官方初步结果出炉 萨伊契奇得票84.82%料当选总统",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883206-20261229.htm",
+      "published_at": "2026-12-29T08:32:14+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "2026台湾回顾：安全压力持续、AI带动经济、九合一选举",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad",
+      "published_at": "2026-12-29T08:27:11+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "美国对古巴策动「精准打击」后 会发生什么事？",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad",
+      "published_at": "2026-12-29T08:26:45+08:00",
+      "category": "国际动态"
     },
     {
       "title": "特朗普称美军「精准攻击」哈瓦那设施 古巴宣布断交",
@@ -84,44 +188,36 @@
       "category": "国际动态"
     },
     {
-      "title": "渣打：个别市场的网上及手机银行服务曾受阻 大部分已陆续恢复",
+      "title": "世卫组织警告东地中海区域卫生资金短缺威胁民众生命",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883151-20261228.htm",
-      "published_at": "2026-12-28T19:17:20+08:00",
-      "category": "全球经济"
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143421",
+      "published_at": "2026-12-28T20:00:00+08:00",
+      "category": "国际动态"
     },
     {
-      "title": "中信银行（国际）料明年本港出口低双位数增长",
+      "title": "古特雷斯对苏丹与埃塞俄比亚边境紧张局势升级表示关切",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883144-20261228.htm",
-      "published_at": "2026-12-28T18:28:34+08:00",
-      "category": "全球经济"
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143420",
+      "published_at": "2026-12-28T20:00:00+08:00",
+      "category": "国际动态"
     },
     {
-      "title": "大酒店股份拟明年6月1日实行无纸化",
+      "title": "人权高专警告针对同性恋等性少数群体的袭击和歧视日益加剧",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883142-20261228.htm",
-      "published_at": "2026-12-28T18:22:39+08:00",
-      "category": "全球经济"
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143419",
+      "published_at": "2026-12-28T20:00:00+08:00",
+      "category": "国际动态"
     },
     {
-      "title": "外电： 多家内银计划明年增加网络安全支出应对AI黑客攻击",
+      "title": "【专题报道】人工智能让预警跑在台风前面",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883135-20261228.htm",
-      "published_at": "2026-12-28T18:22:36+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "人行明日开展2000亿元人民币7天期逆回购操作",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883132-20261228.htm",
-      "published_at": "2026-12-28T17:17:04+08:00",
-      "category": "全球经济"
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143361",
+      "published_at": "2026-12-28T20:00:00+08:00",
+      "category": "AI 与科技"
     },
     {
       "title": "香港资料外泄事故激增，AI如何改变网络攻击？",
@@ -130,86 +226,6 @@
       "url": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad",
       "published_at": "2026-12-28T16:43:50+08:00",
       "category": "AI 与科技"
-    },
-    {
-      "title": "Google 代管 OpenAI 模型、辉达拟并 Hugging Face：《富比士》盘点 2026 年十大意外科技交易",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/28/10-tech-deals-that-would-have-been-unthinkable-before-2026/",
-      "published_at": "2026-12-28T16:30:13+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "可捏可挤又抢手：软胶玩具为何成为2026年热潮？",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad",
-      "published_at": "2026-12-28T16:28:49+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "亚马逊 AI 健康助理遭诱导，自曝程式码潜在漏洞",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://infosecu.technews.tw/2026/12/28/amazon-ai-health-assistant-duped-into-helping-list-own-bugs-and-errors/",
-      "published_at": "2026-12-28T16:00:32+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "Mistral AI Vibe 沙盒遭未授权存取，客户 GitHub 原始码与机密恐陷外泄风险",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://infosecu.technews.tw/2026/12/28/mistral-ai-vibe-sandbox-compromised/",
-      "published_at": "2026-12-28T14:50:53+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "5,000 万件积案要审 300 年！印度法院靠 AI 救效率，专家：资料透明是关键",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/28/india-ai-judicial-bottlenecks/",
-      "published_at": "2026-12-28T13:50:36+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "七巨头光环褪去，华尔街 2027 年看好「AI 超大规模云端业者」",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/28/wall-street-crowns-ai-giants-as-techs-2027-champs/",
-      "published_at": "2026-12-28T13:40:43+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "AI 时代引爆光传输革命，经济部揭示矽光子产业布局与前瞻蓝图",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/28/the-ai-%e2%80%8b%e2%80%8bera-sparks-a-revolution-in-optical-transmission/",
-      "published_at": "2026-12-28T13:40:31+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "忧 AI 产业财务恶化，超大云端业者违约避险成本飙新高",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/28/ai-debt-insurance-cost-surges-to-record-level/",
-      "published_at": "2026-12-28T13:20:23+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "AI 经济效益不只 Token，「可用电力」亦是重点！Arm 揭 2027 年十大趋势",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/28/arm-look-2027-ai-and-agent/",
-      "published_at": "2026-12-28T11:46:16+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "泽连斯基称赞乌克兰单靠国产弹道及巡航导弹袭击俄罗斯",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/trad",
-      "published_at": "2026-12-28T10:59:53+08:00",
-      "category": "国际动态"
     },
     {
       "title": "Z世代、AI 与塔罗牌：透过聊天机器人寻求关系连结的年轻人",
@@ -226,22 +242,6 @@
       "url": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad",
       "published_at": "2026-12-28T08:24:56+08:00",
       "category": "全球经济"
-    },
-    {
-      "title": "日本温泉：走进「地狱」，体验延续数百年的养生传统",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad",
-      "published_at": "2026-12-27T14:15:03+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "韩国料理风靡全球，为何本土餐厅却难以为继？",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad",
-      "published_at": "2026-12-27T11:19:38+08:00",
-      "category": "国际动态"
     }
   ]
 }
