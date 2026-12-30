@@ -17,6 +17,19 @@
       "excerpt_zh": "…红色帽子仍在调查整个事件…"
     },
     {
+      "author": "Simon Willison",
+      "platform": "Bluesky",
+      "handle": "simonwillison.net",
+      "published_at": "2026-12-30T01:30:43.472000+00:00",
+      "excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out…",
+      "url": "https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3n5tzhjogmk2p",
+      "role": "开源开发者",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "使用OpenAI的Skydive来控制我Mac上的Bambu Studio的声音,描述一个简单的3D对象出局…"
+    },
+    {
       "author": "Bellingcat",
       "platform": "Bluesky",
       "handle": "bellingcat.com",
@@ -30,17 +43,17 @@
       "excerpt_zh": "Nvidia正在调查关于Kinahan卡特尔破坏其供应链的指控…"
     },
     {
-      "author": "Eric Topol",
+      "author": "世界卫生组织",
       "platform": "Bluesky",
-      "handle": "erictopol.bsky.social",
-      "published_at": "2026-12-26T18:32:17.599000+00:00",
-      "excerpt": "Strong editorial @nature.com this week on AI and science.…",
-      "url": "https://bsky.app/profile/did:plc:6vwezbhj7wwowu4sbur5npjk/post/3n5lqokiqqk2v",
-      "role": "医学研究者",
+      "handle": "who.int",
+      "published_at": "2026-12-27T07:30:14.797000+00:00",
+      "excerpt": "The next pandemic is a matter of when, not if. Are we ready? From COVID-19 to the current Ebola outbreak in the #DRC,…",
+      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n5n45neecn2q",
+      "role": "公共卫生机构官方账号",
       "sector": "health",
-      "language": "en",
+      "language": "",
       "leadership": false,
-      "excerpt_zh": "@nature.com 本周关于AI和科学的强烈社论…"
+      "excerpt_zh": "接下来的疫情是何时,不是何时。我们准备好了吗?从COVID-19到当前#DRC爆发的埃博拉疫情,…"
     },
     {
       "author": "Steve Vladeck",
@@ -104,19 +117,6 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "我之前曾提到我即将出版的关于#SCOTUS的书——“我们需要的法院:最高法院到底有什么错——以及…"
-    },
-    {
-      "author": "世界卫生组织",
-      "platform": "Bluesky",
-      "handle": "who.int",
-      "published_at": "2026-12-27T07:30:14.797000+00:00",
-      "excerpt": "The next pandemic is a matter of when, not if. Are we ready? From COVID-19 to the current Ebola outbreak in the #DRC,…",
-      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n5n45neecn2q",
-      "role": "公共卫生机构官方账号",
-      "sector": "health",
-      "language": "",
-      "leadership": false,
-      "excerpt_zh": "接下来的疫情是何时,不是何时。我们准备好了吗?从COVID-19到当前#DRC爆发的埃博拉疫情,…"
     },
     {
       "author": "Brian Krebs",
