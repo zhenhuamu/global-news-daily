@@ -69,6 +69,19 @@
       "excerpt_zh": "“政府甚至要求你提供救济,…"
     },
     {
+      "author": "Gavin Newsom（州长办公室）",
+      "platform": "Bluesky",
+      "handle": "governor.ca.gov",
+      "published_at": "2026-12-30T21:47:13.482000+00:00",
+      "excerpt": "I’m mobilizing the full force of state government to protect Californians ahead of this week’s potentially historic storms.…",
+      "url": "https://bsky.app/profile/did:plc:mojhr33bx3rw4dxxpehd32qz/post/3n5w5gsex4k2j",
+      "role": "加州州长办公室",
+      "sector": "policy",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "我动员全州政府全力保护加州人,…"
+    },
+    {
       "author": "Steve Vladeck",
       "platform": "Bluesky",
       "handle": "stevevladeck.bsky.social",
@@ -80,18 +93,6 @@
       "language": "en",
       "leadership": false,
       "excerpt_zh": "“法院很快可能需要对行政权力进行它经常拒绝的那种司法检查…"
-    },
-    {
-      "author": "Ursula von der Leyen",
-      "platform": "Bluesky",
-      "handle": "vonderleyen.ec.europa.eu",
-      "published_at": "2026-12-27T21:17:53.091000+00:00",
-      "excerpt": "Congratulations to Radomir Saičić on his election as President of Serbia.…",
-      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n5okfl5kik2m",
-      "role": "欧盟委员会主席",
-      "sector": "policy",
-      "language": "fr",
-      "leadership": false
     },
     {
       "author": "Gavin Newsom（州长办公室）",
@@ -107,6 +108,19 @@
       "excerpt_zh": "…政府的专家们, 制定明确的目标,并开始工作。"
     },
     {
+      "author": "Brian Krebs",
+      "platform": "Mastodon",
+      "handle": "briankrebs@infosec.exchange",
+      "published_at": "2026-12-30T23:00:00.633000+00:00",
+      "excerpt": "The National Security Agency (NSA) released a joint statement today to add a bit more clarity to one they issued Dec.…",
+      "url": "https://infosec.exchange/@briankrebs/117877742018973558",
+      "role": "网络安全记者",
+      "sector": "tech",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "国家安全局(NSA)今日发表联合声明,…"
+    },
+    {
       "author": "Ursula von der Leyen",
       "platform": "Bluesky",
       "handle": "vonderleyen.ec.europa.eu",
@@ -117,19 +131,6 @@
       "sector": "policy",
       "language": "fr",
       "leadership": false
-    },
-    {
-      "author": "Brian Krebs",
-      "platform": "Mastodon",
-      "handle": "briankrebs@infosec.exchange",
-      "published_at": "2026-12-29T15:02:13.100000+00:00",
-      "excerpt": "Google said in an SEC filing that on Dec.…",
-      "url": "https://infosec.exchange/@briankrebs/117870200953293718",
-      "role": "网络安全记者",
-      "sector": "tech",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "Google在SEC的档案里说 12月…"
     }
   ]
 }
