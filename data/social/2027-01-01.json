@@ -69,17 +69,17 @@
       "excerpt_zh": "我动员全州政府全力保护加州人,…"
     },
     {
-      "author": "Gavin Newsom（州长办公室）",
+      "author": "Ursula von der Leyen",
       "platform": "Bluesky",
-      "handle": "governor.ca.gov",
-      "published_at": "2026-12-28T21:08:11.804000+00:00",
-      "excerpt": "…experts across government, set clear goals, and get to work.",
-      "url": "https://bsky.app/profile/did:plc:mojhr33bx3rw4dxxpehd32qz/post/3n5r2d6bfxk2f",
-      "role": "加州州长办公室",
+      "handle": "vonderleyen.ec.europa.eu",
+      "published_at": "2026-12-31T18:35:46.407000+00:00",
+      "excerpt": "…Ever since, Bulgaria and Romania have grown stronger in Europe.…",
+      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n5yd7evujs2b",
+      "role": "欧盟委员会主席",
       "sector": "policy",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "…政府的专家们, 制定明确的目标,并开始工作。"
+      "excerpt_zh": "…从那时起,保加利亚和罗马尼亚在欧洲变得强大…"
     },
     {
       "author": "Steve Vladeck",
@@ -95,41 +95,42 @@
       "excerpt_zh": "我之前曾提到我即将出版的关于#SCOTUS的书——“我们需要的法院:最高法院到底有什么错——以及…"
     },
     {
-      "author": "Ursula von der Leyen",
-      "platform": "Bluesky",
-      "handle": "vonderleyen.ec.europa.eu",
-      "published_at": "2026-12-30T09:15:10.552000+00:00",
-      "excerpt": "…You helped strengthen our global partnerships and deliver major trade agreements.…",
-      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n5utfzs5y22u",
-      "role": "欧盟委员会主席",
-      "sector": "policy",
-      "language": "fr",
-      "leadership": false
-    },
-    {
       "author": "Brian Krebs",
       "platform": "Mastodon",
       "handle": "briankrebs@infosec.exchange",
-      "published_at": "2026-12-29T15:02:13.100000+00:00",
-      "excerpt": "Google said in an SEC filing that on Dec.…",
-      "url": "https://infosec.exchange/@briankrebs/117870200953293718",
+      "published_at": "2027-01-01T00:42:29.503000+00:00",
+      "excerpt": "RE: Apropos of this question, Apple iOS users please ensure your devices have the latest version you can tolerate.…",
+      "url": "https://infosec.exchange/@briankrebs/117883807301851302",
       "role": "网络安全记者",
       "sector": "tech",
       "language": "en",
       "leadership": false,
-      "excerpt_zh": "Google在SEC的档案里说 12月…"
+      "excerpt_zh": "RE:关于这个问题,Apple iOS用户请确保您的设备拥有您可以容忍的最新版本…"
     },
     {
       "author": "Ursula von der Leyen",
       "platform": "Bluesky",
       "handle": "vonderleyen.ec.europa.eu",
-      "published_at": "2026-12-31T09:08:42.039000+00:00",
-      "excerpt": "The world's largest research & innovation programme.…",
-      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n5xdjeqfrk25",
+      "published_at": "2026-12-31T23:10:13.036000+00:00",
+      "excerpt": "Let’s make 2027 a defining year for Europe’s independence.…",
+      "url": "https://bsky.app/profile/did:plc:wr6esgkuixhvsge3ueraz6yb/post/3n5ysk4pgxk24",
       "role": "欧盟委员会主席",
       "sector": "policy",
       "language": "fr",
       "leadership": false
+    },
+    {
+      "author": "世界卫生组织",
+      "platform": "Bluesky",
+      "handle": "who.int",
+      "published_at": "2026-12-30T12:07:59.339000+00:00",
+      "excerpt": "…on using licensed Ebola vaccine during the Bundibugyo virus disease…",
+      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n5v532agjs2r",
+      "role": "公共卫生机构官方账号",
+      "sector": "health",
+      "language": "en",
+      "leadership": false,
+      "excerpt_zh": "…在Bundibugyo病毒病发作期间 使用有执照的埃博拉疫苗…"
     }
   ]
 }

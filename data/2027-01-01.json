@@ -1,135 +1,191 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T02:23:51+08:00",
+  "updated_at": "2027-01-01T11:57:32+08:00",
   "window_hours": 72,
   "items": [
     {
-      "title": "古巴首都部署武装军车和士兵 官员称愿透过对话解决古美分歧",
+      "title": "韩国上月出口创单月新高 全年出口创53年最大升幅",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883610-20270101.htm",
-      "published_at": "2027-01-01T01:31:02+08:00",
-      "category": "国际动态"
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883662-20270101.htm",
+      "published_at": "2027-01-01T11:49:44+08:00",
+      "category": "全球经济"
     },
     {
-      "title": "世卫：乌鲁木齐一名中东呼吸综合症患者的家庭成员对病毒呈阳性",
+      "title": "AI 网攻席卷美国 17 州，企业如何守住下一道资安防线？",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/",
+      "published_at": "2027-01-01T11:00:30+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "欧盟正式停止从俄罗斯进口液化天然气",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883601-20270101.htm",
-      "published_at": "2027-01-01T00:39:29+08:00",
-      "category": "国际动态"
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883658-20270101.htm",
+      "published_at": "2027-01-01T11:00:04+08:00",
+      "category": "全球经济"
     },
     {
-      "title": "印控克什米尔北部大规模雪崩 增至逾65死",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883599-20270101.htm",
-      "published_at": "2027-01-01T00:27:58+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "伊朗外长称已做好应对战争准备 警告敌人不要发出威胁",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883597-20270101.htm",
-      "published_at": "2027-01-01T00:14:25+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "习近平新年贺词 冀台湾同胞参与「两岸和平发展」学者：对台论述转趋「怀柔」",
+      "title": "印控克什米尔雪崩造成严重伤亡",
       "summary": "",
       "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad",
-      "published_at": "2026-12-31T23:58:46+08:00",
+      "url": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad",
+      "published_at": "2027-01-01T10:36:29+08:00",
       "category": "国际动态"
     },
     {
-      "title": "日本和韩国踏入2027年 当地举行敲钟仪式",
+      "title": "美股 2026 年涨幅不如欧股，AI 热潮与地缘风险成市场焦点",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2027/01/01/us-stocks-underperform-europe-2026-ai-geopolitical-risks/",
+      "published_at": "2027-01-01T10:15:40+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "AI 会瓦解 NVIDIA 的 CUDA 护城河吗？",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
+      "published_at": "2027-01-01T10:00:20+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "欧洲和中东陆续踏入2027年",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883591-20261231.htm",
-      "published_at": "2026-12-31T23:48:06+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883648-20270101.htm",
+      "published_at": "2027-01-01T09:51:27+08:00",
       "category": "国际动态"
     },
     {
-      "title": "美股三大指数初段跌近1% 道指跌穿5万点",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883588-20261231.htm",
-      "published_at": "2026-12-31T22:43:54+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "美国上星期新申领失业援助人数升至18.8万人 少过市场预期",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883581-20261231.htm",
-      "published_at": "2026-12-31T22:42:44+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "国常会：更好发挥「两重」建设带动作用 积极吸纳就业",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883569-20261231.htm",
-      "published_at": "2026-12-31T20:19:02+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "政府就优化香港企业财资中心税务优惠制度发表谘询总结",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883564-20261231.htm",
-      "published_at": "2026-12-31T19:45:52+08:00",
-      "category": "全球经济"
-    },
-    {
-      "title": "俄乌战争形势在2026年有多出乎预料，未来又将如何发展？",
+      "title": "中风重生的苏珊大妈：「我想演唱007电影主题曲」",
       "summary": "",
       "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad",
-      "published_at": "2026-12-31T19:45:45+08:00",
+      "url": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad",
+      "published_at": "2027-01-01T09:33:20+08:00",
       "category": "国际动态"
     },
     {
-      "title": "离岸人民币隔夜拆息创近两年新高 分析料明年视乎内地资金流向",
+      "title": "饮食与情绪的科学：吃对东西真的能让我们更开心吗？",
+      "summary": "",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad",
+      "published_at": "2027-01-01T09:33:18+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "AI 影像愈来愈强为何还是有「假感」？关键在缺乏物理经验",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
+      "published_at": "2027-01-01T09:30:39+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "《环看天下》：大国博弈及冲突与AI监管 全球迎来关键一年",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883552-20261231.htm",
-      "published_at": "2026-12-31T18:21:43+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883643-20270101.htm",
+      "published_at": "2027-01-01T08:59:27+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "特朗普把加拿大汽车关税增至35% 卡尼斥毫无正当理由",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883641-20270101.htm",
+      "published_at": "2027-01-01T08:38:02+08:00",
       "category": "全球经济"
     },
     {
-      "title": "在岸人民币兑美元今年升4.8% 创6年最大升幅",
+      "title": "港股美国预托证券较本港收市普遍下跌",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883551-20261231.htm",
-      "published_at": "2026-12-31T18:17:04+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883635-20270101.htm",
+      "published_at": "2027-01-01T06:58:18+08:00",
       "category": "全球经济"
     },
     {
-      "title": "港股今年跌逾11% 科指挫36%创推出以来最大全年跌幅",
+      "title": "美元汇价上升 美汇指数全年累计升逾9%",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883550-20261231.htm",
-      "published_at": "2026-12-31T17:51:41+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883632-20270101.htm",
+      "published_at": "2027-01-01T06:26:20+08:00",
       "category": "全球经济"
     },
     {
-      "title": "本港二手楼价按周跌近0.2% 今年以来累计升9.5%",
+      "title": "美股低收约1%",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883548-20261231.htm",
-      "published_at": "2026-12-31T17:31:45+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883633-20270101.htm",
+      "published_at": "2027-01-01T06:26:03+08:00",
       "category": "全球经济"
     },
     {
-      "title": "政府本财年首8个月录得盈余82亿元",
+      "title": "特朗普任命李修顿出任美国常驻联合国代理代表",
       "summary": "",
       "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883544-20261231.htm",
-      "published_at": "2026-12-31T17:19:02+08:00",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883634-20270101.htm",
+      "published_at": "2027-01-01T06:18:14+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "纽约期金高收近2%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883628-20270101.htm",
+      "published_at": "2027-01-01T05:40:22+08:00",
       "category": "全球经济"
+    },
+    {
+      "title": "中国使馆称在古中国同胞安全 反对美国任意对古巴使用武力",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883627-20270101.htm",
+      "published_at": "2027-01-01T05:29:19+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "原油期货价格急升 布油升逾7%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883625-20270101.htm",
+      "published_at": "2027-01-01T05:25:21+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "特朗普已听取古巴无人机或袭击海湖庄园的情报简报",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883623-20270101.htm",
+      "published_at": "2027-01-01T04:46:39+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "【世界进行时】2026年12月31日",
+      "summary": "",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143441",
+      "published_at": "2026-12-31T20:00:00+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "联合国人权高专敦促俄乌双方全面遵守新年停火协议",
+      "summary": "",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143438",
+      "published_at": "2026-12-31T20:00:00+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "人权高专警告苏丹与埃塞俄比亚边境战事加剧冲突向地区蔓延",
+      "summary": "",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143437",
+      "published_at": "2026-12-31T20:00:00+08:00",
+      "category": "国际动态"
     },
     {
       "title": "AI 资安危机动摇金融信任！当民众不再相信银行，钱还能放哪？",
@@ -172,30 +228,6 @@
       "category": "全球经济"
     },
     {
-      "title": "多邻国跌深 分析师看好潜力、AI 助降营运成本",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/31/duolingo-stock-is-down-nearly-70-from-its-peak-why-its-a-smart-bet-for-2027/",
-      "published_at": "2026-12-31T15:00:51+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "「现金为王」时代来临？AI 网攻瘫痪数位支付，全球重新拥抱现金",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/31/ai-attack-cash-is-king/",
-      "published_at": "2026-12-31T14:36:03+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "美国领导层如何解释对古巴的空袭？",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/ckreeq9wlpe4o/trad",
-      "published_at": "2026-12-31T14:02:32+08:00",
-      "category": "国际动态"
-    },
-    {
       "title": "泄露录音称人类「愚蠢」并使用侮辱性言辞 Meta AI 主管致歉",
       "summary": "",
       "source": "BBC 中文",
@@ -204,44 +236,12 @@
       "category": "AI 与科技"
     },
     {
-      "title": "AI 威胁加剧，美国公布传统加密演算法淘汰时程",
+      "title": "全球林产品贸易结束下滑，市场逐步回稳",
       "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/31/us-government-pqc/",
-      "published_at": "2026-12-31T13:36:52+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "马斯克喊 SST 是未来，台达电、光宝科抢攻 AI 电力商机",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2026/12/31/musk-sst-future-delta-liteon-ai-power/",
-      "published_at": "2026-12-31T13:31:39+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "AI 狂热退烧及升息阴影笼罩，全球股市震荡迎接 2027 年",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://finance.technews.tw/2026/12/31/ai-enthusiasm-fading-rate-hike-shadows-global-stock-market-volatility-2027/",
-      "published_at": "2026-12-31T12:40:22+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "Gucci母公司老板为「把大户当挤乳牛般榨取」言论道歉",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c6y00yj1rxxyo/trad",
-      "published_at": "2026-12-31T11:56:48+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "李敖故居清拆前 走进台北书房阅读他的争议人生",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c38xx40y7nwzo/trad",
-      "published_at": "2026-12-31T10:46:05+08:00",
-      "category": "国际动态"
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143424",
+      "published_at": "2026-12-29T20:00:00+08:00",
+      "category": "全球经济"
     }
   ]
 }
