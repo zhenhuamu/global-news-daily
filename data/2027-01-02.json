@@ -1,55 +1,79 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T02:42:38+08:00",
+  "updated_at": "2027-01-02T11:38:14+08:00",
   "window_hours": 72,
   "items": [
     {
-      "title": "印控克什米尔山区村庄被雪崩掩埋 增至72死至少10人仍失踪",
+      "title": "美国以色列大规模攻击伊朗 哈梅内伊下落未明特朗普称或已身亡",
       "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883721-20270102.htm",
-      "published_at": "2027-01-02T02:26:14+08:00",
+      "source": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad",
+      "published_at": "2027-01-02T11:35:07+08:00",
       "category": "国际动态"
     },
     {
-      "title": "美情报机构称古巴去年更积极研发无人机 并依靠中俄协助",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883720-20270102.htm",
-      "published_at": "2027-01-02T01:39:22+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "古巴证实制造无人机建筑物被毁 惟无人机纯用于防御",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883719-20270102.htm",
-      "published_at": "2027-01-02T01:20:44+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "以色列在元旦日空袭加沙至少18死",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883718-20270102.htm",
-      "published_at": "2027-01-02T00:48:21+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "日本受冷空气影响多处天气恶劣 北海道料出现逾百公里风速",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883717-20270102.htm",
-      "published_at": "2027-01-02T00:36:47+08:00",
-      "category": "国际动态"
-    },
-    {
-      "title": "解读月球 1 亿年宇宙档案，最新模型精准预测超新星「铁-60」分布",
+      "title": "轻木变身透明薄膜，瑞典研究免加压制成高强度材料",
       "summary": "",
       "source": "科技新报",
-      "url": "https://technews.tw/2027/01/02/lunar-soil-preserves-supernova-records-80-million-years/",
-      "published_at": "2027-01-02T00:00:59+08:00",
+      "url": "https://technews.tw/2027/01/02/ordinary-wood-transformed-into-a-transparent-flexible-supermaterial-that-rivals-aluminum/",
+      "published_at": "2027-01-02T11:30:13+08:00",
       "category": "AI 与科技"
+    },
+    {
+      "title": "以色列声称伊朗最高领袖已身亡 指身处建筑物已被夷平",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883752-20270102.htm",
+      "published_at": "2027-01-02T11:18:34+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "从开云失言风暴看精品业隐忧：涨价赶跑散客，业绩全押大户有多危险？",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://finance.technews.tw/2027/01/02/kering-ceo-mocks-luxury-buyers-as-crazy/",
+      "published_at": "2027-01-02T11:00:57+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "以色列据报正评估穆杰塔巴是否在袭击中死亡",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883746-20270102.htm",
+      "published_at": "2027-01-02T10:23:13+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "美以空袭伊朗 中国驻以使馆提醒公民加强安全防范",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883744-20270102.htm",
+      "published_at": "2027-01-02T09:56:45+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "科技高层替子女设荧幕界线，但不排斥孩子学 AI",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://technews.tw/2027/01/02/tech-leaders-and-ceos-parenting-advice-on-screen-time-chores-and-ai/",
+      "published_at": "2027-01-02T09:30:17+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "AI 代理元年变资安噩梦！全球掀破千亿美元并购潮，引爆 12 兆元防骇商机",
+      "summary": "",
+      "source": "科技新报",
+      "url": "https://infosecu.technews.tw/2027/01/02/ai-hackers-cybersecurity-ma-boom-taiwan-stocks-rise/",
+      "published_at": "2027-01-02T09:00:13+08:00",
+      "category": "AI 与科技"
+    },
+    {
+      "title": "特朗普：美国对伊朗发动新一轮打击",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883735-20270102.htm",
+      "published_at": "2027-01-02T07:53:02+08:00",
+      "category": "国际动态"
     },
     {
       "title": "赖清德称「和平不能只靠一纸协定」 元旦演说能看到些什么",
@@ -92,14 +116,6 @@
       "category": "AI 与科技"
     },
     {
-      "title": "欢迎2027！全球各地用烟火与希望迎接新年",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/c6lyyglkr95mo/trad",
-      "published_at": "2027-01-01T16:32:28+08:00",
-      "category": "国际动态"
-    },
-    {
       "title": "澳门去年博彩毛收入微升0.1% 上月毛收入按年跌逾4%",
       "summary": "",
       "source": "香港电台",
@@ -116,28 +132,12 @@
       "category": "AI 与科技"
     },
     {
-      "title": "广州法院宣告恒大地产破产",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad",
-      "published_at": "2027-01-01T14:25:28+08:00",
-      "category": "国际动态"
-    },
-    {
       "title": "Zettabyte 推出用于 LLM 训练与推论的自助式 AI 云端服务",
       "summary": "",
       "source": "科技新报",
       "url": "https://technews.tw/2027/01/01/zettabyte-self-service-ai-cloud-llm-training-inference/",
       "published_at": "2027-01-01T14:00:58+08:00",
       "category": "AI 与科技"
-    },
-    {
-      "title": "美国为何禁止销售中国汽车？",
-      "summary": "",
-      "source": "BBC 中文",
-      "url": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad",
-      "published_at": "2027-01-01T14:00:16+08:00",
-      "category": "国际动态"
     },
     {
       "title": "AI 眼镜的那颗小灯，让隐私权亮起了红色警示？",
@@ -180,52 +180,12 @@
       "category": "AI 与科技"
     },
     {
-      "title": "欧盟正式停止从俄罗斯进口液化天然气",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883658-20270101.htm",
-      "published_at": "2027-01-01T11:00:04+08:00",
-      "category": "全球经济"
-    },
-    {
       "title": "美股 2026 年涨幅不如欧股，AI 热潮与地缘风险成市场焦点",
       "summary": "",
       "source": "科技新报",
       "url": "https://finance.technews.tw/2027/01/01/us-stocks-underperform-europe-2026-ai-geopolitical-risks/",
       "published_at": "2027-01-01T10:15:40+08:00",
       "category": "AI 与科技"
-    },
-    {
-      "title": "AI 会瓦解 NVIDIA 的 CUDA 护城河吗？",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
-      "published_at": "2027-01-01T10:00:20+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "AI 影像愈来愈强为何还是有「假感」？关键在缺乏物理经验",
-      "summary": "",
-      "source": "科技新报",
-      "url": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
-      "published_at": "2027-01-01T09:30:39+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "《环看天下》：大国博弈及冲突与AI监管 全球迎来关键一年",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883643-20270101.htm",
-      "published_at": "2027-01-01T08:59:27+08:00",
-      "category": "AI 与科技"
-    },
-    {
-      "title": "特朗普把加拿大汽车关税增至35% 卡尼斥毫无正当理由",
-      "summary": "",
-      "source": "香港电台",
-      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883641-20270101.htm",
-      "published_at": "2027-01-01T08:38:02+08:00",
-      "category": "全球经济"
     },
     {
       "title": "港股美国预托证券较本港收市普遍下跌",
@@ -242,6 +202,46 @@
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883632-20270101.htm",
       "published_at": "2027-01-01T06:26:20+08:00",
       "category": "全球经济"
+    },
+    {
+      "title": "美股低收约1%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883633-20270101.htm",
+      "published_at": "2027-01-01T06:26:03+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "纽约期金高收近2%",
+      "summary": "",
+      "source": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883628-20270101.htm",
+      "published_at": "2027-01-01T05:40:22+08:00",
+      "category": "全球经济"
+    },
+    {
+      "title": "【世界进行时】2026年12月31日",
+      "summary": "",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143441",
+      "published_at": "2026-12-31T20:00:00+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "联合国人权高专敦促俄乌双方全面遵守新年停火协议",
+      "summary": "",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143438",
+      "published_at": "2026-12-31T20:00:00+08:00",
+      "category": "国际动态"
+    },
+    {
+      "title": "人权高专警告苏丹与埃塞俄比亚边境战事加剧冲突向地区蔓延",
+      "summary": "",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/zh/story/2026/12/1143437",
+      "published_at": "2026-12-31T20:00:00+08:00",
+      "category": "国际动态"
     }
   ]
 }

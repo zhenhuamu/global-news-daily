@@ -17,19 +17,6 @@
       "excerpt_zh": "RE: 关于这个问题, Apple iOS 用户请确保您的设备有您可以容忍的最新版本. …"
     },
     {
-      "author": "Simon Willison",
-      "platform": "Bluesky",
-      "handle": "simonwillison.net",
-      "published_at": "2026-12-30T01:30:43.472000+00:00",
-      "excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out…",
-      "url": "https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3n5tzhjogmk2p",
-      "role": "开源开发者",
-      "sector": "tech",
-      "language": "en",
-      "leadership": false,
-      "excerpt_zh": "使用OpenAI的\"Skydive\"来控制我Mac上的Bambu Studio的声音,描述一个简单的3D对象出局. …"
-    },
-    {
       "author": "Ursula von der Leyen",
       "platform": "Bluesky",
       "handle": "vonderleyen.ec.europa.eu",
@@ -46,14 +33,14 @@
       "author": "世界卫生组织",
       "platform": "Bluesky",
       "handle": "who.int",
-      "published_at": "2026-12-31T11:25:50.763000+00:00",
-      "excerpt": "Read the latest Disease Outbreak News on Middle East…",
-      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n5xl6mbeuk2w",
+      "published_at": "2027-01-01T18:01:26.001000+00:00",
+      "excerpt": "…Biomedical Scientist Yolly takes us inside a lab, where science turns cells into answers.…",
+      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n62rqvhh7d2j",
       "role": "公共卫生机构官方账号",
       "sector": "health",
-      "language": "en",
+      "language": "",
       "leadership": false,
-      "excerpt_zh": "读读中东最新的\"疾病爆发\"新闻…"
+      "excerpt_zh": "…生物医学科学家Yolly带我们进实验室 科学将细胞变成答案…"
     },
     {
       "author": "Ursula von der Leyen",
@@ -124,14 +111,26 @@
       "author": "世界卫生组织",
       "platform": "Bluesky",
       "handle": "who.int",
-      "published_at": "2027-01-01T18:01:26.001000+00:00",
-      "excerpt": "…Biomedical Scientist Yolly takes us inside a lab, where science turns cells into answers.…",
-      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n62rqvhh7d2j",
+      "published_at": "2026-12-31T11:25:50.763000+00:00",
+      "excerpt": "Read the latest Disease Outbreak News on Middle East…",
+      "url": "https://bsky.app/profile/did:plc:univ47kzorwxjih3lqzrnwmv/post/3n5xl6mbeuk2w",
       "role": "公共卫生机构官方账号",
       "sector": "health",
-      "language": "",
+      "language": "en",
       "leadership": false,
-      "excerpt_zh": "…生物医学科学家Yolly带我们进实验室 科学将细胞变成答案…"
+      "excerpt_zh": "读读中东最新的\"疾病爆发\"新闻…"
+    },
+    {
+      "author": "António Costa",
+      "platform": "Bluesky",
+      "handle": "eucopresident.consilium.europa.eu",
+      "published_at": "2027-01-01T09:07:00.193000+00:00",
+      "excerpt": "…Enlargement makes Europe stronger – spreading peace, democracy, stability and prosperity across our continent.",
+      "url": "https://bsky.app/profile/did:plc:fw7xt52fifjxrmre5yfmbdfk/post/3n5ztvb3fjs2y",
+      "role": "欧洲理事会主席",
+      "sector": "policy",
+      "language": "pt",
+      "leadership": false
     }
   ]
 }
